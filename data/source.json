@@ -1,86 +1,100 @@
 {
     "source": "public-apis/public-apis",
     "source_page": "https://github.com/public-apis/public-apis",
-    "lu_le": "2026-11-26T06:48:15+01:00",
-    "source_date": "2026-11-26",
+    "lu_le": "2026-12-03T06:47:54+01:00",
+    "source_date": "2026-12-03",
     "fichiers": [
         {
             "cle": "list",
             "url": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-            "sha256": "0a0ba4254f4bd1be99a124d8e05e172cceab94a0b2ca131eb12ee58a888540cb",
-            "size": 1097145,
-            "source_sha256": "2853e37a3ce454a91735486dafc137b93e405bb827366f4e25a9a65881215cb0",
-            "source_size": 383840,
+            "sha256": "4498727697a91cafe9fff35ad0c64cc6e7fd6816f2970c4aca3336095e5667d0",
+            "size": 1140625,
+            "source_sha256": "c1a8c4efffee8ab44694f069de66aae4cfba111a03774a4814a8e8871d245949",
+            "source_size": 406386,
             "categories_read": 51,
-            "lines_read": 2493,
-            "lines_set_aside": 4,
+            "lines_read": 2589,
+            "lines_set_aside": 6,
             "duplicate_links": 5,
-            "apis_read": 2484,
+            "apis_read": 2578,
             "apis_discarded": 1,
-            "urls_tested": 2484,
-            "requests": 3009,
-            "test_duration_s": 493,
+            "urls_tested": 2578,
+            "requests": 3241,
+            "test_duration_s": 470,
             "set_aside": [
                 {
                     "kind": "duplicate",
-                    "line": 866,
-                    "reason": "same link as \"DownStatus\" (line 810)",
+                    "line": 908,
+                    "reason": "same link as \"DownStatus\" (line 851)",
                     "name": "isitdownstatus",
                     "url": "https://isitdownstatus.com/"
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1319,
+                    "line": 1030,
+                    "reason": "6 cells where 5 are expected",
+                    "name": "Tool Chest Co",
+                    "url": null
+                },
+                {
+                    "kind": "unreadable",
+                    "line": 1341,
+                    "reason": "6 cells where 5 are expected",
+                    "name": "EU ETF Check",
+                    "url": null
+                },
+                {
+                    "kind": "unreadable",
+                    "line": 1380,
                     "reason": "6 cells where 5 are expected",
                     "name": "Metal Sentinel",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1353,
+                    "line": 1416,
                     "reason": "6 cells where 5 are expected",
                     "name": "TILLA",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1623,
+                    "line": 1697,
                     "reason": "6 cells where 5 are expected",
                     "name": "MapQuest",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1880,
+                    "line": 1958,
                     "reason": "6 cells where 5 are expected",
                     "name": "THC Open Mindfulness Resources",
                     "url": null
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2047,
-                    "reason": "same link as \"TasteDive\" (line 1186)",
+                    "line": 2136,
+                    "reason": "same link as \"TasteDive\" (line 1240)",
                     "name": "TasteDive",
                     "url": "https://tastedive.com/read/api"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2243,
-                    "reason": "same link as \"Quotable\" (line 930)",
+                    "line": 2338,
+                    "reason": "same link as \"Quotable\" (line 974)",
                     "name": "Quotable Quotes",
                     "url": "https://github.com/lukePeavey/quotable"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2369,
-                    "reason": "same link as \"NASA\" (line 2368)",
+                    "line": 2465,
+                    "reason": "same link as \"NASA\" (line 2464)",
                     "name": "NASA InSight",
                     "url": "https://api.nasa.gov/"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 3042,
-                    "reason": "same link as \"Open-Meteo\" (line 1215)",
+                    "line": 3160,
+                    "reason": "same link as \"Open-Meteo\" (line 1269)",
                     "name": "Open-Meteo",
                     "url": "https://open-meteo.com/"
                 }

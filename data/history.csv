@@ -2573,3 +2573,134 @@ date,event,url,name,detail
 2026-11-26,added,https://thesubtitledb.org/developer/api,The Subtitle Database,"Video, test responds"
 2026-11-26,test_result_changed,https://trakt.docs.apiary.io/,Trakt,server_error -> unreachable
 2026-11-26,test_result_changed,https://ugcdrop.com/api,UGCdrop,access_denied -> responds
+2026-12-03,test_result_changed,https://kitsu.docs.apiary.io/,Kitsu,server_error -> responds
+2026-12-03,added,https://colorid.org/api/,ColorID,"Art & Design, test responds"
+2026-12-03,added,https://drint.io/developers,Drint,"Art & Design, test responds"
+2026-12-03,added,https://jamframe.com/docs/api/,JamFrame,"Art & Design, test responds"
+2026-12-03,added,https://carbium.sh/docs,Carbium,"Blockchain, test responds"
+2026-12-03,test_result_changed,https://www.abibliadigital.com.br/en,A Bíblia Digital,server_error -> unreachable
+2026-12-03,added,https://bibleverse-api.com/docs/,Bible Verse,"Books, test responds"
+2026-12-03,added,https://openquran.app/en/developers,OpenQuran,"Books, test responds"
+2026-12-03,added,https://sovereignlogos.com/developers,Sovereign Logos,"Books, test responds"
+2026-12-03,added,https://belfirm.be/en/docs/,Belfirm,"Business, test responds"
+2026-12-03,test_result_changed,https://fundingsignals.net/docs,Funding Signals,responds -> server_error
+2026-12-03,added,https://hailtrades.com/for-agents,Hailtrades,"Business, test responds"
+2026-12-03,added,https://amlichvietnam.vn/developers,AmLichVietNam,"Calendar, test responds"
+2026-12-03,added,https://eventcompletion.com/agents,EventCompletion,"Calendar, test responds"
+2026-12-03,added,https://banipool.com/docs/api,BaniPool,"Cryptocurrency, test access_denied"
+2026-12-03,test_result_changed,https://coinigy.docs.apiary.io/,Coinigy,unreachable -> responds
+2026-12-03,added,https://coinstats.app/api-docs,CoinStats,"Cryptocurrency, test responds"
+2026-12-03,test_result_changed,https://www.cryptocompare.com/api#,CryptoCompare,access_denied -> unreachable
+2026-12-03,test_result_changed,https://rates.hirak.site/,Hirak Exchange Rates,responds -> access_denied
+2026-12-03,added,https://signalcheckerhq.org/leverage-ceiling/,Leverage Ceiling,"Cryptocurrency, test responds"
+2026-12-03,test_result_changed,https://doc.novadax.com/en-US/#introduction,NovaDax,server_error -> access_denied
+2026-12-03,added,https://docs.sodax.com/developers/http-api,SODAX,"Cryptocurrency, test responds"
+2026-12-03,added,https://crozax.com/press#api,CROZAX,"Currency Exchange, test responds"
+2026-12-03,test_result_changed,https://fulusly.soft9.us/developers,Fulusly,responds -> server_error
+2026-12-03,added,https://checkvatnumber.co.uk/vat-api,CheckVAT,"Data Validation, test responds"
+2026-12-03,added,https://qelka.com/docs,Qelka,"Data Validation, test responds"
+2026-12-03,added,https://be.12hpy.com/docs/api,12happy,"Development, test responds"
+2026-12-03,test_result_changed,https://blynkapi.docs.apiary.io/#,Blynk-Cloud,server_error -> responds
+2026-12-03,added,https://docs.enrichednow.com/,EnrichedNow,"Development, test responds"
+2026-12-03,test_result_changed,https://framejet.dev/docs,Framejet,server_error -> client_error
+2026-12-03,test_result_changed,https://www.getping.info/,GETPing,unreachable -> not_found
+2026-12-03,test_result_changed,https://keyvalue.immanuel.co/,Keyvalue,responds -> server_error
+2026-12-03,test_result_changed,https://macaddress.io/api,MAC address vendor lookup,unreachable -> server_error
+2026-12-03,added,https://nameocean.net/developers/api/#op-whoisLookup,NameOcean WHOIS,"Development, test responds"
+2026-12-03,test_result_changed,https://octocrawl.dev/docs/reference/,Octocrawl,responds -> server_error
+2026-12-03,added,https://qrlanza.com/free-qr-code-api,QRlanza,"Development, test responds"
+2026-12-03,added,https://urlchart.com/,UrlChart,"Development, test responds"
+2026-12-03,test_result_changed,https://api.assinafy.com.br/v1/docs,Assinafy,access_denied -> responds
+2026-12-03,added,https://editpdf.tools/compress-pdf-api,EditPDF Tools,"Documents & Productivity, test responds"
+2026-12-03,added,https://makespdf.com/docs/api,makesPDF,"Documents & Productivity, test responds"
+2026-12-03,added,https://texttoolsai.org/,TexToolsAI,"Documents & Productivity, test responds"
+2026-12-03,test_result_changed,https://thirds.ai/docs/api,Thirds,responds -> not_found
+2026-12-03,added,https://vend-id.com/sdk/docs,VendID MRZ,"Documents & Productivity, test responds"
+2026-12-03,added,https://emailverifier.dev/docs/api,Email Verifier,"Email, test responds"
+2026-12-03,added,https://mytempmail.cc/developers/,MyTempMail,"Email, test responds"
+2026-12-03,added,https://sendfinery.com/docs,Sendfinery,"Email, test responds"
+2026-12-03,added,https://www.zerobounce.net/docs/,ZeroBounce,"Email, test responds"
+2026-12-03,test_result_changed,https://api.aakhilv.me/,Fun Fact,access_denied -> unreachable
+2026-12-03,added,https://suumer.com/api,Suumer,"Events, test access_denied"
+2026-12-03,added,https://descriptorapi.com/docs,DescriptorAPI,"Finance, test responds"
+2026-12-03,added,https://github.com/trifectasignals/fear-gauge-feed,Fear Gauge by Trifecta Signals,"Finance, test responds"
+2026-12-03,added,https://happyai.today/developers/,HAI Composite,"Finance, test responds"
+2026-12-03,added,https://investboard.com/calculators/api,Investboard Public Calculators,"Finance, test responds"
+2026-12-03,added,https://vivlica.vivlica.workers.dev/docs/api,Japan Alternative Data (EDINET),"Finance, test responds"
+2026-12-03,added,https://numbers.sg/developers/,"Numbers, Singapore","Finance, test responds"
+2026-12-03,added,https://t21.one/en/developers/,T21,"Finance, test responds"
+2026-12-03,added,https://github.com/trifectasignals/oscillator-feed,Trifecta Oscillator,"Finance, test responds"
+2026-12-03,added,https://yieldterminalpro.com/developers,YieldTerminal Pro,"Finance, test responds"
+2026-12-03,added,https://healthyfastfood.org/developers,HealthyFastFood,"Food & Drink, test responds"
+2026-12-03,added,https://www.prijsprofeet.nl/api,PrijsProfeet,"Food & Drink, test access_denied"
+2026-12-03,added,https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge,ActivityForge,"Games & Comics, test responds"
+2026-12-03,added,https://cubeyay.com/cube-solver-api/,Cubeyay,"Games & Comics, test responds"
+2026-12-03,added,https://rustbuddy.dev/developers,RustBuddy,"Games & Comics, test responds"
+2026-12-03,test_result_changed,https://mineseedfinder.vercel.app/seedfinder,SeedFinder,client_error -> responds
+2026-12-03,added,https://docs.theboardgamedb.com/,The Board Game Database,"Games & Comics, test responds"
+2026-12-03,test_result_changed,https://unicum.gg/docs,Unicum,responds -> access_denied
+2026-12-03,test_result_changed,https://bdapis.com/,BdAPIs,responds -> client_error
+2026-12-03,added,https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse,Geloky,"Geocoding, test responds"
+2026-12-03,test_result_changed,https://geokeo.com/,Geokeo,responds -> unreachable
+2026-12-03,test_result_changed,https://www.ipvigilante.com/,IP Vigilante,responds -> access_denied
+2026-12-03,added,https://www.ipdatum.com/docs,IPDatum,"Geocoding, test responds"
+2026-12-03,added,https://ipidb.com/docs,IPIDB,"Geocoding, test responds"
+2026-12-03,added,https://parseaddr.com/docs,ParseAddr,"Geocoding, test responds"
+2026-12-03,added,https://postalcr.dev/en/api/,PostalCR,"Geocoding, test responds"
+2026-12-03,test_result_changed,https://ayesandnoes.co.uk/developers,Ayes and Noes,responds -> unreachable
+2026-12-03,added,https://india-gi-tags-api.vercel.app/docs,India GI Tags,"Government, test responds"
+2026-12-03,added,https://api-publica.obrasgov.gestao.gov.br/obras/docs,Obrasgov,"Government, test responds"
+2026-12-03,test_result_changed,https://datos.gob.ar/,"Open Government, Argentina",responds -> unreachable
+2026-12-03,test_result_changed,https://www.govdata.de/daten/-/details/govdata-metadatenkatalog,"Open Government, Germany",client_error -> responds
+2026-12-03,test_result_changed,https://dabloons.net/llms.txt,Dabloons,responds -> unreachable
+2026-12-03,test_result_changed,https://presentofai.com/developers,Present of AI,responds -> access_denied
+2026-12-03,added,https://adapterspot.com/en/api/,AdapterSpot,"Machine Learning, test responds"
+2026-12-03,added,https://clipcloud.cliplabs.top/docs/,ClipCloud,"Machine Learning, test responds"
+2026-12-03,added,https://docs.fish.audio/api-reference/introduction,Fish Audio,"Machine Learning, test responds"
+2026-12-03,added,https://inferindex.dev/en/api,InferIndex,"Machine Learning, test responds"
+2026-12-03,added,https://justtranscribe.ai/developers,JustTranscribe,"Machine Learning, test responds"
+2026-12-03,added,https://llmtr.com/docs/en/quickstart/,LLMTR,"Machine Learning, test responds"
+2026-12-03,added,https://nrouter.ai/docs,nRouter,"Machine Learning, test responds"
+2026-12-03,added,https://hearthis.at/api/,Hearthis,"Music, test responds"
+2026-12-03,test_result_changed,https://lyricsovh.docs.apiary.io/,Lyrics.ovh,server_error -> responds
+2026-12-03,added,https://lyricsfeast.com/charts-api.html,LyricsFeast Charts,"Music, test access_denied"
+2026-12-03,added,https://developer.playscan.app/docs,PlayScan,"Music, test responds"
+2026-12-03,added,https://staticradio.app/developers,Static Radio,"Music, test responds"
+2026-12-03,added,https://cropauth-api.axolo6.workers.dev/,cropauth,"Open Data, test responds"
+2026-12-03,added,https://api.errata.page/docs/,Errata Air Alerts,"Open Data, test responds"
+2026-12-03,added,https://everyversion.net/api/,Everyversion,"Open Data, test responds"
+2026-12-03,added,https://bestneoclouds.com/gpu-price-index/,GPU Price Index,"Open Data, test responds"
+2026-12-03,added,https://api.koreapropertydata.com/docs,Korea Real Estate,"Open Data, test responds"
+2026-12-03,added,https://pc2f.cc/docs.html,PC28,"Open Data, test responds"
+2026-12-03,test_result_changed,https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00,TIPO,responds -> access_denied
+2026-12-03,added,https://docs.proweblook.com/api-reference/phone-validation,ProWebLook,"Phone, test responds"
+2026-12-03,test_result_changed,https://tinify.dev/developers,Tinify.dev,responds -> not_found
+2026-12-03,added,https://starport.im/data/api,Starport,"Science & Math, test responds"
+2026-12-03,added,https://vpsscouter.com/data,VPS Scouter,"Science & Math, test responds"
+2026-12-03,added,https://flightrecorder.getingeniousai.com/openapi.json,Agent Flight Recorder,"Security, test responds"
+2026-12-03,added,https://boundaryvault.getingeniousai.com/openapi.json,BoundaryVault,"Security, test responds"
+2026-12-03,added,https://api.first.org/epss/,EPSS,"Security, test responds"
+2026-12-03,added,https://rogue-defense.getingeniousai.com/openapi.json,Rogue-Agent Defense,"Security, test responds"
+2026-12-03,added,https://trustgate.getingeniousai.com/openapi.json,TrustGate,"Security, test responds"
+2026-12-03,added,https://compsapi.com/docs,CompsAPI,"Shopping, test responds"
+2026-12-03,added,https://www.prezzinvista.it/developers/,Prezzi in Vista,"Shopping, test responds"
+2026-12-03,added,https://ampost.io/docs,Ampost,"Social, test responds"
+2026-12-03,added,https://egctracker.com/docs,EGC Tracker,"Social, test access_denied"
+2026-12-03,added,https://socialapi.sh/docs,SocialAPI,"Social, test responds"
+2026-12-03,added,https://socialtap.dev/docs/,SocialTap,"Social, test responds"
+2026-12-03,test_result_changed,https://vk.com/dev/sites,vk,unreachable -> responds
+2026-12-03,added,https://sportsdataplatform.me/docs,Sports Data Platform,"Sports & Fitness, test responds"
+2026-12-03,test_result_changed,https://translate.hirak.site/,Hirak Translation,access_denied -> responds
+2026-12-03,added,https://cdldotguide.com/developers/,CDL Waypoint,"Transportation, test responds"
+2026-12-03,added,https://gaduin.com/docs/api,GADUIN,"Transportation, test responds"
+2026-12-03,added,https://rushhourplanner.com/openapi.json,Rush Hour Planner,"Transportation, test responds"
+2026-12-03,test_result_changed,https://bkkfutar.docs.apiary.io/,"Transport for Budapest, Hungary",server_error -> responds
+2026-12-03,added,https://travelino.com/developers/,Travelino,"Transportation, test responds"
+2026-12-03,test_result_changed,https://shrtlnk.dev/,Shrtlnk,unreachable -> responds
+2026-12-03,added,https://censusev.com/api/v1,Census EV,"Vehicle, test responds"
+2026-12-03,added,https://oilandmiles.com/developers,Oil & Miles,"Vehicle, test responds"
+2026-12-03,test_result_changed,https://trakt.docs.apiary.io/,Trakt,unreachable -> responds
+2026-12-03,added,https://tubepull.com/developers/docs,TubePull,"Video, test responds"
+2026-12-03,added,https://rapidapi.com/calmlet/api/global-weather-api5,Global Weather,"Weather, test responds"
+2026-12-03,added,https://tides.watch/api/,tides.watch,"Weather, test responds"
+2026-12-03,removed,https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest,CoinStats,no longer in the list

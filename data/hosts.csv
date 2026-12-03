@@ -1,12 +1,12 @@
 host,api_count,categories,result,responding_count
-github.com,118,Animals | Anime | Art & Design | Blockchain | Books | Calendar | Cloud Storage & File Sharing | Cryptocurrency | Currency Exchange | Development | Dictionaries | Entertainment | Environment | Finance | Food & Drink | Games & Comics | Geocoding | Government | Health | Jobs | Machine Learning | Music | News | Open Data | Open Source Projects | Personality | Phone | Photography | Science & Math | Security | Shopping | Social | Sports & Fitness | Transportation | URL Shorteners | Video | Weather,responds,113
-rapidapi.com,35,Anime | Anti-Malware | Cryptocurrency | Data Validation | Development | Documents & Productivity | Email | Finance | Food & Drink | Games & Comics | Geocoding | Health | Jobs | Machine Learning | News | Open Data | Security | Shopping | Sports & Fitness | Text Analysis | Transportation | Vehicle | Video,responds,35
+github.com,120,Animals | Anime | Art & Design | Blockchain | Books | Calendar | Cloud Storage & File Sharing | Cryptocurrency | Currency Exchange | Development | Dictionaries | Entertainment | Environment | Finance | Food & Drink | Games & Comics | Geocoding | Government | Health | Jobs | Machine Learning | Music | News | Open Data | Open Source Projects | Personality | Phone | Photography | Science & Math | Security | Shopping | Social | Sports & Fitness | Transportation | URL Shorteners | Video | Weather,responds,115
+rapidapi.com,38,Anime | Anti-Malware | Cryptocurrency | Data Validation | Development | Documents & Productivity | Email | Finance | Food & Drink | Games & Comics | Geocoding | Health | Jobs | Machine Learning | News | Open Data | Security | Shopping | Sports & Fitness | Text Analysis | Transportation | Vehicle | Video | Weather,responds,38
 developers.google.com,17,Anti-Malware | Books | Business | Calendar | Cloud Storage & File Sharing | Development | Geocoding | Photography | Social | Video,responds,17
-documenter.getpostman.com,6,Animals | Cryptocurrency | Games & Comics | Health | Jobs,responds,6
 sthan.io,6,Data Validation | Geocoding,responds,6
 www.abstractapi.com,6,Calendar | Development | Email | Finance | Geocoding | Phone,responds,6
 apilayer.com,5,Calendar | Documents & Productivity | Finance | Photography,responds,5
 dataandapis.com,5,Business | Finance | Health | Security | Shopping,responds,5
+documenter.getpostman.com,5,Animals | Cryptocurrency | Games & Comics | Health | Jobs,responds,5
 tenders.guru,5,Business,unreachable,0
 apify.com,4,Jobs | Sports & Fitness,responds,3
 docs.microsoft.com,4,Continuous Integration | Development | Social,responds,4
@@ -49,6 +49,7 @@ acenes-of-sparta.pages.dev,1,Books,responds,1
 acesapi.com,1,Sports & Fitness,responds,1
 acnhapi.com,1,Games & Comics,unreachable,0
 actinia.mundialis.de,1,Geocoding,responds,1
+adapterspot.com,1,Machine Learning,responds,1
 addressmock.com,1,Test Data,responds,1
 adresse.data.gouv.fr,1,Geocoding,responds,1
 aerviklabs.com,1,Government,responds,1
@@ -88,6 +89,8 @@ alphagrowth.io,1,Cryptocurrency,responds,1
 alquran.cloud,1,Books,responds,1
 amazonscraperapi.com,1,Development,responds,1
 amiiboapi.com,1,Games & Comics,responds,1
+amlichvietnam.vn,1,Calendar,responds,1
+ampost.io,1,Social,responds,1
 anapioficeandfire.com,1,Video,responds,1
 aniapi.com,1,Anime,access_denied,0
 anon.li,1,Email,responds,1
@@ -102,16 +105,17 @@ api-docs.pgamerx.com,1,Development,unreachable,0
 api-mint.hoiwan.workers.dev,1,Currency Exchange,not_found,0
 api-portal.systembolaget.se,1,Food & Drink,unreachable,0
 api-production-24833.up.railway.app,1,Business,responds,1
+api-publica.obrasgov.gestao.gov.br,1,Government,responds,1
 api-reference.shutterstock.com,1,Photography,responds,1
 api-thirukkural.web.app,1,Books,responds,1
 api.181649.com,1,Open Data,responds,1
-api.aakhilv.me,1,Entertainment,access_denied,0
+api.aakhilv.me,1,Entertainment,unreachable,0
 api.adviceslip.com,1,Personality,responds,1
 api.agentdatahub.de,1,Open Data,responds,1
 api.amethyste.moe,1,Art & Design,unreachable,0
 api.arcsecond.io,1,Science & Math,responds,1
 api.artic.edu,1,Art & Design,responds,1
-api.assinafy.com.br,1,Documents & Productivity,access_denied,0
+api.assinafy.com.br,1,Documents & Productivity,responds,1
 api.astroway.info,1,Personality,responds,1
 api.astroworldmc.com,1,Games & Comics,responds,1
 api.attestwire.com,1,Data Validation,responds,1
@@ -136,7 +140,9 @@ api.docs.import.io,1,Development,responds,1
 api.doge-meme.lol,1,Social,unreachable,0
 api.domainsdb.info,1,Development,responds,1
 api.duckduckgo.com,1,Development,responds,1
+api.errata.page,1,Open Data,responds,1
 api.exchange.cryptomkt.com,1,Cryptocurrency,unreachable,0
+api.first.org,1,Security,responds,1
 api.funtranslations.com,1,Games & Comics,access_denied,0
 api.ganjoor.net,1,Books,responds,1
 api.generadordni.es,1,Test Data,responds,1
@@ -151,6 +157,7 @@ api.imgbb.com,1,Cloud Storage & File Sharing,responds,1
 api.inaturalist.org,1,Science & Math,responds,1
 api.ipma.pt,1,Weather,responds,1
 api.joshuaproject.net,1,Open Data,responds,1
+api.koreapropertydata.com,1,Open Data,responds,1
 api.kpainter.ai,1,Video,responds,1
 api.le-systeme-solaire.net,1,Science & Math,responds,1
 api.lifestep.io,1,Development,responds,1
@@ -255,25 +262,30 @@ avaandmed.eesti.ee,1,Government,responds,1
 avatar.waldrand.dev,1,Test Data,access_denied,0
 avatars.dicebear.com,1,Test Data,responds,1
 aviationstack.com,1,Transportation,responds,1
-ayesandnoes.co.uk,1,Government,responds,1
+ayesandnoes.co.uk,1,Government,unreachable,0
 babydata.co.uk,1,Health,responds,1
 baconipsum.com,1,Test Data,responds,1
 baconmockup.com,1,Food & Drink,responds,1
 ballranks.com,1,Sports & Fitness,responds,1
 bandcamp.com,1,Music,responds,1
+banipool.com,1,Cryptocurrency,access_denied,0
 banks.complianceassessmenttool.com,1,Security,responds,1
 battuta.medunes.net,1,Geocoding,responds,1
 bayan.alwa7i.com,1,Books,responds,1
 bazaar.abuse.ch,1,Anti-Malware,responds,1
-bdapis.com,1,Geocoding,responds,1
+bdapis.com,1,Geocoding,client_error,0
+be.12hpy.com,1,Development,responds,1
 beeceptor.com,1,Development,responds,1
+belfirm.be,1,Business,responds,1
 best-tempmail.com,1,Email,responds,1
 bestbuyapis.github.io,1,Shopping,responds,1
+bestneoclouds.com,1,Open Data,responds,1
 beta.developer.spotify.com,1,Music,responds,1
 betbetter.world,1,Sports & Fitness,responds,1
 bettip.co.za,1,Development,responds,1
 bewary.app,1,Anti-Malware,responds,1
 bible-api.com,1,Books,responds,1
+bibleverse-api.com,1,Books,responds,1
 bigdataexplained.com,1,Open Data,responds,1
 bikereliability.co.uk,1,Vehicle,responds,1
 billionairetracker.us,1,Finance,responds,1
@@ -287,7 +299,7 @@ bitcoinyield.co,1,Cryptocurrency,not_found,0
 bitculator.com,1,Cryptocurrency,access_denied,0
 bittrex.github.io,1,Cryptocurrency,not_found,0
 bitwarden.com,1,Security,responds,1
-bkkfutar.docs.apiary.io,1,Transportation,server_error,0
+bkkfutar.docs.apiary.io,1,Transportation,responds,1
 bklink.uk,1,Development,responds,1
 blague.xyz,1,Development,responds,1
 blazephoenix.xyz,1,Cryptocurrency,responds,1
@@ -295,7 +307,7 @@ blitapp.com,1,Development,responds,1
 block.io,1,Cryptocurrency,responds,1
 blockfrost.io,1,Cryptocurrency,responds,1
 blocklottos.com,1,Cryptocurrency,responds,1
-blynkapi.docs.apiary.io,1,Development,server_error,0
+blynkapi.docs.apiary.io,1,Development,responds,1
 bnb.data.bl.uk,1,Books,unreachable,0
 boardgamegeek.com,1,Games & Comics,access_denied,0
 bobs-burgers-api-ui.herokuapp.com,1,Video,server_error,0
@@ -304,6 +316,7 @@ boltpatternhq.com,1,Vehicle,responds,1
 bored-api.appbrewery.com,1,Development,responds,1
 botlero.com,1,Science & Math,responds,1
 botsarchive.com,1,Open Data,responds,1
+boundaryvault.getingeniousai.com,1,Security,responds,1
 bountycheck.vercel.app,1,Development,responds,1
 boxerbook.com,1,Sports & Fitness,client_error,0
 brainshop.ai,1,Development,access_denied,0
@@ -338,6 +351,7 @@ calorieninjas.com,1,Food & Drink,responds,1
 canadaservicemap.ca,1,Government,responds,1
 canienter.com,1,Transportation,responds,1
 capev2.readthedocs.io,1,Anti-Malware,responds,1
+carbium.sh,1,Blockchain,responds,1
 carbon-intensity.github.io,1,Environment,responds,1
 cardbincheck.com,1,Finance,responds,1
 cardzmarketcap.com,1,Games & Comics,responds,1
@@ -351,8 +365,10 @@ catfact.ninja,1,Animals,responds,1
 cazimi.live,1,Science & Math,responds,1
 cbu.uz,1,Currency Exchange,responds,1
 ccdb.hemiola.com,1,Dictionaries,responds,1
+cdldotguide.com,1,Transportation,responds,1
 ce.judge0.com,1,Programming,responds,1
 ceadigital.io,1,Business,responds,1
+censusev.com,1,Vehicle,responds,1
 cep.la,1,Geocoding,unreachable,0
 cf-workers-demo.pianfox345.workers.dev,1,Development,responds,1
 chain.link,1,Blockchain,responds,1
@@ -361,6 +377,7 @@ changelogs.md,1,Development,unreachable,0
 chargealong.io,1,Transportation,responds,1
 charityapi.orghunter.com,1,Business,responds,1
 chartbytes.meridian-digital.pro,1,Development,responds,1
+checkvatnumber.co.uk,1,Data Validation,responds,1
 checkwaitingtimes.co.uk,1,Health,responds,1
 cheetaho.com,1,Photography,access_denied,0
 chempirical.com,1,Science & Math,responds,1
@@ -380,6 +397,7 @@ cleartracedata.com,1,Blockchain,responds,1
 cleverutils.com,1,Documents & Productivity,responds,1
 cli.com,1,URL Shorteners,responds,1
 clickup.com,1,Documents & Productivity,responds,1
+clipcloud.cliplabs.top,1,Machine Learning,responds,1
 clips.vocaflare.com,1,Dictionaries,responds,1
 clockify.me,1,Documents & Productivity,responds,1
 cloudconvert.com,1,Documents & Productivity,responds,1
@@ -391,25 +409,28 @@ codedetectionapi.runtime.dev,1,Text Analysis,unreachable,0
 codeforces.com,1,Programming,access_denied,0
 codestats.net,1,Documents & Productivity,responds,1
 coffee.alexflipnote.dev,1,Food & Drink,responds,1
-coinigy.docs.apiary.io,1,Cryptocurrency,unreachable,0
+coinigy.docs.apiary.io,1,Cryptocurrency,responds,1
 coinlayer.com,1,Cryptocurrency,responds,1
 coinlib.io,1,Cryptocurrency,responds,1
 coinlobster.com,1,Cryptocurrency,responds,1
 coinmarketcap.com,1,Cryptocurrency,responds,1
 coinnudge.site,1,Cryptocurrency,unreachable,0
 coinremitter.com,1,Cryptocurrency,access_denied,0
+coinstats.app,1,Cryptocurrency,responds,1
 coinxview.com,1,Cryptocurrency,responds,1
 collection.cooperhewitt.org,1,Art & Design,access_denied,0
 collegecalcai.com,1,Open Data,responds,1
 collegefootballdata.com,1,Sports & Fitness,responds,1
 collegescorecard.ed.gov,1,Open Data,access_denied,0
 color.serialif.com,1,Development,responds,1
+colorid.org,1,Art & Design,responds,1
 colormind.io,1,Art & Design,responds,1
 comicvine.gamespot.com,1,Games & Comics,responds,1
 compabase.com,1,Business,responds,1
 completecriminalchecks.com,1,Security,responds,1
 compressgif.net,1,Photography,responds,1
 compresso.space,1,Photography,responds,1
+compsapi.com,1,Shopping,responds,1
 computecomparison.com,1,Development,responds,1
 congressinvests.com,1,Finance,responds,1
 console.groq.com,1,Machine Learning,responds,1
@@ -443,7 +464,9 @@ crates.io,1,Development,not_found,0
 crawlbrulee.com,1,Development,responds,1
 creativecommons.tankerkoenig.de,1,Transportation,responds,1
 crimedata.dev,1,Government,responds,1
+cropauth-api.axolo6.workers.dev,1,Open Data,responds,1
 crossuniverse.psychpsyo.com,1,Games & Comics,access_denied,0
+crozax.com,1,Currency Exchange,responds,1
 cruise-itinerary.com,1,Transportation,responds,1
 cruisefeed.io,1,Transportation,responds,1
 crxcavator.io,1,Security,unreachable,0
@@ -452,6 +475,7 @@ cryptodataapi.com,1,Cryptocurrency,responds,1
 cryptokeyhole.com,1,Cryptocurrency,responds,1
 csr.plus,1,Security,responds,1
 ctext.org,1,Dictionaries,responds,1
+cubeyay.com,1,Games & Comics,responds,1
 curatorsearch.com,1,Jobs,responds,1
 curlshot.com,1,Development,responds,1
 currencybeacon.com,1,Currency Exchange,responds,1
@@ -462,7 +486,7 @@ currentsapi.services,1,News,responds,1
 cutt.ly,1,URL Shorteners,responds,1
 cuttingtoolsai.eu,1,Open Data,responds,1
 cws.correios.com.br,1,Tracking,responds,1
-dabloons.net,1,Jobs,responds,1
+dabloons.net,1,Jobs,unreachable,0
 dados.gov.pt,1,Government,responds,1
 dadosabertos.bcb.gov.br,1,Government,responds,1
 dadosabertos.camara.leg.br,1,Government,responds,1
@@ -516,7 +540,7 @@ datamall.lta.gov.sg,1,Transportation,responds,1
 datausa.io,1,Government,responds,1
 date.nager.at,1,Calendar,responds,1
 daten.berlin.de,1,Government,access_denied,0
-datos.gob.ar,1,Government,responds,1
+datos.gob.ar,1,Government,unreachable,0
 datos.gob.es,1,Government,responds,1
 datos.gob.mx,1,Government,access_denied,0
 db.ygoprodeck.com,1,Games & Comics,responds,1
@@ -531,6 +555,7 @@ defencelevel.com,1,Security,responds,1
 defillama.com,1,Cryptocurrency,access_denied,0
 deividfortuna.github.io,1,Vehicle,responds,1
 demo.totalshiftleft.ai,1,Test Data,responds,1
+descriptorapi.com,1,Finance,responds,1
 designer.mocky.io,1,Development,unreachable,0
 detectlanguage.com,1,Text Analysis,responds,1
 dev-portal.at.govt.nz,1,Transportation,responds,1
@@ -591,6 +616,7 @@ developer.olx.pl,1,Shopping,access_denied,0
 developer.orionhealth.io,1,Health,responds,1
 developer.osf.io,1,Science & Math,responds,1
 developer.oxforddictionaries.com,1,Dictionaries,responds,1
+developer.playscan.app,1,Music,responds,1
 developer.postnord.com,1,Tracking,responds,1
 developer.pubg.com,1,Games & Comics,responds,1
 developer.rainbow.ai,1,Weather,responds,1
@@ -681,7 +707,7 @@ districtapi.dev,1,Government,responds,1
 dns.lifestep.io,1,Development,responds,1
 doc.cheap,1,Documents & Productivity,responds,1
 doc.navitia.io,1,Transportation,responds,1
-doc.novadax.com,1,Cryptocurrency,server_error,0
+doc.novadax.com,1,Cryptocurrency,access_denied,0
 docs.0x.org,1,Cryptocurrency,responds,1
 docs.7digital.com,1,Music,responds,1
 docs.abuseipdb.com,1,Anti-Malware,responds,1
@@ -722,7 +748,9 @@ docs.descripio.com,1,Shopping,responds,1
 docs.docker.com,1,Development,responds,1
 docs.dydx.exchange,1,Cryptocurrency,responds,1
 docs.emailrep.io,1,Security,responds,1
+docs.enrichednow.com,1,Development,responds,1
 docs.firmsapi.com,1,Government,responds,1
+docs.fish.audio,1,Machine Learning,responds,1
 docs.flowdash.com,1,Documents & Productivity,responds,1
 docs.formfeed.dev,1,Documents & Productivity,responds,1
 docs.forza-api.tk,1,Games & Comics,unreachable,0
@@ -777,6 +805,7 @@ docs.pinata.cloud,1,Cloud Storage & File Sharing,responds,1
 docs.poloniex.com,1,Cryptocurrency,responds,1
 docs.potterdb.com,1,Entertainment,responds,1
 docs.pro.coinbase.com,1,Cryptocurrency,responds,1
+docs.proweblook.com,1,Phone,responds,1
 docs.publora.com,1,Social,responds,1
 docs.requesty.ai,1,Machine Learning,responds,1
 docs.satnogs.org,1,Science & Math,responds,1
@@ -785,6 +814,7 @@ docs.scanii.com,1,Anti-Malware,responds,1
 docs.sendgrid.com,1,Email,responds,1
 docs.sequenzy.com,1,Email,responds,1
 docs.shumi.ai,1,Cryptocurrency,responds,1
+docs.sodax.com,1,Cryptocurrency,responds,1
 docs.solana.com,1,Cryptocurrency,client_error,0
 docs.solidping.io,1,Development,responds,1
 docs.speakai.co,1,Machine Learning,responds,1
@@ -795,6 +825,7 @@ docs.suprsend.com,1,Development,responds,1
 docs.talordata.com,1,Development,responds,1
 docs.talroo.com,1,Jobs,responds,1
 docs.tebex.io,1,Games & Comics,responds,1
+docs.theboardgamedb.com,1,Games & Comics,responds,1
 docs.thecatapi.com,1,Animals,responds,1
 docs.together.ai,1,Machine Learning,responds,1
 docs.tomorrow.io,1,Weather,responds,1
@@ -820,6 +851,7 @@ dotsweep.com,1,Development,responds,1
 doughmatrix.com,1,Food & Drink,responds,1
 downforjustmeoreveryone.com,1,Development,unreachable,0
 drillr.ai,1,Finance,responds,1
+drint.io,1,Art & Design,responds,1
 dropmail.me,1,Email,responds,1
 duceusapi.com,1,Finance,responds,1
 dudelytics.com,1,Cryptocurrency,responds,1
@@ -836,11 +868,14 @@ ecourtsindia.com,1,Government,responds,1
 edgrapi.com,1,Government,responds,1
 editalmd.com,1,Government,responds,1
 editor.codecogs.com,1,Science & Math,responds,1
+editpdf.tools,1,Documents & Productivity,responds,1
+egctracker.com,1,Social,access_denied,0
 eidosspeech.xyz,1,Text Analysis,responds,1
 eklitre.pk,1,Open Data,responds,1
 election.org,1,Government,responds,1
 email-spam-tester.com,1,Email,responds,1
 email.lifestep.io,1,Email,responds,1
+emailverifier.dev,1,Email,responds,1
 emel.city-platform.com,1,Transportation,unreachable,0
 emissaoja.com.br,1,Documents & Productivity,responds,1
 en.fofa.info,1,Security,responds,1
@@ -860,6 +895,8 @@ europepmc.org,1,Science & Math,access_denied,0
 eurovalidate.com,1,Business,responds,1
 ev-charging-stations-api.vercel.app,1,Transportation,responds,1
 eva.pingutil.com,1,Email,responds,1
+eventcompletion.com,1,Calendar,responds,1
+everyversion.net,1,Open Data,responds,1
 evilinsult.com,1,Open Source Projects,access_denied,0
 exactcup.github.io,1,Food & Drink,responds,1
 exchangerate.dev,1,Currency Exchange,responds,1
@@ -898,6 +935,7 @@ fixer.io,1,Currency Exchange,responds,1
 fixragent.com,1,Machine Learning,responds,1
 flakyapi.dev,1,Test Data,responds,1
 flatmark.dev,1,Documents & Productivity,unreachable,0
+flightrecorder.getingeniousai.com,1,Security,responds,1
 floorguard-kappa.vercel.app,1,Finance,responds,1
 flyitalyadsb.com,1,Transportation,access_denied,0
 food-info.org,1,Food & Drink,access_denied,0
@@ -906,7 +944,7 @@ forismatic.com,1,Personality,unreachable,0
 formulae.brew.sh,1,Development,responds,1
 fortnitetracker.com,1,Games & Comics,access_denied,0
 fourtonfish.com,1,Geocoding,responds,1
-framejet.dev,1,Development,server_error,0
+framejet.dev,1,Development,client_error,0
 frankfurter.dev,1,Currency Exchange,responds,1
 fraudcoins.com,1,Cryptocurrency,responds,1
 fred.stlouisfed.org,1,Finance,responds,1
@@ -916,13 +954,14 @@ freehire.dev,1,Jobs,responds,1
 freeqrly.com,1,Development,access_denied,0
 freesound.org,1,Music,responds,1
 frontaccounting.com,1,Finance,responds,1
-fulusly.soft9.us,1,Currency Exchange,responds,1
+fulusly.soft9.us,1,Currency Exchange,server_error,0
 fundbiz.co.uk,1,Finance,responds,1
-fundingsignals.net,1,Business,responds,1
+fundingsignals.net,1,Business,server_error,0
 futuresclock.com,1,Finance,responds,1
 fxnewsbias.com,1,Finance,responds,1
 fxpeek.com,1,Currency Exchange,responds,1
 fynepdf.com,1,Documents & Productivity,responds,1
+gaduin.com,1,Transportation,responds,1
 galaxymovies.app,1,Video,access_denied,0
 gameofthronesquotes.xyz,1,Video,responds,1
 gankdat.com,1,Government,responds,1
@@ -942,7 +981,7 @@ geodata.gov.gr,1,Geocoding,unreachable,0
 geodata.gov.hk,1,Geocoding,unreachable,0
 geodb-cities-api.wirefreethought.com,1,Geocoding,responds,1
 geographql.netlify.app,1,Geocoding,responds,1
-geokeo.com,1,Geocoding,responds,1
+geokeo.com,1,Geocoding,unreachable,0
 geoscoreapi.com,1,Text Analysis,responds,1
 getcloseknit.com,1,Open Data,responds,1
 getdaleelak.com,1,Currency Exchange,responds,1
@@ -985,13 +1024,17 @@ gyazo.com,1,Cloud Storage & File Sharing,responds,1
 gzw-data.vercel.app,1,Games & Comics,responds,1
 hackmyip.com,1,Geocoding,responds,1
 hail-history-noaa.netlify.app,1,Weather,responds,1
+hailtrades.com,1,Business,responds,1
 handbook.opendata.swiss,1,Government,responds,1
+happyai.today,1,Finance,responds,1
 hashable.space,1,Security,unreachable,0
 hashnode.com,1,Social,responds,1
 hasura.io,1,Development,responds,1
 haulierscope.co.uk,1,Transportation,responds,1
 haveibeenpwned.com,1,Security,responds,1
 hea.thebus.org,1,Transportation,responds,1
+healthyfastfood.org,1,Food & Drink,responds,1
+hearthis.at,1,Music,responds,1
 hearthstoneapi.com,1,Games & Comics,responds,1
 helious.io,1,Finance,responds,1
 helipaddy.com,1,Vehicle,responds,1
@@ -1045,9 +1088,11 @@ improvmx.com,1,Email,responds,1
 imsea.herokuapp.com,1,Photography,not_found,0
 inboxsink.com,1,Email,responds,1
 indexagentica.com,1,Development,responds,1
+india-gi-tags-api.vercel.app,1,Government,responds,1
 india-lgd-index-api.vercel.app,1,Government,responds,1
 indianpincode.com,1,Government,unreachable,0
 indiarestros.com,1,Food & Drink,responds,1
+inferindex.dev,1,Machine Learning,responds,1
 info.arxiv.org,1,Science & Math,responds,1
 infranode.dev,1,Open Data,responds,1
 infura.io,1,Cryptocurrency,responds,1
@@ -1057,6 +1102,7 @@ intel.twzrd.xyz,1,Blockchain,responds,1
 internetdb.shodan.io,1,Security,responds,1
 interpol.api.bund.dev,1,Government,responds,1
 intrinio.com,1,Finance,responds,1
+investboard.com,1,Finance,responds,1
 invoicein.peculiar.systems,1,Business,responds,1
 invovate.com,1,Business,responds,1
 invowerk.dev,1,Data Validation,responds,1
@@ -1072,6 +1118,7 @@ ipfind.io,1,Development,access_denied,0
 ipgeolocation.io,1,Geocoding,responds,1
 ipgeolocationapi.io,1,Geocoding,server_error,0
 ipguardian.net,1,Security,responds,1
+ipidb.com,1,Geocoding,responds,1
 ipkit.dev,1,Geocoding,responds,1
 iplocation.hirak.site,1,Geocoding,responds,1
 iplogs.com,1,Security,responds,1
@@ -1089,6 +1136,7 @@ isitdownstatus.com,1,Development,client_error,0
 ismalicious.com,1,Security,responds,1
 isro.vercel.app,1,Science & Math,responds,1
 itsthisforthat.com,1,Test Data,unreachable,0
+jamframe.com,1,Art & Design,responds,1
 japan-places.local-connect-design.trade,1,Geocoding,responds,1
 jaydemks.github.io,1,Government,responds,1
 jikan.moe,1,Anime,responds,1
@@ -1109,6 +1157,7 @@ jsonbin.io,1,Development,responds,1
 jsonfabrica.com,1,Test Data,access_denied,0
 jstash.app,1,Development,responds,1
 justmeme.wtf,1,Entertainment,responds,1
+justtranscribe.ai,1,Machine Learning,responds,1
 kaijuconverter.com,1,Documents & Productivity,responds,1
 kalenderblick.de,1,Calendar,responds,1
 kanari.io,1,Environment,responds,1
@@ -1117,12 +1166,12 @@ kavel.readthedocs.io,1,Photography,responds,1
 kdp-intelligence-api.vercel.app,1,Books,not_found,0
 keen.io,1,Machine Learning,responds,1
 keyset.cloud,1,Government,responds,1
-keyvalue.immanuel.co,1,Development,responds,1
+keyvalue.immanuel.co,1,Development,server_error,0
 kickoffapi.com,1,Sports & Fitness,responds,1
 kimiquotes.herokuapp.com,1,Personality,not_found,0
 kinduff.github.io,1,Animals,responds,1
 kinopipe.com,1,Video,responds,1
-kitsu.docs.apiary.io,1,Anime,server_error,0
+kitsu.docs.apiary.io,1,Anime,responds,1
 kontests.net,1,Programming,responds,1
 kontragentpro.ru,1,Business,responds,1
 krakenkeys.com,1,Games & Comics,responds,1
@@ -1157,6 +1206,7 @@ litport.net,1,Development,responds,1
 liveliness.neetix.in,1,Security,responds,1
 liveordown.com,1,Development,responds,1
 lix.li,1,URL Shorteners,responds,1
+llmtr.com,1,Machine Learning,responds,1
 lob.com,1,Data Validation,responds,1
 localbitcoins.com,1,Cryptocurrency,not_found,0
 localgov.jp,1,Government,server_error,0
@@ -1175,8 +1225,9 @@ lucasfox.dev,1,Sports & Fitness,responds,1
 lucyd.trade,1,Cryptocurrency,responds,1
 lumify.ai,1,Sports & Fitness,responds,1
 lurkapi.com,1,Social,responds,1
-lyricsovh.docs.apiary.io,1,Music,server_error,0
-macaddress.io,1,Development,unreachable,0
+lyricsfeast.com,1,Music,access_denied,0
+lyricsovh.docs.apiary.io,1,Music,responds,1
+macaddress.io,1,Development,server_error,0
 macadress.com,1,Development,responds,1
 machinetutors.com,1,Machine Learning,responds,1
 macrostrat.org,1,Science & Math,responds,1
@@ -1191,6 +1242,7 @@ mailsac.com,1,Test Data,responds,1
 mailtester.ninja,1,Email,responds,1
 mailtrap.io,1,Email,responds,1
 major.io,1,Development,responds,1
+makespdf.com,1,Documents & Productivity,responds,1
 makeup-api.herokuapp.com,1,Health,responds,1
 maldatabase.com,1,Anti-Malware,responds,1
 malshare.com,1,Anti-Malware,responds,1
@@ -1229,7 +1281,7 @@ miconvert.com,1,Documents & Productivity,responds,1
 microenv.com,1,Development,responds,1
 microlink.io,1,Open Data,responds,1
 microsaas-agent-api.vercel.app,1,Development,access_denied,0
-mineseedfinder.vercel.app,1,Games & Comics,client_error,0
+mineseedfinder.vercel.app,1,Games & Comics,responds,1
 modelpartfinder.com,1,Open Data,responds,1
 mojoauth.com,1,Authentication & Authorization,responds,1
 molicheck.com,1,Science & Math,responds,1
@@ -1258,10 +1310,12 @@ myfaceshapechart.com,1,Art & Design,responds,1
 myiprightnow.com,1,Development,responds,1
 mypincode.live,1,Geocoding,responds,1
 myproduct.guru,1,Open Data,responds,1
+mytempmail.cc,1,Email,responds,1
 myttc.ca,1,Transportation,responds,1
 nameday.abalin.net,1,Calendar,responds,1
 namedesk.app,1,Open Data,responds,1
 namegender.com,1,Development,responds,1
+nameocean.net,1,Development,responds,1
 narwhalthepong.github.io,1,Finance,responds,1
 nationalize.io,1,Development,responds,1
 needaticket.co.uk,1,Events,responds,1
@@ -1294,7 +1348,9 @@ nova.bitcambio.com.br,1,Cryptocurrency,access_denied,0
 nownodes.io,1,Blockchain,responds,1
 npgeo-corona-npgeo-de.hub.arcgis.com,1,Health,not_found,0
 npiregistry.cms.hhs.gov,1,Health,responds,1
+nrouter.ai,1,Machine Learning,responds,1
 nubra.io,1,Finance,responds,1
+numbers.sg,1,Finance,responds,1
 numlookupapi.com,1,Phone,responds,1
 numverify.com,1,Phone,responds,1
 nuttaphat.com,1,Health,responds,1
@@ -1305,10 +1361,11 @@ objectcut.com,1,Photography,responds,1
 oceanfacts.herokuapp.com,1,Science & Math,not_found,0
 ocr.hirak.site,1,Text Analysis,access_denied,0
 ocr.space,1,Documents & Productivity,responds,1
-octocrawl.dev,1,Development,responds,1
+octocrawl.dev,1,Development,server_error,0
 octopart.com,1,Shopping,responds,1
 oddsbench.xyz,1,Sports & Fitness,responds,1
 oddsradarwire.com,1,Sports & Fitness,responds,1
+oilandmiles.com,1,Vehicle,responds,1
 onefindme.com,1,Shopping,responds,1
 onlinecompiler.io,1,Programming,responds,1
 onomeo.com,1,Machine Learning,responds,1
@@ -1350,6 +1407,7 @@ openguitarchords.com,1,Music,responds,1
 openlibrary.org,1,Books,responds,1
 openmercantil.es,1,Government,responds,1
 openqr.uk,1,Development,responds,1
+openquran.app,1,Books,responds,1
 openregistry.sophymarine.com,1,Government,responds,1
 openrouter.ai,1,Machine Learning,responds,1
 openrouteservice.org,1,Geocoding,responds,1
@@ -1387,10 +1445,12 @@ panafricadata.com,1,Open Data,access_denied,0
 pandlens.nl,1,Geocoding,responds,1
 paralelo.bo,1,Currency Exchange,responds,1
 parlay-api.com,1,Sports & Fitness,responds,1
+parseaddr.com,1,Geocoding,responds,1
 pastebin.com,1,Cloud Storage & File Sharing,responds,1
 patentref.io,1,Patent,responds,1
 patentsview.org,1,Patent,responds,1
 paycrunch.co,1,Open Data,responds,1
+pc2f.cc,1,Open Data,responds,1
 pdf.mintapis.com,1,Documents & Productivity,responds,1
 pdffleet.com,1,Documents & Productivity,server_error,0
 pdflayer.com,1,Documents & Productivity,responds,1
@@ -1444,6 +1504,7 @@ positionstack.com,1,Geocoding,responds,1
 positivequotation.com,1,Personality,responds,1
 postalcodecheck.com,1,Geocoding,responds,1
 postalcodes.info,1,Geocoding,responds,1
+postalcr.dev,1,Geocoding,responds,1
 postali.app,1,Geocoding,responds,1
 postcodes.io,1,Geocoding,responds,1
 postlake.dev,1,Social,responds,1
@@ -1453,7 +1514,7 @@ poststack.dev,1,Email,responds,1
 power.larc.nasa.gov,1,Weather,responds,1
 pprathameshmore.github.io,1,Personality,responds,1
 presend.pages.dev,1,Security,responds,1
-presentofai.com,1,Jobs,responds,1
+presentofai.com,1,Jobs,access_denied,0
 prexview.com,1,Documents & Productivity,responds,1
 prices.brainy.ae,1,Finance,responds,1
 privacy.com,1,Security,responds,1
@@ -1474,11 +1535,13 @@ pulsedive.com,1,Security,responds,1
 pumpfundata.com,1,Cryptocurrency,responds,1
 punkapi.com,1,Food & Drink,unreachable,0
 pusher.com,1,Development,responds,1
+qelka.com,1,Data Validation,responds,1
 qr-api.62-238-102-93.sslip.io,1,Development,responds,1
 qr.lifestep.io,1,Development,responds,1
 qrcodecrafter.com,1,Development,responds,1
 qrdx.dev,1,Development,responds,1
 qrkept.com,1,Development,responds,1
+qrlanza.com,1,Development,responds,1
 qrx.codes,1,Development,responds,1
 quarantine.country,1,Health,unreachable,0
 quelllm.fr,1,Machine Learning,responds,1
@@ -1507,7 +1570,7 @@ randomlexicon.com,1,Dictionaries,responds,1
 randommer.io,1,Test Data,responds,1
 randomuser.me,1,Test Data,responds,1
 rate-api.com,1,Currency Exchange,responds,1
-rates.hirak.site,1,Cryptocurrency,responds,1
+rates.hirak.site,1,Cryptocurrency,access_denied,0
 rawg.io,1,Games & Comics,responds,1
 razorpay.com,1,Finance,responds,1
 rblxdb.com,1,Games & Comics,responds,1
@@ -1546,12 +1609,15 @@ ridb.recreation.gov,1,Open Data,responds,1
 righttodisconnect.jdries.nl,1,Government,responds,1
 road511.com,1,Transportation,responds,1
 robohash.org,1,Test Data,responds,1
+rogue-defense.getingeniousai.com,1,Security,responds,1
 router.dahono.com,1,Development,responds,1
 rowatcher.com,1,Games & Comics,responds,1
 rss-to-json-serverless-api.vercel.app,1,Development,client_error,0
 rundossier.com,1,Business,responds,1
 runescape.wiki,1,Games & Comics,responds,1
 runyankole-bible-api.vercel.app,1,Books,responds,1
+rushhourplanner.com,1,Transportation,responds,1
+rustbuddy.dev,1,Games & Comics,responds,1
 rustybeer.herokuapp.com,1,Food & Drink,not_found,0
 safereel.ai,1,Machine Learning,responds,1
 sahifa.dev,1,Documents & Productivity,responds,1
@@ -1590,6 +1656,7 @@ seiche.info,1,Finance,responds,1
 seller-fee-api.narwhalapis.workers.dev,1,Business,responds,1
 seller.flipkart.com,1,Shopping,responds,1
 semantria.readme.io,1,Text Analysis,responds,1
+sendfinery.com,1,Email,responds,1
 sendraven.ai,1,Email,responds,1
 serpkite.com,1,Development,responds,1
 serply.io,1,Development,responds,1
@@ -1607,7 +1674,8 @@ shotlane.dev,1,Development,responds,1
 shotstack.io,1,Video,responds,1
 shoutcloud.io,1,Development,responds,1
 shrtco.de,1,URL Shorteners,responds,1
-shrtlnk.dev,1,URL Shorteners,unreachable,0
+shrtlnk.dev,1,URL Shorteners,responds,1
+signalcheckerhq.org,1,Cryptocurrency,responds,1
 signaliz.docs.buildwithfern.com,1,Business,not_found,0
 signops.dev,1,Authentication & Authorization,responds,1
 simkl.docs.apiary.io,1,Video,responds,1
@@ -1626,7 +1694,9 @@ snapwonders.com,1,Photography,responds,1
 snoopscan.com,1,Development,responds,1
 sochain.com,1,Cryptocurrency,responds,1
 social-swarm-main-aa77a19.zuplo.site,1,Social,responds,1
+socialapi.sh,1,Social,responds,1
 socialcasinoindex.com,1,Games & Comics,responds,1
+socialtap.dev,1,Social,responds,1
 softoteca.com.br,1,Business,responds,1
 soilpoint.dev,1,Environment,responds,1
 soldstack.fly.dev,1,Shopping,responds,1
@@ -1634,11 +1704,13 @@ sololuck.io,1,Cryptocurrency,responds,1
 solsigs.com,1,Development,not_found,0
 sonarcloud.io,1,Development,responds,1
 soruly.github.io,1,Anime,responds,1
+sovereignlogos.com,1,Books,responds,1
 spaceflightnewsapi.net,1,News,responds,1
 spacetraders.io,1,Games & Comics,responds,1
 sparepilot.com,1,Shopping,responds,1
 spoonacular.com,1,Food & Drink,responds,1
 sportscore.com,1,Sports & Fitness,access_denied,0
+sportsdataplatform.me,1,Sports & Fitness,responds,1
 spotsense.io,1,Geocoding,unreachable,0
 spotwatts.com,1,Environment,responds,1
 spotwave.eu,1,Environment,responds,1
@@ -1648,8 +1720,10 @@ stackrates.ai,1,Open Data,responds,1
 stadiq.app,1,Transportation,responds,1
 staffsign.de,1,Documents & Productivity,responds,1
 stapi.co,1,Video,responds,1
+starport.im,1,Science & Math,responds,1
 starwarsgallery.netlify.app,1,Video,responds,1
 statically.io,1,Development,responds,1
+staticradio.app,1,Music,responds,1
 statisticsoftheworld.com,1,Open Data,responds,1
 statlyte.com,1,Machine Learning,responds,1
 statorigin.org,1,Open Data,responds,1
@@ -1677,6 +1751,7 @@ support.datacite.org,1,Science & Math,responds,1
 support.mywot.com,1,Anti-Malware,access_denied,0
 suprsonic.ai,1,Development,responds,1
 suredbits.com,1,Sports & Fitness,unreachable,0
+suumer.com,1,Events,access_denied,0
 sv443.net,1,Games & Comics,responds,1
 svatky.adresa.info,1,Calendar,client_error,0
 swanum.com,1,Shopping,responds,1
@@ -1684,6 +1759,7 @@ swapi.dev,1,Video,responds,1
 swarmmemo.com,1,Social,responds,1
 swiftedge.uk,1,Cryptocurrency,responds,1
 swiftnodes.io,1,Blockchain,responds,1
+t21.one,1,Finance,responds,1
 tallytopia.com,1,Science & Math,responds,1
 tanod.dev,1,Security,responds,1
 tanvo.ai,1,Machine Learning,responds,1
@@ -1703,6 +1779,7 @@ testimonialapi.toolcarton.com,1,Test Data,unreachable,0
 testingapis.com,1,Test Data,responds,1
 tetr.io,1,Games & Comics,responds,1
 text-till-klad-design.gracestack.se,1,Art & Design,responds,1
+texttoolsai.org,1,Documents & Productivity,responds,1
 the-calendar.net,1,Calendar,responds,1
 the-one-api.dev,1,Video,responds,1
 theaxolotlapi.netlify.app,1,Animals,responds,1
@@ -1717,7 +1794,7 @@ thesubtitledb.org,1,Video,responds,1
 thetvdb.com,1,Video,responds,1
 theysaidso.com,1,Personality,access_denied,0
 thingstodoapi.com,1,Events,responds,1
-thirds.ai,1,Documents & Productivity,responds,1
+thirds.ai,1,Documents & Productivity,not_found,0
 thispersondoesnotexist.com,1,Test Data,responds,1
 threatcluster.io,1,Security,responds,1
 threatjammer.com,1,Security,not_found,0
@@ -1727,15 +1804,16 @@ tickerinside.com,1,Finance,responds,1
 tickerlayer.com,1,Finance,responds,1
 tickermint.cards,1,Games & Comics,responds,1
 tickerz.com,1,Open Data,responds,1
+tides.watch,1,Weather,responds,1
 tieredtravel.com,1,Transportation,responds,1
 tierion.com,1,Blockchain,responds,1
 time.foo,1,Development,responds,1
 timedoor.io,1,Machine Learning,responds,1
 timezones.in,1,Development,responds,1
-tinify.dev,1,Photography,responds,1
+tinify.dev,1,Photography,not_found,0
 tinymind.eu,1,Development,responds,1
 tinyurl.com,1,URL Shorteners,responds,1
-tiponet.tipo.gov.tw,1,Patent,responds,1
+tiponet.tipo.gov.tw,1,Patent,access_denied,0
 tisane.ai,1,Text Analysis,responds,1
 tle.ivanstanojevic.me,1,Science & Math,responds,1
 tohuman.io,1,Text Analysis,responds,1
@@ -1752,23 +1830,26 @@ tourneyradar-api.vercel.app,1,Sports & Fitness,responds,1
 tradingaihub.com,1,Development,responds,1
 tradingcalendars.com,1,Calendar,responds,1
 tradoshi.com,1,Finance,responds,1
-trakt.docs.apiary.io,1,Video,unreachable,0
+trakt.docs.apiary.io,1,Video,responds,1
 tranco-list.eu,1,Open Data,responds,1
 transcript-yt.com,1,Video,responds,1
 transitradar.co.uk,1,Transportation,access_denied,0
-translate.hirak.site,1,Text Analysis,access_denied,0
+translate.hirak.site,1,Text Analysis,responds,1
 transparent.pt,1,Vehicle,responds,1
 transport.opendata.ch,1,Transportation,responds,1
 transport.rest,1,Transportation,responds,1
 trashnothing.com,1,Social,responds,1
+travelino.com,1,Transportation,responds,1
 travelriskapi.com,1,Government,responds,1
 trendsagi.com,1,Business,responds,1
 tronorb.com,1,Cryptocurrency,responds,1
 trove.nla.gov.au,1,News,responds,1
+trustgate.getingeniousai.com,1,Security,responds,1
 trustlookup.io,1,Email,responds,1
 trustydata.fr,1,Geocoding,responds,1
 tryhired.co,1,Jobs,responds,1
 tryvibeworker.com,1,Jobs,responds,1
+tubepull.com,1,Video,responds,1
 turkpidya.com,1,Open Data,responds,1
 tweetapi.com,1,Social,responds,1
 twelvedata.com,1,Finance,responds,1
@@ -1781,7 +1862,7 @@ ui.adsabs.harvard.edu,1,Science & Math,responds,1
 uk-legal-changes.pages.dev,1,Government,responds,1
 ulvis.net,1,URL Shorteners,access_denied,0
 unfurlr.onrender.com,1,Development,responds,1
-unicum.gg,1,Games & Comics,responds,1
+unicum.gg,1,Games & Comics,access_denied,0
 unique.domains,1,Development,responds,1
 universalis.app,1,Games & Comics,responds,1
 universe.roboflow.com,1,Machine Learning,access_denied,0
@@ -1794,6 +1875,7 @@ upres.ai,1,Art & Design,responds,1
 urantia.dev,1,Books,responds,1
 urbanobservatory.ac.uk,1,Open Data,responds,1
 urlbae.com,1,URL Shorteners,responds,1
+urlchart.com,1,Development,responds,1
 urlhaus-api.abuse.ch,1,Anti-Malware,responds,1
 urlhaus.abuse.ch,1,Security,responds,1
 urlpipe.dev,1,Development,responds,1
@@ -1818,6 +1900,7 @@ vaultx.llc,1,Cryptocurrency,responds,1
 veabird.com,1,Weather,responds,1
 vector.express,1,Documents & Productivity,responds,1
 vedintelastroapi.com,1,Personality,responds,1
+vend-id.com,1,Documents & Productivity,responds,1
 vergabeweiser.de,1,Government,responds,1
 veriapi.pro,1,Currency Exchange,responds,1
 verifiedhandles.org,1,Open Data,responds,1
@@ -1835,13 +1918,15 @@ video-to-markdown.com,1,Video,responds,1
 vidsmaller.com,1,Video,responds,1
 vidwords.com,1,Video,responds,1
 visa.orizn.app,1,Transportation,responds,1
-vk.com,1,Social,unreachable,0
+vivlica.vivlica.workers.dev,1,Finance,responds,1
+vk.com,1,Social,responds,1
 voidly.ai,1,Open Data,responds,1
 vornamencheck.de,1,Development,responds,1
 votepredictor.com,1,Government,responds,1
 voxell.ai,1,Machine Learning,responds,1
 voxodds.com,1,Finance,not_found,0
 vpic.nhtsa.dot.gov,1,Vehicle,responds,1
+vpsscouter.com,1,Science & Math,responds,1
 vuldb.com,1,Security,access_denied,0
 vuntum.com,1,Open Data,responds,1
 waifu.im,1,Anime,not_found,0
@@ -1884,7 +1969,7 @@ worldtimeweather.com,1,Weather,responds,1
 worththerip.com,1,Games & Comics,access_denied,0
 wttr.in,1,Weather,responds,1
 www.7timer.info,1,Weather,responds,1
-www.abibliadigital.com.br,1,Books,server_error,0
+www.abibliadigital.com.br,1,Books,unreachable,0
 www.acrelens.com,1,Open Data,responds,1
 www.adsbexchange.com,1,Transportation,responds,1
 www.aiotrf.com,1,Open Data,responds,1
@@ -1943,7 +2028,7 @@ www.corpstacking.com,1,Cryptocurrency,responds,1
 www.covalenthq.com,1,Blockchain,responds,1
 www.crawlreadiness.com,1,Development,responds,1
 www.cryptingup.com,1,Cryptocurrency,access_denied,0
-www.cryptocompare.com,1,Cryptocurrency,access_denied,0
+www.cryptocompare.com,1,Cryptocurrency,unreachable,0
 www.cryptonator.com,1,Cryptocurrency,unreachable,0
 www.curecancerwithai.com,1,Health,responds,1
 www.cyclecalcs.com,1,Science & Math,responds,1
@@ -2015,14 +2100,14 @@ www.geojs.io,1,Geocoding,responds,1
 www.geonames.org,1,Geocoding,responds,1
 www.geoplugin.com,1,Geocoding,responds,1
 www.geracodigo.com.br,1,Development,responds,1
-www.getping.info,1,Development,unreachable,0
+www.getping.info,1,Development,not_found,0
 www.getthedata.com,1,Geocoding,responds,1
 www.getxapi.com,1,Social,responds,1
 www.giantbomb.com,1,Games & Comics,access_denied,0
 www.globalentityapi.com,1,Business,responds,1
 www.globalsolo.global,1,Finance,responds,1
 www.gov.uk,1,Calendar,responds,1
-www.govdata.de,1,Government,client_error,0
+www.govdata.de,1,Government,responds,1
 www.gronox.kr,1,Finance,responds,1
 www.gstinapi.in,1,Business,responds,1
 www.guerrillamail.com,1,Email,responds,1
@@ -2041,9 +2126,10 @@ www.insightsocial.app,1,Social,responds,1
 www.instagram.com,1,Social,responds,1
 www.intellibookai.com,1,Calendar,responds,1
 www.ip2whois.com,1,Development,responds,1
+www.ipdatum.com,1,Geocoding,responds,1
 www.ipify.org,1,Development,responds,1
 www.ipinfodb.com,1,Geocoding,access_denied,0
-www.ipvigilante.com,1,Geocoding,responds,1
+www.ipvigilante.com,1,Geocoding,access_denied,0
 www.iqair.com,1,Environment,client_error,0
 www.itis.gov,1,Science & Math,responds,1
 www.itsmarta.com,1,Transportation,responds,1
@@ -2118,6 +2204,8 @@ www.pm25.in,1,Environment,unreachable,0
 www.postalpincode.in,1,Tracking,responds,1
 www.postman-echo.com,1,Data Validation,responds,1
 www.postman.com,1,Development,responds,1
+www.prezzinvista.it,1,Shopping,responds,1
+www.prijsprofeet.nl,1,Food & Drink,access_denied,0
 www.printsocket.com,1,Documents & Productivity,responds,1
 www.profitvana.com,1,Shopping,responds,1
 www.purgomalum.com,1,Data Validation,responds,1
@@ -2216,6 +2304,7 @@ www.xfluxapi.com,1,Social,responds,1
 www.yahoofinanceapi.com,1,Finance,unreachable,0
 www.yelp.com,1,Open Data,access_denied,0
 www.zenrows.com,1,Development,responds,1
+www.zerobounce.net,1,Email,responds,1
 www.zipcodeapi.com,1,Geocoding,responds,1
 www.zippopotam.us,1,Geocoding,responds,1
 www.ziprecruiter.com,1,Jobs,access_denied,0
@@ -2236,6 +2325,7 @@ xratesapi.com,1,Currency Exchange,responds,1
 xrpl.to,1,Cryptocurrency,responds,1
 yesno.wtf,1,Test Data,responds,1
 yesnooracle.app,1,Entertainment,responds,1
+yieldterminalpro.com,1,Finance,responds,1
 yiminshuju.com,1,Government,responds,1
 yubhub.co,1,Jobs,responds,1
 zelothorn.com,1,Finance,responds,1
