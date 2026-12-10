@@ -4,7 +4,7 @@
 > The list comes from [public-apis/public-apis](https://github.com/public-apis/public-apis) (MIT licence); only the test results are added here.
 > What the test measures, and its limits: see the [README](README.md).
 
-List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the value declared by the list; `Test` is the result of the weekly test of the link.
+List read and tested on 2026-12-10: 2599 APIs in 51 categories. `Auth` is the value declared by the list; `Test` is the result of the weekly test of the link.
 
 ## Animals (24)
 
@@ -31,7 +31,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [RandomDuck](https://random-d.uk/api) | Random pictures of ducks | No | `responds` |
 | [RandomFox](https://randomfox.ca/floof/) | Random pictures of foxes | No | `responds` |
 | [RescueGroups](https://userguide.rescuegroups.org/display/APIDG/API+Developers+Guide+Home) | Adoption | No | `responds` |
-| [Shibe.Online](http://shibe.online/) | Random pictures of Shiba Inu, cats or birds | No | `unreachable` |
+| [Shibe.Online](http://shibe.online/) | Random pictures of Shiba Inu, cats or birds | No | `responds` |
 | [The Dog](https://thedogapi.com/) | A public service all about Dogs, free to use when making your fancy new App, Website or Service | apiKey | `responds` |
 | [xeno-canto](https://xeno-canto.org/explore/api) | Bird recordings | No | `responds` |
 
@@ -140,7 +140,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Stytch](https://stytch.com/) | User infrastructure for modern applications | apiKey | `responds` |
 | [Warrant](https://warrant.dev/) | APIs for authorization and access control | apiKey | `responds` |
 
-## Blockchain (21)
+## Blockchain (22)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -153,6 +153,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Covalent](https://www.covalenthq.com/docs/) | Multi-blockchain data aggregator platform | apiKey | `responds` |
 | [Dwellir](https://www.dwellir.com/docs) | RPC endpoints for 150+ blockchain networks, including Ethereum, Solana, Polkadot and Hyperliquid | apiKey | `responds` |
 | [Etherscan](https://etherscan.io/apis) | Ethereum explorer API | apiKey | `access_denied` |
+| [FreeRPC](https://freerpc.com/) | Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains | No | `responds` |
 | [Get Started with Web3](https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md) | Bilingual Web3 lessons, glossary search and role-based learning paths | No | `responds` |
 | [Helium](https://docs.helium.com/api/blockchain/introduction/) | Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage | No | `responds` |
 | [HEY Research Lab](https://heyresearch.xyz/developers) | Builder activity for Robinhood Chain tokens and projects: who is shipping, each ship with its source | No | `responds` |
@@ -204,7 +205,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Wizard World](https://wizard-world-api.herokuapp.com/swagger/index.html) | Get information from the Harry Potter universe | No | `responds` |
 | [Wolne Lektury](https://wolnelektury.pl/api/) | API for obtaining information about e-books available on the WolneLektury.pl website | No | `responds` |
 
-## Business (60)
+## Business (62)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -216,7 +217,9 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Compabase](https://compabase.com/docs/) | Polish company data: 3M+ KRS and CEIDG entities with financial statements, people and rankings | apiKey | `responds` |
 | [Company Enrichment](https://dataandapis.com/apis/companies) | Domain, URL or email to company name, industry, size, HQ, tickers and socials, 125k companies | apiKey | `responds` |
 | [Crustdata](https://docs.crustdata.com/) | People and company data covering profiles, headcount, funding and contacts | apiKey | `responds` |
+| [Deedz](https://www.deedz.fr/developpeurs) | French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity | apiKey | `responds` |
 | [Domainsdb.info](https://domainsdb.info/) | Registered Domain Names Search | No | `responds` |
+| [EInvoice Engine](https://einvoiceengine.com/docs/quickstart) | Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox | apiKey | `responds` |
 | [EuroValidate](https://eurovalidate.com/) | EU VAT (VIES), IBAN and EORI validation with company name &amp; address lookup | apiKey | `responds` |
 | [Firmbase](https://firmbase.be/en/api/docs) | Belgian company register (KBO/CBE), Official Gazette notices and VAT validation | apiKey | `responds` |
 | [Freelancer](https://developers.freelancer.com/) | Hire freelancers to get work done | OAuth | `responds` |
@@ -264,7 +267,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Trello](https://developers.trello.com/) | Boards, lists and cards to help you organize and prioritize your projects | OAuth | `responds` |
 | [TrendsAGI](https://trendsagi.com/api-docs) | Trending topic volume, velocity and growth with AI insights; free plan of 100 calls/day | apiKey | `responds` |
 | [UGC VZ](https://ugc-vz.de/developers) | Directory of DACH user-generated-content creators with topics, cities, rates and contact requests | No | `responds` |
-| [Verif Entreprise FR](https://api-production-24833.up.railway.app/) | French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview | No | `responds` |
+| [Verif Entreprise FR](https://api-production-24833.up.railway.app/) | French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview | No | `not_found` |
 | [Vibe Manufacturing](https://vibe-manufacturing.com/agents) | Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans | No | `responds` |
 | [Village](https://docs.village.ai/) | Person and company enrichment plus warm introduction paths through your network | apiKey | `responds` |
 | [W System EU Business Data](https://api.wsystem.dev/docs) | EU VAT (VIES) and EORI validation, company registers, EU/UN/OFAC/UK sanctions screening | No | `responds` |
@@ -277,10 +280,10 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [AmLichVietNam](https://amlichvietnam.vn/developers) | Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries | No | `responds` |
 | [caldays](https://caldays.com/api) | Public holidays for 195+ countries | No | `access_denied` |
 | [Calendarific](https://calendarific.com/) | Worldwide Holidays | apiKey | `responds` |
-| [Checkiday - National Holiday](https://apilayer.com/marketplace/checkiday-api) | Industry-leading holiday data with over 5,000 holidays and thousands of descriptions | apiKey | `responds` |
+| [Checkiday - National Holiday](https://apilayer.com/developers/suite) | Industry-leading holiday data with over 5,000 holidays and thousands of descriptions | apiKey | `responds` |
 | [Church Calendar](http://calapi.inadiutorium.cz/) | Catholic liturgical calendar | No | `responds` |
 | [CountdownsHQ](https://countdownshq.com/developers) | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | No | `responds` |
-| [Czech Namedays Calendar](https://svatky.adresa.info/) | Lookup for a name and returns nameday date | No | `client_error` |
+| [Czech Namedays Calendar](https://svatky.adresa.info/) | Lookup for a name and returns nameday date | No | `responds` |
 | [EventCompletion](https://eventcompletion.com/agents) | Source-verified dates for sports events, festivals and French school holidays | No | `responds` |
 | [Festivo Public Holidays](https://docs.getfestivo.com/docs/products/public-holidays-api/intro) | Fastest and most advanced public holiday and observance service on the market | apiKey | `unreachable` |
 | [Google Calendar](https://developers.google.com/google-apps/calendar/) | Display, create and modify Google calendar events | OAuth | `responds` |
@@ -319,7 +322,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Gyazo](https://gyazo.com/api/docs) | Save &amp; Share screen captures instantly | apiKey | `responds` |
 | [Imgbb](https://api.imgbb.com/) | Simple and quick private image sharing | apiKey | `responds` |
 | [OneDrive](https://developer.microsoft.com/onedrive) | File Sharing and Storage | OAuth | `responds` |
-| [Pantry](https://getpantry.cloud/) | Free JSON storage for small projects | No | `responds` |
+| [Pantry](https://getpantry.cloud/) | Free JSON storage for small projects | No | `server_error` |
 | [Pastebin](https://pastebin.com/doc_api) | Plain Text Storage | apiKey | `responds` |
 | [Pinata](https://docs.pinata.cloud/) | IPFS Pinning Services API | apiKey | `responds` |
 | [Quip](https://quip.com/dev/automation/documentation) | File Sharing and Storage for groups | apiKey | `responds` |
@@ -339,7 +342,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Codeship](https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/) | Codeship is a Continuous Integration Platform in the cloud | apiKey | `responds` |
 | [Travis CI](https://docs.travis-ci.com/api/) | Sync your GitHub projects with Travis CI to test your code in minutes | apiKey | `responds` |
 
-## Cryptocurrency (117)
+## Cryptocurrency (118)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -374,6 +377,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [CoinAPI](https://docs.coinapi.io/) | All Currency Exchanges integrate under a single api | apiKey | `responds` |
 | [Coinbase](https://developers.coinbase.com/) | Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices | apiKey | `access_denied` |
 | [Coinbase Pro](https://docs.pro.coinbase.com/#api) | Cryptocurrency Trading Platform | apiKey | `responds` |
+| [Coinbell](https://coinbell.org/developers) | Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers | apiKey | `responds` |
 | [CoinCap](https://docs.coincap.io/) | Real time Cryptocurrency prices through a RESTful API | No | `responds` |
 | [CoinDCX](https://docs.coindcx.com/) | Cryptocurrency Trading Platform | apiKey | `responds` |
 | [CoinGecko](http://www.coingecko.com/api) | Cryptocurrency Price, Market, and Developer/Social Data | No | `access_denied` |
@@ -394,13 +398,13 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Cosmos Pay](https://dev.cosmospay.lat/docs/api/) | Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad | apiKey | `responds` |
 | [CryptAPI](https://docs.cryptapi.io/) | Cryptocurrency Payment Processor | No | `responds` |
 | [CryptingUp](https://www.cryptingup.com/apidoc/#introduction) | Cryptocurrency data | No | `access_denied` |
-| [Crypto Vision](https://cryptocurrency.cv/developers) | Free crypto news aggregator with market context, JSON REST and RSS | No | `responds` |
-| [CryptoCompare](https://www.cryptocompare.com/api#) | Cryptocurrencies Comparison | No | `unreachable` |
+| [Crypto Vision](https://cryptocurrency.cv/developers) | Free crypto news aggregator with market context, JSON REST and RSS | No | `not_found` |
+| [CryptoCompare](https://www.cryptocompare.com/api#) | Cryptocurrencies Comparison | No | `client_error` |
 | [CryptoDataAPI](https://cryptodataapi.com/api/docs) | Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes | apiKey | `responds` |
 | [CryptoKeyhole](https://cryptokeyhole.com/data-access/) | On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes | No | `responds` |
 | [CryptoMarket](https://api.exchange.cryptomkt.com/) | Cryptocurrencies Trading platform | apiKey | `unreachable` |
 | [Cryptonator](https://www.cryptonator.com/api/) | Cryptocurrencies Exchange Rates | No | `unreachable` |
-| [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring | apiKey | `access_denied` |
+| [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring | apiKey | `responds` |
 | [DefiLlama](https://defillama.com/docs/api) | Open and transparent DeFi data, TVL, coin prices, volumes, and yields | No | `access_denied` |
 | [Degenscan Intel](https://intel.degenscan.io/carry) | Hyperliquid funding on every dex (HIP-3 incl.), cross-dex spreads, event feed; free trial key | apiKey | `responds` |
 | [Dudelytics](https://dudelytics.com/en/dpmi/data/) | Productive crypto indices, daily benchmarks, sector indices and market-stress data | No | `responds` |
@@ -453,7 +457,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [The River](https://app.theriver.markets/docs?s=public-apis) | Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds | No | `responds` |
 | [TronOrb](https://tronorb.com/developers/api) | TRON data: USDT TRC-20 fees, address checks, Tether freezes, dApp and exchange rankings | No | `responds` |
 | [VALR](https://docs.valr.com/) | Cryptocurrency Exchange based in South Africa | apiKey | `responds` |
-| [VaultX](https://vaultx.llc/api) | Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook | No | `responds` |
+| [VaultX](https://vaultx.llc/api) | Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook | No | `unreachable` |
 | [WhiteBIT](https://docs.whitebit.com/) | European cryptocurrency exchange | No | `responds` |
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | Cryptocurrencies Prices | apiKey | `responds` |
 | [xAxios](https://xaxios.com/docs/stream) | Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket | No | `responds` |
@@ -527,7 +531,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [VerifNow](https://docs.verifnow.io/) | Validates email, phone, IBAN, EU VAT against VIES, and Canadian, Spanish and US national IDs | apiKey | `responds` |
 | [Veriport](https://veriport.io/docs) | EU VAT validation (VIES), VAT rates, IBAN validation, French company data | apiKey | `responds` |
 
-## Development (260)
+## Development (263)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -569,6 +573,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [CitedBy](https://citedby.eu/ai-access-api) | Which AI crawlers can read a site: robots.txt and server answer for each | No | `responds` |
 | [Clair](https://clair.im/) | Live public web data as JSON: Google Search, Maps, News, Amazon, jobs, reviews &amp; more, one API key | apiKey | `responds` |
 | [claudecookie](https://claudecookie.com/api/) | Convert cookie formats, check Claude sessions and generate Claude Code credentials | No | `responds` |
+| [Cloudbrowser](https://cloudbrowser.tv/docs/api) | Manage persistent Chrome browsers for agents with CDP connections, pause and fork | apiKey | `responds` |
 | [Cloudflare](https://developers.cloudflare.com/api/) | Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec | apiKey | `responds` |
 | [Cloudflare Trace](https://github.com/fawazahmed0/cloudflare-trace-api) | Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version &amp; More | No | `responds` |
 | [Codeberg](https://codeberg.org/api/swagger) | Git hosting, repos and issues via Gitea API | No | `responds` |
@@ -604,7 +609,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [GeekFlare](https://apidocs.geekflare.com/docs/geekflare-api) | Provide numerous capabilities for important testing and monitoring methods for websites | apiKey | `responds` |
 | [Genderize.io](https://genderize.io/) | Estimates a gender from a first name | No | `responds` |
 | [GeraCode](https://www.geracodigo.com.br/api-codigo-de-barras) | Barcode (EAN-13, UPC-A, Code 128, ITF-14) and QR code images, PNG or SVG. Docs in Portuguese | No | `responds` |
-| [GETPing](https://www.getping.info/) | Trigger an email notification with a simple GET request | apiKey | `not_found` |
+| [GETPing](https://www.getping.info/) | Trigger an email notification with a simple GET request | apiKey | `access_denied` |
 | [Ghost](https://ghost.org/) | Get Published content into your Website, App or other embedded media | apiKey | `responds` |
 | [GitHub](https://docs.github.com/en/free-pro-team@latest/rest) | Make use of GitHub repositories, code and user info programmatically | OAuth | `responds` |
 | [GithubTrends](https://githubtrends.app/api/) | GitHub Trending repositories with star history and open-source alternatives to paid tools | No | `responds` |
@@ -628,7 +633,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Host.io](https://host.io/) | Domains Data API for Developers | apiKey | `responds` |
 | [host-t.com](https://host-t.com/) | Basic DNS query via HTTP GET request | No | `responds` |
 | [HostDealRadar](https://hostdealradar.com/ai/) | Source-backed hosting price and provider record lookup | No | `responds` |
-| [Hourora](https://hourora.app/en/developers) | Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup | No | `responds` |
+| [Hourora](https://hourora.app/en/developers) | Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup | No | `not_found` |
 | [HTTP2.Pro](https://http2.pro/doc/api) | Test endpoints for client and server HTTP/2 protocol support | No | `responds` |
 | [Httpbin](https://httpbin.org/) | A Simple HTTP Request &amp; Response Service | No | `responds` |
 | [Hundredth Run GPU Prices](https://hundredthrun-compute-desk.pages.dev/open-data) | GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0 | No | `responds` |
@@ -640,7 +645,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Image-Charts](https://documentation.image-charts.com/) | Generate charts, QR codes and graph images | No | `responds` |
 | [import.io](http://api.docs.import.io/) | Retrieve structured data from a website or RSS feed | apiKey | `responds` |
 | [Index Agentica](https://indexagentica.com/agents/) | Agent-first directory of skills, MCP servers, tools, protocols and APIs as JSON, markdown, llms.txt | No | `responds` |
-| [ip-fast.com](https://ip-fast.com/docs/) | IP address, country and city | No | `responds` |
+| [ip-fast.com](https://ip-fast.com/docs/) | IP address, country and city | No | `access_denied` |
 | [IP2WHOIS Information Lookup](https://www.ip2whois.com/) | WHOIS domain name lookup | apiKey | `responds` |
 | [ipfind.io](https://ipfind.io/) | Geographic location of an IP address or any domain name along with some other useful information | apiKey | `access_denied` |
 | [IPify](https://www.ipify.org/) | A simple IP Address API | No | `responds` |
@@ -654,7 +659,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Fake REST API for testing and prototyping | No | `responds` |
 | [jstash](https://jstash.app/docs/) | Save JSON with one request and get a URL; private JSON for each signed-in user of your app | apiKey | `responds` |
 | [Keirolabs](https://docs.keirolabs.cloud/) | Web search, Google results, page extraction to Markdown and cited answers for AI agents | apiKey | `responds` |
-| [Keyvalue](https://keyvalue.immanuel.co/) | Simple key-value storage REST API for quick prototyping | No | `server_error` |
+| [Keyvalue](https://keyvalue.immanuel.co/) | Simple key-value storage REST API for quick prototyping | No | `responds` |
 | [Kroki](https://kroki.io/) | Creates diagrams from textual descriptions | No | `responds` |
 | [Labelixa](https://labelixa.com/docs/api) | Render, validate and generate Zebra ZPL label barcodes as PNG/PDF | apiKey | `responds` |
 | [latest@](https://latestat.com/api) | Latest versions and end-of-life dates for 500+ software products | No | `responds` |
@@ -663,7 +668,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [LiveOrDown](https://liveordown.com/developers) | Live up/down status of 240+ online services, checked every minute from 3 regions | No | `responds` |
 | [Logs.to](https://logs.to/) | Generate logs | apiKey | `responds` |
 | [Lua Decompiler](https://lua-decompiler.ferib.dev/) | Online Lua 5.1 Decompiler | No | `unreachable` |
-| [MAC address vendor lookup](https://macaddress.io/api) | Retrieve vendor details and other information regarding a given MAC address or an OUI | apiKey | `server_error` |
+| [MAC address vendor lookup](https://macaddress.io/api) | Retrieve vendor details and other information regarding a given MAC address or an OUI | apiKey | `unreachable` |
 | [macadress](https://macadress.com/mac-address-api) | MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection | No | `responds` |
 | [MacVendorCheck](https://macvendorcheck.com/mac-address-lookup-api) | MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries | No | `responds` |
 | [Micro-SaaS AI Suite](https://microsaas-agent-api.vercel.app/openapi.json) | 8 serverless AI APIs for sentiment analysis, copy generation, email verification, &amp; OCR | apiKey | `access_denied` |
@@ -708,6 +713,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [QR Code Crafter](https://qrcodecrafter.com/qr-code-api) | Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS | No | `responds` |
 | [QR Codes](https://qr-api.62-238-102-93.sslip.io/docs) | Generate QR codes via a single GET request, with logo embedding and custom colors | apiKey | `responds` |
 | [QR Kept](https://qrkept.com/free-qr-code-api) | Free QR code API: one GET request returns an SVG, no key or account | No | `responds` |
+| [QRCode Alligator](https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings) | Create dynamic QR codes and short links, change destinations after printing, read scan statistics | apiKey | `responds` |
 | [Qrcode Monkey](https://www.qrcode-monkey.com/qr-code-api-with-logo/) | Integrate custom and unique looking QR codes into your system or workflow | No | `responds` |
 | [QRdx](https://qrdx.dev/docs/developers/image-api) | Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos | No | `responds` |
 | [QRlanza](https://qrlanza.com/free-qr-code-api) | Static QR codes as SVG or PNG from one GET request, with size, colors and error correction | No | `responds` |
@@ -720,7 +726,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Rendlet](https://rendlet.com/docs.md) | HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month | apiKey | `responds` |
 | [ReplyNodes](https://replynodes.com/markdown-api/) | Convert a public web page into clean Markdown | No | `responds` |
 | [ReqRes](https://reqres.in/) | A hosted REST-API ready to respond to your AJAX requests | No | `responds` |
-| [RSS feed to JSON](https://rss-to-json-serverless-api.vercel.app/) | Returns RSS feed in JSON format using feed URL | No | `client_error` |
+| [RSS feed to JSON](https://rss-to-json-serverless-api.vercel.app/) | Returns RSS feed in JSON format using feed URL | No | `responds` |
 | [RubyGems](https://guides.rubygems.org/rubygems-org-api/) | Ruby gem metadata, versions, dependencies and search | No | `responds` |
 | [SavePage.io](https://www.savepage.io/) | A free, RESTful API used to screenshot any desktop, or mobile website | apiKey | `responds` |
 | [ScrapeNinja](https://scrapeninja.net/) | Scraping API with Chrome fingerprint and residential proxies | apiKey | `responds` |
@@ -788,6 +794,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [WebScraping.AI](https://webscraping.ai/) | Web Scraping API with built-in proxies and JS rendering | apiKey | `responds` |
 | [WeInc](https://my.we.inc/docs/api) | AI website builder: manage clients, website projects, templates and webhooks | apiKey | `responds` |
 | [What Is My IP by RahaKit](https://rahakit.com/what-is-my-ip/) | Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON | No | `responds` |
+| [WhatsDownNow](https://whatsdownnow.com/developers) | Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks | No | `responds` |
 | [XLSX Inspector](https://api.lifestep.io/) | Inspect XLSX/XLSM structure: sheets, formulas, macros and external links | No | `responds` |
 | [Yumi Wheel Evidence](https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence) | Intersect wheel tags for explicit PyPI releases with caller-supplied tags | No | `responds` |
 | [ZenRows](https://www.zenrows.com/) | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies | apiKey | `responds` |
@@ -852,7 +859,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [KaijuConverter](https://kaijuconverter.com/api-docs) | Convert 201+ file formats, OCR, PDF/A &amp; exact KB compression | No | `responds` |
 | [makesPDF](https://makespdf.com/docs/api) | Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier | apiKey | `responds` |
 | [Mattermost](https://api.mattermost.com/) | An open source platform for developer collaboration | OAuth | `responds` |
-| [Mercury](https://mercury.postlight.com/web-parser/) | Web parser | apiKey | `unreachable` |
+| [Mercury](https://mercury.postlight.com/web-parser/) | Web parser | apiKey | `access_denied` |
 | [MiConvert](https://miconvert.com/en/api-docs#marketplace) | File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier | apiKey | `responds` |
 | [Monday](https://api.developer.monday.com/docs) | Programmatically access and update data inside a monday.com account | apiKey | `unreachable` |
 | [Notion](https://developers.notion.com/docs/getting-started) | Integrate with Notion | OAuth | `responds` |
@@ -877,7 +884,6 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Sahifa](https://sahifa.dev/en/docs) | HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier | apiKey | `responds` |
 | [Shortcut](https://developer.shortcut.com/) | Manage stories, epics, iterations and objectives in a Shortcut workspace | apiKey | `responds` |
 | [SlipKiln](https://slipkiln.com/docs/) | Render HTML or JSON templates (invoice, receipt, certificate) to PDF | apiKey | `responds` |
-| [Smart Image Enhancement](https://apilayer.com/marketplace/image_enhancement-api) | Performs image upscaling by adding detail to images through multiple super-resolution algorithms | apiKey | `responds` |
 | [staffSign](https://staffsign.de/docs) | Digital employment contract API with QES/eIDAS support for HR and staffing | apiKey | `responds` |
 | [TeamSort](https://teamsort.world/developers) | Create a ranked-choice poll from a text prompt and get a shareable link | No | `responds` |
 | [TexToolsAI](https://texttoolsai.org/) | Convert Markdown to sanitized HTML | apiKey | `responds` |
@@ -887,6 +893,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Vector Express v2.0](https://vector.express/) | Free vector file converting API | No | `responds` |
 | [VendID MRZ](https://vend-id.com/sdk/docs) | Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified | apiKey | `responds` |
 | [WakaTime](https://wakatime.com/developers) | Automated time tracking leaderboards for programmers | No | `responds` |
+| [Webcite](https://webcite.co/api-docs) | Parse documents to Markdown with OCR and verify claims against sources with citations | apiKey | `responds` |
 | [Zero Retention PDF](https://xeropdf.com/) | Zero-retention HTML to PDF conversion | apiKey | `unreachable` |
 | [Zube](https://zube.io/docs/api) | Full stack project management | OAuth | `responds` |
 
@@ -899,7 +906,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [anon.li](https://anon.li/docs/api) | Create and manage anonymous email aliases, forwarding recipients and custom domains | apiKey | `responds` |
 | [Atomic Mail](https://atomic-mail.github.io/atomic-mail-agentic/) | Email for AI agents: programmatic inbox creation and send/receive over JMAP | apiKey | `responds` |
 | [B2B Email &amp; Domain Scorer](https://rapidapi.com/MohamedBahaa/api/b2b-email-domain-scorer) | Email verification: MX, disposable/free/role detection, typo fix and a keep/fix/drop action | apiKey | `responds` |
-| [Best Temp Mail](https://best-tempmail.com/api) | Disposable inboxes for automated email testing, with OTP extraction | No | `responds` |
+| [Best Temp Mail](https://best-tempmail.com/api) | Disposable inboxes for automated email testing, with OTP extraction | No | `access_denied` |
 | [Cloudmersive Validate](https://cloudmersive.com/validate-api) | Validate email addresses, phone numbers, VAT numbers and domain names | apiKey | `responds` |
 | [ContactLint](https://contactlint.com/) | Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers | apiKey | `responds` |
 | [Disban](https://disban.io/docs) | Classify email domains as disposable, free, alias, testing or parked to block fake signups | apiKey | `responds` |
@@ -925,7 +932,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [mailfloss](https://developers.mailfloss.com/) | Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month | apiKey | `responds` |
 | [Mailfornet](https://mailfornet.com/api) | Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks | apiKey | `responds` |
 | [MailMint](https://mailmint.app.mintapis.com/docs) | Parse inbound emails into JSON fields you define, each with a confidence score and evidence | apiKey | `responds` |
-| [MailRambo](https://www.mailrambo.com/developers) | Verify email deliverability with a strict yes/no, disposable and catch-all detection | apiKey | `responds` |
+| [MailRambo](https://www.mailrambo.com/developers) | Verify email deliverability with a strict yes/no, disposable and catch-all detection | apiKey | `client_error` |
 | [MailSenpai DNS Check](https://en.mailsenpai.com/dns-check-api/) | Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish | No | `responds` |
 | [MailTester Ninja](https://mailtester.ninja/api/) | Verify email addresses live with the mail server, catch-all and disposable detection, free tier | apiKey | `responds` |
 | [Mailtrap](https://mailtrap.io/) | Email API and SMTP for sending transactional and bulk emails, with email testing sandbox for safe development | apiKey | `responds` |
@@ -959,7 +966,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Corporate Buzz Words](https://github.com/sameerkumar18/corporate-bs-generator-api) | REST API for Corporate Buzz Words | No | `responds` |
 | [CosmyDay Astrology](https://cosmyday.com/api-docs) | Natal charts and sky events computed from Swiss Ephemeris | No | `responds` |
 | [Excuser](https://excuser.herokuapp.com/) | Get random excuses for various situations | No | `not_found` |
-| [Fun Fact](https://api.aakhilv.me/) | A simple HTTPS api that can randomly select and return a fact from the FFA database | No | `unreachable` |
+| [Fun Fact](https://api.aakhilv.me/) | A simple HTTPS api that can randomly select and return a fact from the FFA database | No | `responds` |
 | [Green Screen Memes](https://api.greenscreenmemes.app/docs) | Search 2,000+ green screen meme video clips, most with sound, new clips daily | apiKey | `responds` |
 | [Imgflip](https://imgflip.com/api) | Gets an array of popular memes | No | `responds` |
 | [JokeAPI](https://v2.jokeapi.dev/) | Programmable jokes in multiple languages with filtering options | No | `responds` |
@@ -983,7 +990,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [BreezoMeter Pollen](https://docs.breezometer.com/api-documentation/pollen-api/v2/) | Daily Forecast pollen conditions data for a specific location | apiKey | `responds` |
 | [Calendrier Tempo](https://www.calendrier-tempo.fr/api-tempo) | French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts | No | `responds` |
 | [Carbon Interface](https://docs.carboninterface.com/) | API to calculate carbon (C02) emissions estimates for common C02 emitting activities | apiKey | `responds` |
-| [Climatiq](https://docs.climatiq.io/) | Calculate the environmental footprint created by a broad range of emission-generating activities | apiKey | `responds` |
+| [Climatiq](https://docs.climatiq.io/) | Calculate the environmental footprint created by a broad range of emission-generating activities | apiKey | `access_denied` |
 | [Cloverly](https://www.cloverly.com/carbon-offset-documentation) | API calculates the impact of common carbon-intensive activities in real time | apiKey | `not_found` |
 | [CO2 Offset](https://co2offset.io/api.html) | API calculates and validates the carbon footprint | No | `responds` |
 | [Danish data service Energi](https://www.energidataservice.dk/) | Open energy data from Energinet to society | No | `responds` |
@@ -1029,7 +1036,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Things To Do](https://thingstodoapi.com/docs/) | Local events in plain words: concerts, pop-ups, markets, classes, gallery nights | No | `responds` |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | apiKey | `responds` |
 
-## Finance (125)
+## Finance (124)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -1040,7 +1047,6 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Arkleon](https://arkleon.com/) | Point-in-time SEC EDGAR fundamentals over /v1 | apiKey | `responds` |
 | [AuraStream](https://aurastream.unbiased-alpha.com/docs/) | Crypto, FX, macro, COT, SEC filings and alt data from 47 sources through one endpoint and one schema | apiKey | `responds` |
 | [Banco do Brasil](https://developers.bb.com.br/home) | All Banco do Brasil financial transaction APIs | OAuth | `access_denied` |
-| [Bank Data](https://apilayer.com/marketplace/bank_data-api) | Instant IBAN and SWIFT number validation across the globe | apiKey | `responds` |
 | [Banking Access Index](https://www.globalsolo.global/data/banking-access-index) | Which US business banking providers accept founders by country of residence, with sources | No | `responds` |
 | [Billionaire Tracker](https://billionairetracker.us/developers) | Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25 | No | `responds` |
 | [Billplz](https://www.billplz.com/api) | Payment platform | apiKey | `responds` |
@@ -1128,6 +1134,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [SEC EDGAR Data](https://www.sec.gov/edgar/sec-api-documentation) | API to access annual reports of public US companies | No | `access_denied` |
 | [Segmara](https://segmara.com/syndicate) | IPO calendars, filing stages and estimated lockup dates | User-Agent | `responds` |
 | [Seiche](https://seiche.info/developers) | Free public funding, FX and capital-market evidence with source clocks | No | `responds` |
+| [SLDX](https://api.sldx.com.br/docs/) | Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates | apiKey | `responds` |
 | [SmartAPI](https://smartapi.angelbroking.com/) | Gain access to set of &lt;SmartAPI&gt; and create end-to-end broking services | apiKey | `responds` |
 | [Stanza VAT Validator](https://stanzaapi.com/tools/vat-validator) | Validate EU and UK VAT numbers with country formats, checksums, and VIES status | apiKey | `responds` |
 | [StockData](https://www.stockdata.org/) | Real-Time, Intraday &amp; Historical Market Data, News and Sentiment API | apiKey | `responds` |
@@ -1135,14 +1142,13 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Styvio](https://www.styvio.com/) | Realtime and historical stock data and current stock sentiment | apiKey | `access_denied` |
 | [Sugra](https://sugra.ai/) | One API for market data, economics, commodities, climate, and global news. LLM-ready JSON | apiKey | `responds` |
 | [T21](https://t21.one/en/developers/) | Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time | apiKey | `responds` |
-| [Tax Data](https://apilayer.com/marketplace/tax_data-api) | Instant VAT number and tax validation across the globe | apiKey | `responds` |
 | [TickerInside](https://tickerinside.com/api/) | Holdings of every US ETF, which ETFs hold a stock, and overlap between funds, each dated | No | `responds` |
 | [TickerLayer](https://tickerlayer.com/) | Real-time and historical market data for stocks, forex, crypto and more | apiKey | `responds` |
 | [Top 5 Stocks](https://top5stocks.netlify.app/developers) | Daily AI-ranked stock and crypto watchlists | No | `responds` |
 | [Tradier](https://developer.tradier.com/) | US equity/option market data (delayed, intraday, historical) | OAuth | `responds` |
 | [Tradoshi](https://tradoshi.com/en/developers) | Rankings of trading schools and prop firms, every criterion with its source | No | `responds` |
 | [Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed) | Daily close-based market-breadth oscillator reading as free JSON, history back to 1999 | No | `responds` |
-| [Twelve Data](https://twelvedata.com/) | Stock market data (real-time &amp; historical) | apiKey | `responds` |
+| [Twelve Data](https://twelvedata.com/) | Stock market data (real-time &amp; historical) | apiKey | `unreachable` |
 | [Undertow](https://liquilens-undertow.com/developers/) | Public market-depth and sized exit estimates, not executable quotes | No | `responds` |
 | [US Freelancer Tax](https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api) | 2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions | No | `responds` |
 | [US Mortgage Calculator](https://www.usmortgagecalc.com/developers/api) | Mortgage payment, amortization, affordability and 50-state property tax data | No | `responds` |
@@ -1159,13 +1165,14 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Zelothorn](https://zelothorn.com/developers) | Plain-English explanations of US public companies with SEC filings and earnings data | No | `responds` |
 | [Zoho Books](https://www.zoho.com/books/api/v3/) | Online accounting software, built for your business | OAuth | `access_denied` |
 
-## Food &amp; Drink (38)
+## Food &amp; Drink (39)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
 | [BaconMockup](https://baconmockup.com/) | Resizable bacon placeholder images | No | `responds` |
 | [CalorieNinjas](https://calorieninjas.com/api) | Nutrition and calorie data for foods and recipes | apiKey | `responds` |
 | [Chomp](https://chompthis.com/api/) | Data about various grocery products and foods | apiKey | `responds` |
+| [ClipParse](https://docs.clipparse.com/) | Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram) | apiKey | `responds` |
 | [Coffee](https://coffee.alexflipnote.dev/) | Random pictures of coffee | No | `responds` |
 | [CookbookSocial Nutrition](https://cookbooksocial.app/api) | Nutrition data for 4,631 ingredients with food names in 19 languages | apiKey | `responds` |
 | [Daily Food Recalls](https://dailyfoodrecalls.com/api/) | U.S. FDA and USDA food recalls, merged and normalized, updated daily | No | `responds` |
@@ -1300,7 +1307,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Riot Games](https://developer.riotgames.com/) | League of Legends Game Information | apiKey | `responds` |
 | [RoWatcher](https://rowatcher.com/docs/api) | Roblox game player counts every 5 minutes, plus daily history | No | `responds` |
 | [RuneScape](https://runescape.wiki/w/Application_programming_interface) | RuneScape and OSRS RPGs information | No | `responds` |
-| [RustBuddy](https://rustbuddy.dev/developers) | Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history | apiKey | `responds` |
+| [RustBuddy](https://rustbuddy.dev/developers) | Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history | apiKey | `access_denied` |
 | [Sakura CardCaptor](https://github.com/JessVel/sakura-card-captor-api) | Sakura CardCaptor Cards Information | No | `responds` |
 | [Scryfall](https://scryfall.com/docs/api) | Magic: The Gathering database | No | `responds` |
 | [SeedFinder](https://mineseedfinder.vercel.app/seedfinder) | Minecraft Bedrock structures prediction | No | `responds` |
@@ -1315,7 +1322,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [TCGdex](https://tcgdex.dev/) | Multi languages Pokémon TCG Information | No | `responds` |
 | [Tebex](https://docs.tebex.io/plugin/) | Tebex API for information about game purchases | X-Mashape-Key | `responds` |
 | [TETR.IO](https://tetr.io/about/api/) | TETR.IO Tetra Channel API | No | `responds` |
-| [The Board Game Database](https://docs.theboardgamedb.com/) | Board games in 7 languages: players, play time, designers, publishers, awards and rules | No | `responds` |
+| [The Board Game Database](https://docs.theboardgamedb.com/) | Board games in 7 languages: players, play time, designers, publishers, awards and rules | No | `access_denied` |
 | [TickerMint](https://tickermint.cards/developers) | Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam | No | `responds` |
 | [Tronald Dump](https://www.tronalddump.io/) | The dumbest things Donald Trump has ever said | No | `responds` |
 | [Unicum](https://unicum.gg/docs) | World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia | No | `access_denied` |
@@ -1331,7 +1338,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [xkcd](https://xkcd.com/json.html) | Retrieve xkcd comics as JSON | No | `responds` |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | Yu-Gi-Oh! TCG Information | No | `responds` |
 
-## Geocoding (124)
+## Geocoding (126)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -1343,7 +1350,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [ApogeoAPI](https://apogeoapi.com/) | Bundled API for countries, states, cities, IP geolocation, and live exchange rates | apiKey | `responds` |
 | [AtlasFetch](https://atlasfetch.xyz/docs) | Reverse geocode coordinates to country, region and municipality with ISO 3166 codes | apiKey | `responds` |
 | [Battuta](http://battuta.medunes.net/) | A (country/region/city) in-cascade location API | apiKey | `responds` |
-| [BdAPIs](https://bdapis.com/) | Get divisions, districts, and upazzilas of Bangladesh | No | `client_error` |
+| [BdAPIs](https://bdapis.com/) | Get divisions, districts, and upazzilas of Bangladesh | No | `responds` |
 | [BigDataCloud](https://www.bigdatacloud.com/docs) | Provides fast and accurate IP geolocation APIs along with security checks and confidence area | apiKey | `responds` |
 | [Bing Maps](https://www.microsoft.com/maps/) | Create/customize digital maps based on Bing Maps data | apiKey | `responds` |
 | [bng2latlong](https://www.getthedata.com/bng2latlong) | Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude | No | `responds` |
@@ -1365,8 +1372,9 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [GeoDataSource](https://www.geodatasource.com/web-service) | Geocoding of city name by using latitude and longitude coordinates | apiKey | `responds` |
 | [GeoDB Cities](http://geodb-cities-api.wirefreethought.com/) | Get global city, region, and country data | apiKey | `responds` |
 | [GeographQL](https://geographql.netlify.app/) | A Country, State, and City GraphQL API | No | `responds` |
+| [GeoIPHub](https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings) | IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score | apiKey | `responds` |
 | [GeoJS](https://www.geojs.io/) | IP geolocation with ChatOps integration | No | `responds` |
-| [Geokeo](https://geokeo.com/) | Geokeo geocoding service- with 2500 free api requests daily | No | `unreachable` |
+| [Geokeo](https://geokeo.com/) | Geokeo geocoding service- with 2500 free api requests daily | No | `responds` |
 | [GeoNames](http://www.geonames.org/export/web-services.html) | Place names and other geographical data | No | `responds` |
 | [geoPlugin](https://www.geoplugin.com/) | IP geolocation and currency conversion | No | `responds` |
 | [GetParcelData](https://getparceldata.com/api) | US parcel boundaries, owners and assessor values by APN, point or polygon | apiKey | `responds` |
@@ -1384,7 +1392,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [ip-api](https://ip-api.com/docs) | Find location with IP address or domain | No | `responds` |
 | [IP-API.io](https://ip-api.io/) | IP geolocation with VPN/proxy/Tor detection, reputation and risk score | apiKey | `responds` |
 | [IP Geolocation](https://www.abstractapi.com/ip-geolocation-api) | Geolocate website visitors from their IPs | apiKey | `responds` |
-| [IP Vigilante](https://www.ipvigilante.com/) | Free IP Geolocation API | No | `access_denied` |
+| [IP Vigilante](https://www.ipvigilante.com/) | Free IP Geolocation API | No | `responds` |
 | [ip2geo.dev](https://ip2geo.dev/) | Programmatically convert IP addresses into geolocation data | apiKey | `responds` |
 | [IP2Location](https://www.ip2location.com/web-service/ip2location) | IP geolocation web service to get more than 55 parameters | apiKey | `responds` |
 | [IP2Proxy](https://www.ip2location.com/web-service/ip2proxy) | Detect proxy and VPN using IP address | apiKey | `responds` |
@@ -1408,7 +1416,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Kiprio UK Postcode](https://kiprio.com/v1/postcode) | UK postcode lookup with lat/lon, district, ward, constituency | apiKey | `client_error` |
 | [LatLng](https://www.latlng.work/docs) | Geocoding, reverse geocoding, places, and static maps | No | `responds` |
 | [LocationIQ](https://locationiq.org/docs/) | Provides forward/reverse geocoding and batch geocoding | apiKey | `responds` |
-| [Locio](https://locio.com.au/docs/) | Australian address autocomplete, validation and geocoding from the G-NAF national register | apiKey | `responds` |
+| [Locio](https://locio.com.au/docs/) | Australian address autocomplete, validation and geocoding from the G-NAF national register | apiKey | `server_error` |
 | [Longdo Map](https://map.longdo.com/docs/) | Interactive map with detailed places and information portal in Thailand | apiKey | `responds` |
 | [Mapbox](https://docs.mapbox.com/) | Create/customize beautiful digital maps | apiKey | `responds` |
 | [Mexico](https://github.com/IcaliaLabs/sepomex) | Mexico RESTful zip codes API | No | `responds` |
@@ -1454,6 +1462,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Utah AGRC](https://api.mapserv.utah.gov/) | Utah Web API for geocoding Utah addresses | apiKey | `responds` |
 | [ViaCep](https://viacep.com.br/) | Brazil RESTful zip codes API | No | `responds` |
 | [What3Words](https://what3words.com/) | Three words as rememberable and unique coordinates worldwide | apiKey | `access_denied` |
+| [Which District India](https://which-district-india.at01.io/api/) | Indian PIN codes to post offices, district and state; towns and villages to districts | No | `unreachable` |
 | [Yandex.Maps Geocoder](https://yandex.com/dev/maps/geocoder) | Use geocoding to get an object's coordinates from its address | apiKey | `responds` |
 | [ZipCodeAPI](https://www.zipcodeapi.com/) | US zip code distance, radius and location API | apiKey | `responds` |
 | [Zippopotam.us](http://www.zippopotam.us/) | Get information about place such as country, city, state, etc | No | `responds` |
@@ -1464,9 +1473,9 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 
 | API | Description | Auth | Test |
 |---|---|---|---|
-| [AI Law Tracker](https://ai-law-tracker.com/developers) | AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier | apiKey | `client_error` |
+| [AI Law Tracker](https://ai-law-tracker.com/developers) | AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier | apiKey | `responds` |
 | [apipj](https://apipj.com.br/docs) | Brazilian company data by CNPJ from Receita Federal open data, incl. alphanumeric CNPJ; free tier | apiKey | `responds` |
-| [Ayes and Noes](https://ayesandnoes.co.uk/developers) | UK House of Commons MPs, parties and recorded votes | No | `unreachable` |
+| [Ayes and Noes](https://ayesandnoes.co.uk/developers) | UK House of Commons MPs, parties and recorded votes | No | `responds` |
 | [Bank Negara Malaysia Open Data](https://apikijangportal.bnm.gov.my/) | Malaysia Central Bank Open Data | No | `responds` |
 | [BCLaws](https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html) | Access to the laws of British Columbia | No | `responds` |
 | [Bidledger](https://jaydemks.github.io/bidledger/api.html) | Every open public tender in the European Union, rebuilt daily from the official TED data | No | `responds` |
@@ -1517,7 +1526,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [gankdat](https://gankdat.com/docs) | UK &amp; EU tenders, UK planning, UK sanctions, US exclusions, UK insolvency and incorporations as JSON | apiKey | `responds` |
 | [Gazette Data, UK](https://www.thegazette.co.uk/data) | UK official public record API | OAuth | `responds` |
 | [Global law](https://lexifina.com/api/global-law) | Legislation of 200+ countries as a dated history: find by citation, read as of a date, search | apiKey | `responds` |
-| [GovContractScout](https://scout.govbidportals.com/) | US state &amp; local government contracts: search, details, NAICS lookup and AI match scoring | apiKey | `responds` |
+| [GovContractScout](https://scout.govbidportals.com/) | US state &amp; local government contracts: search, details, NAICS lookup and AI match scoring | apiKey | `server_error` |
 | [Gun Policy](https://www.gunpolicy.org/api) | International firearm injury prevention and policy | apiKey | `access_denied` |
 | [India GI Tags](https://india-gi-tags-api.vercel.app/docs) | Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs | No | `responds` |
 | [India LGD Index](https://india-lgd-index-api.vercel.app/docs) | Free, keyless Indian states, districts, sub-districts and development blocks with LGD codes | No | `responds` |
@@ -1581,7 +1590,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Open Government, UK](https://data.gov.uk/) | UK Government Open Data | No | `responds` |
 | [Open Government, USA](https://www.data.gov/) | United States Government Open Data | No | `responds` |
 | [Open Government, Victoria State Government](https://www.data.vic.gov.au/) | Victoria State Government Open Data | No | `responds` |
-| [Open Government, West Australia](https://data.wa.gov.au/) | West Australia Open Data | No | `responds` |
+| [Open Government, West Australia](https://data.wa.gov.au/) | West Australia Open Data | No | `access_denied` |
 | [OpenMercantil](https://openmercantil.es/api/documentacion) | Spanish company public data and BORME event timelines | No | `responds` |
 | [OpenRegistry](https://openregistry.sophymarine.com/) | Real-time queries to 80+ national company registries (UK, FR, DE, IT, ES, KR and more) | OAuth | `responds` |
 | [OpenStates](https://openstates.org/api/) | US state legislature bills and lawmakers | apiKey | `responds` |
@@ -1611,14 +1620,14 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [VotePredictor](https://votepredictor.com/developers) | US election forecasts, congressional voting records and forecaster accuracy ratings | No | `responds` |
 | [YiminShuju Visa Bulletin](https://yiminshuju.com/cite/) | US Department of State Visa Bulletin cutoff dates (EB/F charts) as open JSON (/paiqi.json) | No | `responds` |
 
-## Health (53)
+## Health (54)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
 | [BabyData](https://babydata.co.uk/api/) | UK pregnancy due date, ovulation and Statutory Maternity Pay calculators | No | `responds` |
 | [CheckWaitingTimes](https://checkwaitingtimes.co.uk/developers) | NHS England waiting times by hospital and area: planned care, A&amp;E with live waits, scans, ambulances | No | `responds` |
 | [CMS.gov](https://data.cms.gov/provider-data/) | Access to the data from the CMS - medicare.gov | apiKey | `responds` |
-| [Coronavirus](https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme) | HTTP API for Latest Covid-19 Data | No | `responds` |
+| [Coronavirus](https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme) | HTTP API for Latest Covid-19 Data | No | `server_error` |
 | [Coronavirus in the UK](https://coronavirus.data.gov.uk/details/developers-guide) | UK Government coronavirus data, including deaths and cases by region | No | `responds` |
 | [Covid-19](https://covid19api.com/) | Covid 19 spread, infection and recovery | No | `responds` |
 | [Covid-19](https://github.com/M-Media-Group/Covid-19-API) | Covid 19 cases, deaths and recovery per country | No | `responds` |
@@ -1667,9 +1676,10 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [RxNorm](https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html) | Normalized drug names, RxCUIs and NDC codes | No | `responds` |
 | [Stanza DSCSA Verifier](https://stanzaapi.com/tools/pharma-dscsa) | Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes | apiKey | `responds` |
 | [Stanza UDI Decoder](https://stanzaapi.com/tools/udi-decoder) | Decode and validate FDA GUDID and EU MDR medical device UDI barcodes | apiKey | `responds` |
+| [TRTcompare](https://trtcompare.co/data) | US online testosterone (TRT) clinic cash prices, first-year costs and public records | No | `responds` |
 | [Urgences Québec](https://sante.handled.tools/api) | Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada | No | `responds` |
 
-## Jobs (48)
+## Jobs (49)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -1694,6 +1704,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Job Opportunities](https://jobopportunitiesapi.org/docs) | Live jobs from employers' own career sites and ATSs, closed jobs re-checked daily | apiKey | `responds` |
 | [JobDataLake](https://www.jobdatalake.com/docs) | 1M+ enriched job listings from 20,000+ companies with salary, skills, seniority | apiKey | `responds` |
 | [Jobs2Careers](https://docs.talroo.com/api/search) | Job aggregator | apiKey | `responds` |
+| [JobsGlitch](https://jobsglitch.com/developer) | Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority | apiKey | `responds` |
 | [JobsPipe](https://docs.jobspipe.dev/) | Live job postings from 30+ ATS feeds and job boards in one normalized JSON schema | apiKey | `responds` |
 | [Jobven](https://jobven.com/docs/getting-started) | Job postings tracked as roles open and close, with webhooks on changes, from employer career pages | apiKey | `responds` |
 | [Jooble](https://jooble.org/api/about) | Job search engine | apiKey | `access_denied` |
@@ -1722,7 +1733,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [YubHub](https://yubhub.co/developers/api-reference/) | Job listings read from employers' careers pages, with salary, skills and hiring statistics | No | `responds` |
 | [ZipRecruiter](https://www.ziprecruiter.com/publishers) | Job search app and website | apiKey | `access_denied` |
 
-## Machine Learning (68)
+## Machine Learning (70)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -1733,6 +1744,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [AI Stupid Level](https://aistupidlevel.info/api-docs) | Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule | apiKey | `responds` |
 | [AnswerLine](https://answerline.dev/docs) | ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON | apiKey | `responds` |
 | [Audexum](https://audexum.com/docs) | Speech-to-text in 25 languages and text-to-speech with 43 voices in 32 languages | apiKey | `responds` |
+| [Autelica Capture QA](https://app.autelica.com/check/docs/api) | Scores multi-camera robot-learning video per second as usable or unusable, with a free tier | apiKey | `responds` |
 | [BRAINIALL](https://github.com/fasuizu-br/brainiall-transcription-skill) | PT-BR and Spanish audio transcription with diarization and SRT/VTT | apiKey | `not_found` |
 | [Clarifai](https://docs.clarifai.com/api-guide/api-overview) | Computer Vision | OAuth | `unreachable` |
 | [ClipCloud](https://clipcloud.cliplabs.top/docs/) | Text-to-image generation in 35 styles, prompts in any language, 25 free images a day | apiKey | `responds` |
@@ -1787,6 +1799,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Speak AI](https://docs.speakai.co/) | Transcribe and analyze audio and video in 100+ languages | apiKey | `responds` |
 | [Statlyte](https://statlyte.com/api) | Live pricing, context windows and model ids for major LLM APIs | No | `responds` |
 | [Tanvo](https://tanvo.ai/developers/api) | Image, video and song generation on 30 AI models (Nano Banana, Kling, Veo, Suno), with a free tier | apiKey | `responds` |
+| [TeamoRouter](https://teamorouter.com/docs) | One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs | apiKey | `responds` |
 | [TensorFeed](https://tensorfeed.ai/developers) | Real-time AI news, model pricing, service status, and agent activity feeds | No | `responds` |
 | [Time Door](https://timedoor.io/) | A time series analysis API | apiKey | `responds` |
 | [Together AI](https://docs.together.ai/docs/quickstart) | Fast inference API for open-source LLMs including Llama, Qwen, DeepSeek with a free tier | apiKey | `responds` |
@@ -1838,7 +1851,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Static Radio](https://staticradio.app/developers) | Live schedule and listener counts for nine radio stations of independent podcasts | No | `responds` |
 | [StemConsole](https://stemconsole.ai/developers/) | Split songs into vocals, drums, bass and other stems with AI | apiKey | `responds` |
 | [Sunor](https://docs.sunor.cc/) | AI music generation API via Suno, with pay-as-you-go credits | apiKey | `responds` |
-| [TheAudioDB](https://www.theaudiodb.com/) | Music | apiKey | `responds` |
+| [TheAudioDB](https://www.theaudiodb.com/) | Music | apiKey | `server_error` |
 | [Vagalume](https://api.vagalume.com.br/docs/) | Crowdsourced lyrics and music knowledge | apiKey | `server_error` |
 | [Verome](https://github.com/Kirazul/Verome-API) | Music API for searching, streaming and exploring music data from YouTube Music, YouTube, and Last.fm | No | `responds` |
 
@@ -1873,7 +1886,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [TheNews](https://www.thenewsapi.com/) | Aggregated headlines, top story and live news JSON API | apiKey | `responds` |
 | [Trove](https://trove.nla.gov.au/about/create-something/using-api) | Search through the National Library of Australia collection of 1000s of digitised newspapers | apiKey | `responds` |
 
-## Open Data (104)
+## Open Data (106)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -1946,8 +1959,9 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [PayCrunch](https://paycrunch.co/api.html) | US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0 | No | `responds` |
 | [PC28](https://pc2f.cc/docs.html) | Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks | No | `responds` |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | News articles and public datasets | apiKey | `responds` |
+| [PetrolCast](https://petrolcast.com/developers) | Official fuel prices by country, with history, forecasts and their accuracy record | apiKey | `responds` |
 | [ProductGuru](https://myproduct.guru/lookup/) | Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN) | No | `responds` |
-| [PropRaven](https://propraven.com/developers) | US parcel, owner and permit records for all 50 states, with an OpenAPI 3.1 spec | apiKey | `client_error` |
+| [PropRaven](https://propraven.com/developers) | US parcel, owner and permit records for all 50 states, with an OpenAPI 3.1 spec | apiKey | `responds` |
 | [PublicDataHub](https://publicdatahub.org/api) | US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance | No | `unreachable` |
 | [RebateHub](https://rebatehub.ca/data) | Canadian home energy rebate, grant and loan programs with status, deadlines and official sources | No | `responds` |
 | [Recreation Information Database](https://ridb.recreation.gov/) | Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US) | apiKey | `responds` |
@@ -1959,6 +1973,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [StackRates](https://stackrates.ai/ask/) | VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs | No | `responds` |
 | [Statistics of the World](https://statisticsoftheworld.com/api-docs) | Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank | No | `responds` |
 | [StatOrigin](https://statorigin.org/docs/api) | Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0 | No | `responds` |
+| [STK](https://stk-evidence.com/docs#rules) | Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0 | No | `responds` |
 | [Teleport](https://developers.teleport.org/) | Quality of Life Data | No | `unreachable` |
 | [TerraScoutX](https://terrascoutx.com/developers/) | US property records by address: parcel, owner, appraised value, tax, flood zone and nearby schools | apiKey | `responds` |
 | [The Deploy Log](https://github.com/dotcomjack/the-deploy-log) | 1,000+ AI deployments, each linked to the publisher's own page, JSON and CSV, CC BY 4.0 | No | `responds` |
@@ -1995,17 +2010,18 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [GitHub ReadMe Stats](https://github.com/anuraghazra/github-readme-stats) | Add dynamically generated statistics to your GitHub profile ReadMe | No | `responds` |
 | [Libraries.io](https://libraries.io/api) | Metadata, dependencies and release history for open-source packages across 30+ managers | apiKey | `responds` |
 | [Metabase](https://www.metabase.com/) | An open source Business Intelligence server to share data and analytics inside your company | No | `responds` |
-| [Neuronto ARD Registry](https://neuronto.com/api-docs) | Search index of MCP servers, agents and APIs, with the tools each server actually exposes | No | `responds` |
+| [Neuronto ARD Registry](https://neuronto.com/api-docs) | Search index of MCP servers, agents and APIs, with the tools each server actually exposes | No | `unreachable` |
 | [Shields](https://shields.io/) | Concise, consistent, and legible badges in SVG and raster format | No | `responds` |
 
-## Patent (5)
+## Patent (6)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
 | [EPO](https://developers.epo.org/) | European patent search system api | OAuth | `access_denied` |
+| [NameCheck](https://getnamecheck.xyz/api/) | Free US trademark search and YouTube handle check, no key required | No | `responds` |
 | [PatentRef](https://patentref.io/docs/?utm_source=publicapis) | PatentsView-compatible API for US patent grants since 1976: claims, citations, CPC, fee status | apiKey | `responds` |
 | [PatentsView](https://patentsview.org/apis/purpose) | API is intended to explore and visualize trends/patterns across the US innovation landscape | No | `responds` |
-| [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) | Taiwan patent search system api | apiKey | `access_denied` |
+| [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) | Taiwan patent search system api | apiKey | `responds` |
 | [USPTO](https://www.uspto.gov/learning-and-resources/open-data-and-mobility) | USA patent api services | No | `responds` |
 
 ## Personality (27)
@@ -2057,7 +2073,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Veriphone](https://veriphone.io/) | Phone number validation &amp; carrier lookup | apiKey | `responds` |
 | [VeriRoute Intel](https://verirouteintel.com/) | CNAM caller ID, carrier/LRN lookup and spam scoring for North American phone numbers | apiKey | `responds` |
 
-## Photography (41)
+## Photography (40)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -2075,7 +2091,6 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Gfycat](https://developers.gfycat.com/api/) | Jiffier GIFs | OAuth | `unreachable` |
 | [Giphy](https://developers.giphy.com/docs/) | Get all your gifs | apiKey | `responds` |
 | [Google Photos](https://developers.google.com/photos) | Integrate Google Photos with your apps or devices | OAuth | `responds` |
-| [Image Upload](https://apilayer.com/marketplace/image_upload-api) | Image Optimization | apiKey | `responds` |
 | [Imgur](https://apidocs.imgur.com/) | Images | OAuth | `responds` |
 | [Imsea](https://imsea.herokuapp.com/) | Free image search | No | `not_found` |
 | [isGenAI](https://isgenai.com/api) | Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts | No | `responds` |
@@ -2083,7 +2098,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Lightdrift](https://docs.lightdrift.ai/) | Search 1.85M openly licensed images by text or image, with license and attribution per result | apiKey | `responds` |
 | [localscreenshot](https://localscreenshot.com/) | Screenshot or PDF rendering of any public page, from 227 countries | apiKey | `responds` |
 | [Lorem Picsum](https://picsum.photos/) | Images from Unsplash | No | `responds` |
-| [NexWall](https://nexwall.kodnextech.com/wallpaper-api/docs) | Curated 4K portrait phone wallpapers across 50+ categories | apiKey | `responds` |
+| [NexWall](https://nexwall.kodnextech.com/wallpaper-api/docs) | Curated 4K portrait phone wallpapers across 50+ categories | apiKey | `access_denied` |
 | [ObjectCut](https://objectcut.com/) | Image Background removal | apiKey | `responds` |
 | [Pexafy](https://docs.pexafy.com/) | Semantic image search across 9+ free stock photo sources with a unified JSON schema | apiKey | `responds` |
 | [Pexels](https://www.pexels.com/api/) | Free Stock Photos and Videos | apiKey | `access_denied` |
@@ -2133,7 +2148,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Europe PMC](https://europepmc.org/RestfulWebService) | Life-science literature search with abstracts, citations and full-text links | No | `access_denied` |
 | [GBIF](https://www.gbif.org/developer/summary) | Global Biodiversity Information Facility | No | `access_denied` |
 | [iDigBio](https://github.com/idigbio/idigbio-search-api/wiki) | Access millions of museum specimens from organizations around the world | No | `responds` |
-| [iNaturalist](https://api.inaturalist.org/v1/docs/) | Citizen-science wildlife observations with species identification and mapping | No | `responds` |
+| [iNaturalist](https://api.inaturalist.org/v1/docs/) | Citizen-science wildlife observations with species identification and mapping | No | `server_error` |
 | [inspirehep.net](https://github.com/inspirehep/rest-api-doc) | High Energy Physics info. system | No | `responds` |
 | [isEven (humor)](https://isevenapi.xyz/) | Check if a number is even | No | `responds` |
 | [ISRO](https://isro.vercel.app/) | ISRO Space Crafts Information | No | `responds` |
@@ -2147,7 +2162,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Molicheck](https://molicheck.com/api) | Anonymous JSON lab/GMP calculators (molarity, dilution, ICH limits); no API key | No | `responds` |
 | [MyGene.info](https://docs.mygene.info/) | Gene annotation queries and ID lookup | No | `responds` |
 | [NASA](https://api.nasa.gov/) | NASA data, including imagery | No | `responds` |
-| [NASA ADS](https://ui.adsabs.harvard.edu/help/api/api-docs.html) | NASA Astrophysics Data System | OAuth | `responds` |
+| [NASA ADS](https://ui.adsabs.harvard.edu/help/api/api-docs.html) | NASA Astrophysics Data System | OAuth | `unreachable` |
 | [NCBI E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/) | Biomedical literature, sequences and gene databases | No | `responds` |
 | [Newton](https://newton.vercel.app/) | Symbolic and Arithmetic Math Calculator | No | `responds` |
 | [Noctua](https://api.noctuasky.com/api/v1/swaggerdoc/) | REST API used to access NoctuaSky features | No | `unreachable` |
@@ -2183,19 +2198,20 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [WoRMS](https://www.marinespecies.org/rest/) | Marine species taxonomy, synonyms and distributions | No | `responds` |
 | [xMath](https://x-math.herokuapp.com/) | Random mathematical expressions | No | `not_found` |
 
-## Security (73)
+## Security (75)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
 | [Agent Flight Recorder](https://flightrecorder.getingeniousai.com/openapi.json) | Tamper-evident hash-chained audit logs for AI agent actions | apiKey | `responds` |
 | [Agent Verifier](https://packet.guru/agents/reference) | Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks | No | `responds` |
 | [Application Environment Verification](https://github.com/fingerprintjs/aev) | Android library and API to verify the safety of user devices, detect rooted devices and other risks | apiKey | `responds` |
-| [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | Provide access to BinaryEdge 40fy scanning platform | apiKey | `not_found` |
+| [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | Provide access to BinaryEdge 40fy scanning platform | apiKey | `responds` |
 | [BitWarden](https://bitwarden.com/help/api/) | Best open-source password manager | OAuth | `responds` |
 | [Botd](https://github.com/fingerprintjs/botd) | Botd is a browser library for JavaScript bot detection | apiKey | `responds` |
 | [BoundaryVault](https://boundaryvault.getingeniousai.com/openapi.json) | Post-hoc agent log forensics &amp; disclosure packets | apiKey | `responds` |
 | [Bugcrowd](https://docs.bugcrowd.com/api/getting-started/) | Bugcrowd API for interacting and tracking the reported issues programmatically | apiKey | `responds` |
 | [Censys](https://search.censys.io/api) | Search engine for Internet connected host and devices | apiKey | `access_denied` |
+| [CheckLeaked](https://checkleaked.cc/developers) | Data-breach search by email, username, phone or domain, plus free k-anonymity password checks | apiKey | `responds` |
 | [CISA Known Exploited Vulnerabilities](https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev) | CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates | apiKey | `responds` |
 | [Classify](https://classify-web.herokuapp.com/#/api) | Encrypting &amp; decrypting text messages | No | `not_found` |
 | [Complete Criminal Checks](https://completecriminalchecks.com/Developers) | Provides data of offenders from all U.S. States and Pureto Rico | apiKey | `responds` |
@@ -2228,6 +2244,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [IPScanner](https://ipscanner.io/api-documentation) | IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score | apiKey | `responds` |
 | [isMalicious](https://ismalicious.com/api-docs) | Reputation of IPs, domains, URLs and file hashes from aggregated threat feeds, plus CVE lookups | apiKey | `responds` |
 | [LoginRadius](https://www.loginradius.com/docs/) | Managed User Authentication Service | apiKey | `responds` |
+| [MandateGuard](https://mandateguard.getingeniousai.com/openapi.json) | Spending-policy layer for AI agents with signed mandate receipts | apiKey | `responds` |
 | [Maskbreak](https://maskbreak.com/api) | Detect VPNs, proxies, Tor, bots and antidetect browsers at signup, login and checkout | apiKey | `responds` |
 | [Microsoft Security Response Center (MSRC)](https://msrc.microsoft.com/report/developer) | Programmatic interfaces to engage with the Microsoft Security Response Center (MSRC) | No | `responds` |
 | [Mozilla http scanner](https://github.com/mozilla/http-observatory/blob/master/httpobs/docs/api.md) | Mozilla observatory http scanner | No | `responds` |
@@ -2285,7 +2302,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Marketplace Fee Data](https://www.sellerscalc.com/data) | Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON | No | `responds` |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | apiKey | `responds` |
 | [Nuvinty](https://nuvinty.com/api-docs) | UK luxury list prices, price history, increases and partner pre-owned asking prices | No | `access_denied` |
-| [Octopart](https://octopart.com/api/v4/reference) | Electronic part data for manufacturing, design, and sourcing | apiKey | `responds` |
+| [Octopart](https://octopart.com/api/v4/reference) | Electronic part data for manufacturing, design, and sourcing | apiKey | `access_denied` |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | apiKey | `access_denied` |
 | [OneFindMe](https://onefindme.com/mcp) | Search AliExpress in any language: price, rating and orders for the delivery country | No | `responds` |
 | [OpenAxia](https://openaxia.com/agent) | Source-linked specifications and certifications for blind, shutter, awning and door motors | No | `responds` |
@@ -2307,7 +2324,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [VantaSpec](https://vantaspec.com/api-docs) | UK PC hardware prices, price history and specs across UK retailers | No | `responds` |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | apiKey | `responds` |
 
-## Social (68)
+## Social (70)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -2331,7 +2348,9 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Full Contact](https://docs.fullcontact.com/) | Get Social Media profiles and contact Information | OAuth | `responds` |
 | [GetXAPI](https://www.getxapi.com/) | Read Twitter / X data and post tweets, likes, retweets, follows, DMs via REST | apiKey | `responds` |
 | [GramScraper](https://gramscraper.com/) | Instagram and TikTok data API with 91 endpoints for profiles, posts, stories, reels, and comments | apiKey | `responds` |
+| [Groundsocial](https://groundsocial.dev/docs) | Public posts, comments, profiles and search from 77 social and web platforms as JSON | apiKey | `responds` |
 | [HackerNews](https://github.com/HackerNews/API) | Social news for CS and entrepreneurship | No | `responds` |
+| [Handles](https://handlesapi.com/docs) | Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn | apiKey | `responds` |
 | [Hashnode](https://hashnode.com/) | A blogging platform built for developers | No | `responds` |
 | [InsightSocial](https://www.insightsocial.app/docs) | Public profiles, posts, comments and followers from 25 social platforms, free tier | apiKey | `responds` |
 | [Instagram](https://www.instagram.com/developer/) | Instagram Login, Share on Instagram, Social Plugins and more | OAuth | `responds` |
@@ -2380,7 +2399,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [xfetch](https://xfetch.io/) | Read API for X/Twitter search, profiles, tweets, and social graph | apiKey | `responds` |
 | [XFlux](https://www.xfluxapi.com/docs/api) | Read X/Twitter profiles, search, timelines; account monitors with signed webhooks | apiKey | `responds` |
 
-## Sports &amp; Fitness (81)
+## Sports &amp; Fitness (82)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -2417,6 +2436,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [HaterPicks](https://www.haterpicks.app/api) | Australian sports odds and player props from every major Australian bookmaker, free tier | apiKey | `responds` |
 | [JCDecaux Bike](https://developer.jcdecaux.com/) | JCDecaux's self-service bicycles | apiKey | `responds` |
 | [KickoffAPI](https://kickoffapi.com/) | Football data API for live scores, fixtures, odds, and predictive xG models | apiKey | `responds` |
+| [Korean League Standings](https://thesportswave.net/developers) | Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball | No | `responds` |
 | [LiftRadar](https://liftradar.eu/api) | Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level | No | `responds` |
 | [Lumify](https://lumify.ai/docs) | Real-time sports intelligence: scores, odds, betting splits &amp; AI bet analysis across 8 sports | apiKey | `responds` |
 | [MLB Records and Stats](https://appac.github.io/mlb-data-api-docs/) | Current and historical MLB statistics | No | `responds` |
@@ -2481,12 +2501,12 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [flaky](https://flakyapi.dev/) | Fake REST API with chaos controls: force any status code, add latency, or a failure rate | No | `responds` |
 | [GeneradorDNI](https://api.generadordni.es/) | Data generator API. Profiles, vehicles, banks and cards, etc | apiKey | `responds` |
 | [ItsThisForThat](https://itsthisforthat.com/api.php) | Generate Random startup ideas | No | `unreachable` |
-| [JsonFabrica](https://jsonfabrica.com/docs/api-reference) | Generate realistic relational synthetic JSON test data from reusable templates | apiKey | `access_denied` |
+| [JsonFabrica](https://jsonfabrica.com/docs/api-reference) | Generate realistic relational synthetic JSON test data from reusable templates | apiKey | `responds` |
 | [JSONPlaceholder](http://jsonplaceholder.typicode.com/) | Fake data for testing and prototyping | No | `responds` |
 | [loremfile](https://loremfile.dev/docs/manifest) | Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest | No | `responds` |
 | [Loripsum](http://loripsum.net/) | The "lorem ipsum" generator that doesn't suck | No | `unreachable` |
 | [Mailsac](https://mailsac.com/docs/api) | Disposable Email | apiKey | `responds` |
-| [Metaphorsum](http://metaphorpsum.com/) | Generate demo paragraphs giving number of words and sentences | No | `server_error` |
+| [Metaphorsum](http://metaphorpsum.com/) | Generate demo paragraphs giving number of words and sentences | No | `responds` |
 | [Mockaroo](https://www.mockaroo.com/docs) | Generate fake data to JSON, CSV, TXT, SQL and XML | apiKey | `responds` |
 | [NovaFortix Dev](https://public-dev-apis.surge.sh/) | Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes | No | `responds` |
 | [QuickMocker](https://quickmocker.com/) | API mocking tool to generate contextual, fake or random data | No | `unreachable` |
@@ -2495,7 +2515,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [RandomUser](https://randomuser.me/) | Generates and list user data | No | `responds` |
 | [restful-api](https://restful-api.dev/) | Fake REST API for testing and prototyping with CRUD endpoints | No | `responds` |
 | [RoboHash](https://robohash.org/) | Generate random robot/alien avatars | No | `responds` |
-| [Sampuli](https://sampuli.site/api) | Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses | No | `server_error` |
+| [Sampuli](https://sampuli.site/api) | Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses | No | `responds` |
 | [Spanish random names](https://random-names-api.herokuapp.com/public) | Generate spanish names (with gender) randomly | No | `not_found` |
 | [Spanish random words](https://palabras-aleatorias-public-api.herokuapp.com/) | Generate spanish words randomly | No | `not_found` |
 | [Supercrontab Mock Endpoints](https://supercrontab.com/mock) | Mock endpoints in 8 formats, each returning any of 14 HTTP status codes | No | `responds` |
@@ -2508,7 +2528,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [What The Commit](http://whatthecommit.com/index.txt) | Random commit message generator | No | `responds` |
 | [Yes No](https://yesno.wtf/api) | Generate yes or no randomly | No | `responds` |
 
-## Text Analysis (20)
+## Text Analysis (21)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -2521,7 +2541,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [ELI](https://nlp.insightera.co.th/docs/v1.0) | Natural Language Processing Tools for Thai Language | apiKey | `responds` |
 | [GeoScore](https://geoscoreapi.com/) | Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics | apiKey | `responds` |
 | [Google Cloud Natural](https://cloud.google.com/natural-language/docs/) | Natural language understanding technology, including sentiment, entity and syntax analysis | apiKey | `responds` |
-| [Hirak OCR](https://ocr.hirak.site/) | Image to text -text recognition- from image more than 100 language, accurate, unlimited requests | apiKey | `access_denied` |
+| [Hirak OCR](https://ocr.hirak.site/) | Image to text -text recognition- from image more than 100 language, accurate, unlimited requests | apiKey | `responds` |
 | [Hirak Translation](https://translate.hirak.site/) | Translate between 21 of most used languages, accurate, unlimited requests | apiKey | `responds` |
 | [Kiprio Translate](https://kiprio.com/v1/translate) | Free text translation with language detection, supports 50+ languages | apiKey | `not_found` |
 | [Langbly](https://langbly.com/docs) | Context-aware text translation and language detection for 100+ languages | apiKey | `responds` |
@@ -2529,6 +2549,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [LibreTranslate](https://libretranslate.com/docs) | Translation tool with 17 available languages | No | `responds` |
 | [Semantria](https://semantria.readme.io/docs) | Text Analytics with sentiment analysis, categorization &amp; named entity extraction | OAuth | `responds` |
 | [Sentiment Analysis](https://www.meaningcloud.com/developer/sentiment-analysis) | Multilingual sentiment analysis of texts from different sources | apiKey | `unreachable` |
+| [SlopCheck](https://slopcheck.io/developers) | Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key | No | `responds` |
 | [Tisane](https://tisane.ai/) | Text Analytics with focus on detection of abusive content and law enforcement applications | OAuth | `responds` |
 | [ToHuman](https://tohuman.io/ai-humanizer-api) | Rewrite AI-assisted drafts into natural, human-sounding text that reads like you wrote it | apiKey | `responds` |
 | [Watson Natural Language Understanding](https://cloud.ibm.com/apidocs/natural-language-understanding) | Natural language processing for advanced text analysis | OAuth | `responds` |
@@ -2567,7 +2588,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [ArcNautical](https://arcnautical.com/developers/) | Screen any ship by IMO for OFAC/EU/UN/UK sanctions, ownership opacity and a vetting grade | No | `responds` |
 | [Aviation Safety Data](https://himaxym.com/developers) | 164,068 aircraft accident narratives from 128 official investigation authorities, plus FAA data | No | `responds` |
 | [AviationAPI](https://docs.aviationapi.com/) | FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather | No | `unreachable` |
-| [AZ511](https://www.az511.com/developers/doc) | Access traffic data from the ADOT API | apiKey | `responds` |
+| [AZ511](https://www.az511.com/developers/doc) | Access traffic data from the ADOT API | apiKey | `access_denied` |
 | [Bay Area Rapid Transit](http://api.bart.gov/) | Stations and predicted arrivals for BART | apiKey | `access_denied` |
 | [BC Ferries](https://www.bcferriesapi.ca/) | Sailing times and capacities for BC Ferries | No | `responds` |
 | [BIC-Boxtech](https://docs.bic-boxtech.org/) | Container technical detail for the global container fleet | OAuth | `responds` |
@@ -2589,7 +2610,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [GTFS Scorecard](https://github.com/ChelseaKR/gtfs-scorecard/blob/main/docs/api.md) | Data-quality grades and prioritized fixes for 2,400+ public transit GTFS feed records | No | `responds` |
 | [HaulierScope](https://haulierscope.co.uk/developers) | Great Britain goods vehicle and PSV operator licences, change history and public inquiries | No | `responds` |
 | [Icelandic APIs](http://docs.apis.is/) | Open APIs that deliver services in or regarding Iceland | No | `responds` |
-| [Impala Hotel Bookings](https://docs.impala.travel/docs/booking-api/) | Hotel content, rates and room bookings | apiKey | `unreachable` |
+| [Impala Hotel Bookings](https://docs.impala.travel/docs/booking-api/) | Hotel content, rates and room bookings | apiKey | `access_denied` |
 | [India EV Charging Stations](https://ev-charging-stations-api.vercel.app/docs) | Directory of public EV charging stations across India with connector and power specs | No | `responds` |
 | [Izi](http://api-docs.izi.travel/) | Audio guide for travellers | apiKey | `responds` |
 | [Land Transport Authority DataMall, Singapore](https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf) | Singapore transport information | apiKey | `responds` |
@@ -2672,7 +2693,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [ClickMeter](https://support.clickmeter.com/hc/en-us/categories/201474986) | Monitor, compare and optimize your marketing links | apiKey | `unreachable` |
 | [Clico](https://cli.com/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config) | URL shortener service | apiKey | `responds` |
 | [Cutt.ly](https://cutt.ly/api-documentation/cuttly-links-api) | URL shortener service | apiKey | `responds` |
-| [Drivet URL Shortener](https://wiki.drivet.xyz/en/url-shortener/add-links) | Shorten a long URL easily and fast | No | `responds` |
+| [Drivet URL Shortener](https://wiki.drivet.xyz/en/url-shortener/add-links) | Shorten a long URL easily and fast | No | `access_denied` |
 | [Free Url Shortener](https://ulvis.net/developer.html) | Free URL Shortener offers a powerful API to interact with other sites | No | `access_denied` |
 | [Git.io](https://github.blog/2011-11-10-git-io-github-url-shortener/) | Git.io URL shortener | No | `responds` |
 | [GoTiny](https://github.com/robvanbakel/gotiny-api) | A lightweight URL shortener, focused on ease-of-use for the developer and end-user | No | `responds` |
@@ -2686,7 +2707,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Shrtcode](https://shrtco.de/docs) | URl Shortener with multiple Domains | No | `responds` |
 | [Shrtlnk](https://shrtlnk.dev/) | Simple and efficient short link creation | apiKey | `responds` |
 | [TinyURL](https://tinyurl.com/app/dev) | Shorten long URLs | apiKey | `responds` |
-| [UrlBae](https://urlbae.com/developers) | Simple and efficient short link creation | apiKey | `responds` |
+| [UrlBae](https://urlbae.com/developers) | Simple and efficient short link creation | apiKey | `unreachable` |
 
 ## Vehicle (22)
 
@@ -2709,7 +2730,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Oil &amp; Miles](https://oilandmiles.com/developers) | US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions | No | `responds` |
 | [ProblemsByVin](https://problemsbyvin.com/data/) | Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year | No | `responds` |
 | [RevCarData](https://revcardata.com/) | 86,000+ global vehicle specifications and EV metrics | apiKey | `responds` |
-| [SalvageAlert](https://salvagealert.com/developers/docs) | IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates | apiKey | `access_denied` |
+| [SalvageAlert](https://salvagealert.com/developers/docs) | IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates | apiKey | `responds` |
 | [Smartcar](https://smartcar.com/docs/) | Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars | OAuth | `responds` |
 | [TransparentCars](https://transparent.pt/en/api) | Fair-price valuation and yearly road tax (IUC) for used cars in Portugal | No | `responds` |
 | [Wheelwise](https://cars.limoja.ai/api/search?q=BMW&limit=1) | UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert | No | `not_found` |
@@ -2732,7 +2753,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Dune](https://github.com/ywalia01/dune-api) | A simple API which provides you with book, character, movie and quotes JSON data | No | `responds` |
 | [FFmpeg Micro](https://www.ffmpeg-micro.com/docs) | Hosted FFmpeg over REST: transcode, compress, trim and caption video, audio and images | apiKey | `responds` |
 | [Final Space](https://finalspaceapi.com/docs/) | Final Space API | No | `responds` |
-| [Galaxy Movies](https://galaxymovies.app/api/streaming-changes?provider=netflix) | Daily arrivals and departures per US streaming service | No | `access_denied` |
+| [Galaxy Movies](https://galaxymovies.app/api/streaming-changes?provider=netflix) | Daily arrivals and departures per US streaming service | No | `responds` |
 | [Game of Thrones Quotes](https://gameofthronesquotes.xyz/) | Some Game of Thrones quotes | No | `responds` |
 | [GenMagic](https://genmagic.co/developers) | One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible | apiKey | `responds` |
 | [Harry Potter Charactes](https://hp-api.herokuapp.com/) | Harry Potter Characters Data with with imagery | No | `not_found` |
@@ -2786,7 +2807,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Web Series Quotes Generator](https://github.com/yogeshwaran01/web-series-quotes) | API generates various Web Series Quote Images | No | `responds` |
 | [YouTube](https://developers.google.com/youtube/) | Add YouTube functionality to your sites and apps | OAuth | `responds` |
 
-## Weather (47)
+## Weather (48)
 
 | API | Description | Auth | Test |
 |---|---|---|---|
@@ -2810,6 +2831,7 @@ List read and tested on 2026-12-03: 2577 APIs in 51 categories. `Auth` is the va
 | [Met Office DataHub](https://datahub.metoffice.gov.uk/docs/) | UK weather forecasts and climate data | apiKey | `responds` |
 | [Météo-France](https://portail-api.meteofrance.fr/) | French weather forecasts and alerts | apiKey | `responds` |
 | [Meteorologisk Institutt](https://api.met.no/weatherapi/documentation) | Weather and climate data | User-Agent | `responds` |
+| [Meteosource](https://www.meteosource.com/) | Weather forecasts, alerts, 20 years of history and air quality for any location | apiKey | `responds` |
 | [NASA POWER](https://power.larc.nasa.gov/docs/) | Global solar and weather data for energy and agriculture | No | `responds` |
 | [NOAA CO-OPS](https://api.tidesandcurrents.noaa.gov/api/prod/) | US coastal tides, water levels, currents and meteorological observations | No | `responds` |
 | [ODWeather](http://api.oceandrivers.com/static/docs.html) | Weather and weather webcams | No | `not_found` |

@@ -6,6 +6,120 @@ All notable changes to this repository are documented here: after the first publ
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.4] - 2026-12-10 - List of 2026-12-10: 27 added, 5 removed, 50 test results changed
+
+### Added
+
+- FreeRPC (https://freerpc.com/): Blockchain, test responds
+- Deedz (https://www.deedz.fr/developpeurs): Business, test responds
+- EInvoice Engine (https://einvoiceengine.com/docs/quickstart): Business, test responds
+- Checkiday - National Holiday (https://apilayer.com/developers/suite): Calendar, test responds
+- Coinbell (https://coinbell.org/developers): Cryptocurrency, test responds
+- Cloudbrowser (https://cloudbrowser.tv/docs/api): Development, test responds
+- QRCode Alligator (https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings): Development, test responds
+- WhatsDownNow (https://whatsdownnow.com/developers): Development, test responds
+- Webcite (https://webcite.co/api-docs): Documents & Productivity, test responds
+- SLDX (https://api.sldx.com.br/docs/): Finance, test responds
+- ClipParse (https://docs.clipparse.com/): Food & Drink, test responds
+- GeoIPHub (https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings): Geocoding, test responds
+- Which District India (https://which-district-india.at01.io/api/): Geocoding, test unreachable
+- TRTcompare (https://trtcompare.co/data): Health, test responds
+- JobsGlitch (https://jobsglitch.com/developer): Jobs, test responds
+- Autelica Capture QA (https://app.autelica.com/check/docs/api): Machine Learning, test responds
+- TeamoRouter (https://teamorouter.com/docs): Machine Learning, test responds
+- PetrolCast (https://petrolcast.com/developers): Open Data, test responds
+- STK (https://stk-evidence.com/docs#rules): Open Data, test responds
+- NameCheck (https://getnamecheck.xyz/api/): Patent, test responds
+- CheckLeaked (https://checkleaked.cc/developers): Security, test responds
+- MandateGuard (https://mandateguard.getingeniousai.com/openapi.json): Security, test responds
+- Groundsocial (https://groundsocial.dev/docs): Social, test responds
+- Handles (https://handlesapi.com/docs): Social, test responds
+- Korean League Standings (https://thesportswave.net/developers): Sports & Fitness, test responds
+- SlopCheck (https://slopcheck.io/developers): Text Analysis, test responds
+- Meteosource (https://www.meteosource.com/): Weather, test responds
+
+### Removed
+
+- Checkiday - National Holiday (https://apilayer.com/marketplace/checkiday-api): no longer in the list
+- Smart Image Enhancement (https://apilayer.com/marketplace/image_enhancement-api): no longer in the list
+- Bank Data (https://apilayer.com/marketplace/bank_data-api): no longer in the list
+- Tax Data (https://apilayer.com/marketplace/tax_data-api): no longer in the list
+- Image Upload (https://apilayer.com/marketplace/image_upload-api): no longer in the list
+
+### Test result changes
+
+- Shibe.Online (http://shibe.online/): unreachable -> responds
+- Verif Entreprise FR (https://api-production-24833.up.railway.app/): responds -> not_found
+- Czech Namedays Calendar (https://svatky.adresa.info/): client_error -> responds
+- Pantry (https://getpantry.cloud/): responds -> server_error
+- Crypto Vision (https://cryptocurrency.cv/developers): responds -> not_found
+- CryptoCompare (https://www.cryptocompare.com/api#): unreachable -> client_error
+- Deep Blue Alpha (https://deepbluealpha.io/whale-api): access_denied -> responds
+- VaultX (https://vaultx.llc/api): responds -> unreachable
+- GETPing (https://www.getping.info/): not_found -> access_denied
+- Hourora (https://hourora.app/en/developers): responds -> not_found
+- ip-fast.com (https://ip-fast.com/docs/): responds -> access_denied
+- Keyvalue (https://keyvalue.immanuel.co/): server_error -> responds
+- MAC address vendor lookup (https://macaddress.io/api): server_error -> unreachable
+- RSS feed to JSON (https://rss-to-json-serverless-api.vercel.app/): client_error -> responds
+- Mercury (https://mercury.postlight.com/web-parser/): unreachable -> access_denied
+- Best Temp Mail (https://best-tempmail.com/api): responds -> access_denied
+- MailRambo (https://www.mailrambo.com/developers): responds -> client_error
+- Fun Fact (https://api.aakhilv.me/): unreachable -> responds
+- Climatiq (https://docs.climatiq.io/): responds -> access_denied
+- Twelve Data (https://twelvedata.com/): responds -> unreachable
+- RustBuddy (https://rustbuddy.dev/developers): responds -> access_denied
+- The Board Game Database (https://docs.theboardgamedb.com/): responds -> access_denied
+- BdAPIs (https://bdapis.com/): client_error -> responds
+- Geokeo (https://geokeo.com/): unreachable -> responds
+- IP Vigilante (https://www.ipvigilante.com/): access_denied -> responds
+- Locio (https://locio.com.au/docs/): responds -> server_error
+- AI Law Tracker (https://ai-law-tracker.com/developers): client_error -> responds
+- Ayes and Noes (https://ayesandnoes.co.uk/developers): unreachable -> responds
+- GovContractScout (https://scout.govbidportals.com/): responds -> server_error
+- Open Government, West Australia (https://data.wa.gov.au/): responds -> access_denied
+- Coronavirus (https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme): responds -> server_error
+- TheAudioDB (https://www.theaudiodb.com/): responds -> server_error
+- PropRaven (https://propraven.com/developers): client_error -> responds
+- Neuronto ARD Registry (https://neuronto.com/api-docs): responds -> unreachable
+- TIPO (https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00): access_denied -> responds
+- NexWall (https://nexwall.kodnextech.com/wallpaper-api/docs): responds -> access_denied
+- iNaturalist (https://api.inaturalist.org/v1/docs/): responds -> server_error
+- NASA ADS (https://ui.adsabs.harvard.edu/help/api/api-docs.html): responds -> unreachable
+- BinaryEdge (https://docs.binaryedge.io/api-v2.html): not_found -> responds
+- Octopart (https://octopart.com/api/v4/reference): responds -> access_denied
+- JsonFabrica (https://jsonfabrica.com/docs/api-reference): access_denied -> responds
+- Metaphorsum (http://metaphorpsum.com/): server_error -> responds
+- Sampuli (https://sampuli.site/api): server_error -> responds
+- Hirak OCR (https://ocr.hirak.site/): access_denied -> responds
+- AZ511 (https://www.az511.com/developers/doc): responds -> access_denied
+- Impala Hotel Bookings (https://docs.impala.travel/docs/booking-api/): unreachable -> access_denied
+- Drivet URL Shortener (https://wiki.drivet.xyz/en/url-shortener/add-links): responds -> access_denied
+- UrlBae (https://urlbae.com/developers): responds -> unreachable
+- SalvageAlert (https://salvagealert.com/developers/docs): access_denied -> responds
+- Galaxy Movies (https://galaxymovies.app/api/streaming-changes?provider=netflix): access_denied -> responds
+
+### Set aside at reading
+
+- Line 1148, Smart Image Enhancement: duplicate link set aside, same link as "Checkiday - National Holiday" (line 520)
+- Line 1319, Bank Data: duplicate link set aside, same link as "Checkiday - National Holiday" (line 520)
+- Line 1416, Tax Data: duplicate link set aside, same link as "Checkiday - National Holiday" (line 520)
+- Line 2403, Image Upload: duplicate link set aside, same link as "Checkiday - National Holiday" (line 520)
+
+### Lists
+
+- APIs: 2599
+- Hosts: 2362
+- Categories: 51
+- Test responds: 2207
+- Test access_denied: 158
+- Test not_found: 64
+- Test client_error: 16
+- Test server_error: 21
+- Test unreachable: 133
+- Unreadable lines set aside: 6
+- Duplicate links set aside: 9
+
 ## [0.1.3] - 2026-12-03 - List of 2026-12-03: 95 added, 1 removed, 35 test results changed
 
 ### Added
@@ -441,6 +555,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Safeguards: nothing is written when the list is empty or has changed shape, when fewer than 30 categories are read, when more than 20 % of the entries disappear, when more than 30 % of the addresses are unreachable or when more than 25 % of the test results change.
 - `THIRD-PARTY-NOTICES.md`: copyright notice and MIT licence of the public-apis list.
 
+[0.1.4]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.2
 [0.1.1]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.1
