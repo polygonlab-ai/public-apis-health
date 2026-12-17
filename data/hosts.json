@@ -1,12 +1,12 @@
 {
     "source": "public-apis/public-apis",
     "source_page": "https://github.com/public-apis/public-apis",
-    "source_date": "2026-12-10",
-    "count": 2362,
+    "source_date": "2026-12-17",
+    "count": 2443,
     "hosts": [
         {
             "host": "github.com",
-            "api_count": 120,
+            "api_count": 124,
             "categories": [
                 "Animals",
                 "Anime",
@@ -47,7 +47,7 @@
                 "Weather"
             ],
             "result": "responds",
-            "responding_count": 115
+            "responding_count": 119
         },
         {
             "host": "rapidapi.com",
@@ -390,6 +390,16 @@
             "responding_count": 2
         },
         {
+            "host": "narkis.ai",
+            "api_count": 2,
+            "categories": [
+                "Photography",
+                "Test Data"
+            ],
+            "result": "responds",
+            "responding_count": 2
+        },
+        {
             "host": "open-meteo.com",
             "api_count": 2,
             "categories": [
@@ -688,8 +698,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "not_found",
+            "responding_count": 0
         },
         {
             "host": "ai.google.dev",
@@ -913,8 +923,8 @@
             "categories": [
                 "Games & Comics"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "unreachable",
+            "responding_count": 0
         },
         {
             "host": "amlichvietnam.vn",
@@ -951,6 +961,15 @@
             ],
             "result": "access_denied",
             "responding_count": 0
+        },
+        {
+            "host": "anibg.com",
+            "api_count": 1,
+            "categories": [
+                "Anime"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "anon.li",
@@ -1102,8 +1121,8 @@
             "categories": [
                 "Entertainment"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "api.adviceslip.com",
@@ -1230,6 +1249,15 @@
             ],
             "result": "unreachable",
             "responding_count": 0
+        },
+        {
+            "host": "api.chaink9.com",
+            "api_count": 1,
+            "categories": [
+                "Cryptocurrency"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "api.chucknorris.io",
@@ -1507,8 +1535,8 @@
             "categories": [
                 "Science & Math"
             ],
-            "result": "server_error",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "api.ipma.pt",
@@ -1542,6 +1570,15 @@
             "api_count": 1,
             "categories": [
                 "Video"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "api.kweather.co.kr",
+            "api_count": 1,
+            "categories": [
+                "Weather"
             ],
             "result": "responds",
             "responding_count": 1
@@ -1925,6 +1962,15 @@
             "responding_count": 1
         },
         {
+            "host": "api.tronenergyfrog.com",
+            "api_count": 1,
+            "categories": [
+                "Cryptocurrency"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "api.uchecker.net",
             "api_count": 1,
             "categories": [
@@ -1947,6 +1993,15 @@
             "api_count": 1,
             "categories": [
                 "Government"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "api.usefulgoodsco.com",
+            "api_count": 1,
+            "categories": [
+                "Calendar"
             ],
             "result": "responds",
             "responding_count": 1
@@ -2031,6 +2086,15 @@
             ],
             "result": "unreachable",
             "responding_count": 0
+        },
+        {
+            "host": "api.whatmoved.co.uk",
+            "api_count": 1,
+            "categories": [
+                "Food & Drink"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "api.whenisthenextboardexam.com",
@@ -2128,8 +2192,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "apilayer.com",
@@ -2190,6 +2254,15 @@
             "api_count": 1,
             "categories": [
                 "Geocoding"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "apiserpent.com",
+            "api_count": 1,
+            "categories": [
+                "Development"
             ],
             "result": "responds",
             "responding_count": 1
@@ -2573,6 +2646,24 @@
             "responding_count": 1
         },
         {
+            "host": "base64hub.com",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "basketlog-app.com",
+            "api_count": 1,
+            "categories": [
+                "Sports & Fitness"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "battuta.medunes.net",
             "api_count": 1,
             "categories": [
@@ -2803,7 +2894,7 @@
             "categories": [
                 "Cryptocurrency"
             ],
-            "result": "not_found",
+            "result": "server_error",
             "responding_count": 0
         },
         {
@@ -2839,8 +2930,8 @@
             "categories": [
                 "Transportation"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "bklink.uk",
@@ -2911,8 +3002,8 @@
             "categories": [
                 "Development"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "bnb.data.bl.uk",
@@ -2974,14 +3065,23 @@
             "categories": [
                 "Science & Math"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "botsarchive.com",
             "api_count": 1,
             "categories": [
                 "Open Data"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "bouncelayer.com",
+            "api_count": 1,
+            "categories": [
+                "Email"
             ],
             "result": "responds",
             "responding_count": 1
@@ -3379,8 +3479,8 @@
             "categories": [
                 "Anime"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "unreachable",
+            "responding_count": 0
         },
         {
             "host": "catchtheshow.herokuapp.com",
@@ -3856,8 +3956,8 @@
             "categories": [
                 "Cryptocurrency"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "coinlayer.com",
@@ -4081,8 +4181,8 @@
             "categories": [
                 "Open Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "contaclt.com",
@@ -4098,6 +4198,15 @@
             "api_count": 1,
             "categories": [
                 "Email"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "content.mofeed.org",
+            "api_count": 1,
+            "categories": [
+                "Books"
             ],
             "result": "responds",
             "responding_count": 1
@@ -4405,8 +4514,17 @@
             "categories": [
                 "Cryptocurrency"
             ],
-            "result": "not_found",
+            "result": "server_error",
             "responding_count": 0
+        },
+        {
+            "host": "cryptocycleindex.com",
+            "api_count": 1,
+            "categories": [
+                "Cryptocurrency"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "cryptodataapi.com",
@@ -4589,6 +4707,15 @@
             "responding_count": 0
         },
         {
+            "host": "dailydigest.com",
+            "api_count": 1,
+            "categories": [
+                "News"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "dailyfoodrecalls.com",
             "api_count": 1,
             "categories": [
@@ -4729,8 +4856,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "unreachable",
+            "responding_count": 0
         },
         {
             "host": "data.gov.gr",
@@ -4756,7 +4883,7 @@
             "categories": [
                 "Government"
             ],
-            "result": "unreachable",
+            "result": "access_denied",
             "responding_count": 0
         },
         {
@@ -4774,8 +4901,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "data.gov.sa",
@@ -5035,7 +5162,7 @@
             "categories": [
                 "Government"
             ],
-            "result": "unreachable",
+            "result": "access_denied",
             "responding_count": 0
         },
         {
@@ -5370,6 +5497,15 @@
             ],
             "result": "responds",
             "responding_count": 1
+        },
+        {
+            "host": "developer.batchdata.com",
+            "api_count": 1,
+            "categories": [
+                "Open Data"
+            ],
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "developer.box.com",
@@ -6128,6 +6264,15 @@
             "responding_count": 1
         },
         {
+            "host": "developers.islamhouse.com",
+            "api_count": 1,
+            "categories": [
+                "Books"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "developers.kakao.com",
             "api_count": 1,
             "categories": [
@@ -6412,8 +6557,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "client_error",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "disban.io",
@@ -6540,6 +6685,15 @@
             ],
             "result": "access_denied",
             "responding_count": 0
+        },
+        {
+            "host": "docmint.app.mintapis.com",
+            "api_count": 1,
+            "categories": [
+                "Documents & Productivity"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "docs.0x.org",
@@ -7357,8 +7511,8 @@
             "categories": [
                 "Shopping"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "docs.paribu.com",
@@ -7528,8 +7682,8 @@
             "categories": [
                 "Development"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "not_found",
+            "responding_count": 0
         },
         {
             "host": "docs.speakai.co",
@@ -7767,6 +7921,15 @@
         },
         {
             "host": "dog.ceo",
+            "api_count": 1,
+            "categories": [
+                "Animals"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "dogimage.dev",
             "api_count": 1,
             "categories": [
                 "Animals"
@@ -8342,6 +8505,15 @@
             "responding_count": 0
         },
         {
+            "host": "fake-email.pro",
+            "api_count": 1,
+            "categories": [
+                "Email"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "fakejson.com",
             "api_count": 1,
             "categories": [
@@ -8774,6 +8946,15 @@
             "responding_count": 1
         },
         {
+            "host": "freetender.net",
+            "api_count": 1,
+            "categories": [
+                "Government"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "frontaccounting.com",
             "api_count": 1,
             "categories": [
@@ -8905,8 +9086,8 @@
             "categories": [
                 "Games & Comics"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "geiserx.github.io",
@@ -8990,6 +9171,15 @@
             "responding_count": 1
         },
         {
+            "host": "geocoding.info",
+            "api_count": 1,
+            "categories": [
+                "Geocoding"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "geodata.gov.gr",
             "api_count": 1,
             "categories": [
@@ -9049,8 +9239,8 @@
             "categories": [
                 "Open Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "unreachable",
+            "responding_count": 0
         },
         {
             "host": "getdaleelak.com",
@@ -9071,13 +9261,22 @@
             "responding_count": 1
         },
         {
+            "host": "getfreecarcheck.co.uk",
+            "api_count": 1,
+            "categories": [
+                "Vehicle"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "getnamecheck.xyz",
             "api_count": 1,
             "categories": [
                 "Patent"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "client_error",
+            "responding_count": 0
         },
         {
             "host": "getpantry.cloud",
@@ -9188,6 +9387,15 @@
             "responding_count": 1
         },
         {
+            "host": "glowjakt.se",
+            "api_count": 1,
+            "categories": [
+                "Shopping"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "gnews.io",
             "api_count": 1,
             "categories": [
@@ -9255,6 +9463,15 @@
             "api_count": 1,
             "categories": [
                 "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "govseer.com",
+            "api_count": 1,
+            "categories": [
+                "Business"
             ],
             "result": "responds",
             "responding_count": 1
@@ -9656,6 +9873,15 @@
             "responding_count": 0
         },
         {
+            "host": "horizonpulse.dev",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "hormuz.data-tracking.net",
             "api_count": 1,
             "categories": [
@@ -9863,6 +10089,15 @@
             "responding_count": 1
         },
         {
+            "host": "hytale.one",
+            "api_count": 1,
+            "categories": [
+                "Games & Comics"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "i6eal.de",
             "api_count": 1,
             "categories": [
@@ -10016,6 +10251,15 @@
             "responding_count": 1
         },
         {
+            "host": "index.commoncrawl.org",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "indexagentica.com",
             "api_count": 1,
             "categories": [
@@ -10110,6 +10354,15 @@
             "api_count": 1,
             "categories": [
                 "Business"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "intel.fencer.dev",
+            "api_count": 1,
+            "categories": [
+                "Security"
             ],
             "result": "responds",
             "responding_count": 1
@@ -10628,6 +10881,15 @@
             "responding_count": 1
         },
         {
+            "host": "jsondiff.tools",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "jsonfabrica.com",
             "api_count": 1,
             "categories": [
@@ -10786,8 +11048,8 @@
             "categories": [
                 "Anime"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "kontests.net",
@@ -11155,8 +11417,8 @@
             "categories": [
                 "Geocoding"
             ],
-            "result": "server_error",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "logs.to",
@@ -11281,8 +11543,8 @@
             "categories": [
                 "Music"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "macaddress.io",
@@ -11533,6 +11795,15 @@
             "categories": [
                 "Business"
             ],
+            "result": "server_error",
+            "responding_count": 0
+        },
+        {
+            "host": "marketsopen.today",
+            "api_count": 1,
+            "categories": [
+                "Calendar"
+            ],
             "result": "responds",
             "responding_count": 1
         },
@@ -11722,8 +11993,8 @@
             "categories": [
                 "Test Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "metmuseum.github.io",
@@ -11829,6 +12100,15 @@
             "api_count": 1,
             "categories": [
                 "Open Data"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "monitor-the-situation.com",
+            "api_count": 1,
+            "categories": [
+                "News"
             ],
             "result": "responds",
             "responding_count": 1
@@ -12037,8 +12317,8 @@
             "categories": [
                 "Open Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "mytempmail.cc",
@@ -12055,8 +12335,8 @@
             "categories": [
                 "Transportation"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "nameday.abalin.net",
@@ -12090,6 +12370,15 @@
             "api_count": 1,
             "categories": [
                 "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "narwhalapi.com",
+            "api_count": 1,
+            "categories": [
+                "Finance"
             ],
             "result": "responds",
             "responding_count": 1
@@ -12172,8 +12461,8 @@
             "categories": [
                 "Open Source Projects"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "new-kbbi-api.herokuapp.com",
@@ -12183,6 +12472,15 @@
             ],
             "result": "not_found",
             "responding_count": 0
+        },
+        {
+            "host": "newminecraftservers.net",
+            "api_count": 1,
+            "categories": [
+                "Games & Comics"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "newsapi.org",
@@ -12235,8 +12533,8 @@
             "categories": [
                 "Cryptocurrency"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "nexwall.kodnextech.com",
@@ -12244,8 +12542,17 @@
             "categories": [
                 "Photography"
             ],
-            "result": "access_denied",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "nimboweather.com",
+            "api_count": 1,
+            "categories": [
+                "Weather"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "nlp.insightera.co.th",
@@ -12342,6 +12649,15 @@
             "api_count": 1,
             "categories": [
                 "Machine Learning"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "nourish.getmedhya.com",
+            "api_count": 1,
+            "categories": [
+                "Food & Drink"
             ],
             "result": "responds",
             "responding_count": 1
@@ -12487,8 +12803,8 @@
             "categories": [
                 "Text Analysis"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "ocr.space",
@@ -12514,8 +12830,8 @@
             "categories": [
                 "Shopping"
             ],
-            "result": "access_denied",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "oddsbench.xyz",
@@ -12568,8 +12884,8 @@
             "categories": [
                 "Machine Learning"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "not_found",
+            "responding_count": 0
         },
         {
             "host": "onvaou.app",
@@ -12820,14 +13136,23 @@
             "categories": [
                 "Transportation"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "unreachable",
+            "responding_count": 0
         },
         {
             "host": "opendata.umea.se",
             "api_count": 1,
             "categories": [
                 "Open Data"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "opendictionary.dev",
+            "api_count": 1,
+            "categories": [
+                "Dictionaries"
             ],
             "result": "responds",
             "responding_count": 1
@@ -13153,7 +13478,7 @@
             "categories": [
                 "Development"
             ],
-            "result": "access_denied",
+            "result": "not_found",
             "responding_count": 0
         },
         {
@@ -13242,6 +13567,15 @@
             "api_count": 1,
             "categories": [
                 "Currency Exchange"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "paraloncloud.com",
+            "api_count": 1,
+            "categories": [
+                "Machine Learning"
             ],
             "result": "responds",
             "responding_count": 1
@@ -13382,6 +13716,15 @@
             "responding_count": 1
         },
         {
+            "host": "perpguard.com",
+            "api_count": 1,
+            "categories": [
+                "Cryptocurrency"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "personality.fyi",
             "api_count": 1,
             "categories": [
@@ -13517,6 +13860,15 @@
             "responding_count": 1
         },
         {
+            "host": "pipatlas.com",
+            "api_count": 1,
+            "categories": [
+                "Finance"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "pipedream.com",
             "api_count": 1,
             "categories": [
@@ -13575,6 +13927,15 @@
             "api_count": 1,
             "categories": [
                 "Environment"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "placas.caldeiralab.dev.br",
+            "api_count": 1,
+            "categories": [
+                "Vehicle"
             ],
             "result": "responds",
             "responding_count": 1
@@ -13742,6 +14103,15 @@
             "responding_count": 1
         },
         {
+            "host": "pormenores.net",
+            "api_count": 1,
+            "categories": [
+                "Transportation"
+            ],
+            "result": "access_denied",
+            "responding_count": 0
+        },
+        {
             "host": "portail-api.meteofrance.fr",
             "api_count": 1,
             "categories": [
@@ -13877,6 +14247,15 @@
             "responding_count": 1
         },
         {
+            "host": "prefixkit.com",
+            "api_count": 1,
+            "categories": [
+                "Phone"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "presend.pages.dev",
             "api_count": 1,
             "categories": [
@@ -13958,6 +14337,15 @@
             "responding_count": 1
         },
         {
+            "host": "projectnoosphere.org",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "prop-line.com",
             "api_count": 1,
             "categories": [
@@ -14008,8 +14396,8 @@
             "categories": [
                 "Development"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "psychonauts-api.netlify.app",
@@ -14237,6 +14625,15 @@
             "responding_count": 1
         },
         {
+            "host": "quranenc.com",
+            "api_count": 1,
+            "categories": [
+                "Books"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "racehooks.io",
             "api_count": 1,
             "categories": [
@@ -14435,6 +14832,15 @@
             "responding_count": 1
         },
         {
+            "host": "reachout.kurtrasmussen.com",
+            "api_count": 1,
+            "categories": [
+                "Health"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "readark.app",
             "api_count": 1,
             "categories": [
@@ -14516,6 +14922,15 @@
             "responding_count": 1
         },
         {
+            "host": "registrypages.com",
+            "api_count": 1,
+            "categories": [
+                "Government"
+            ],
+            "result": "unreachable",
+            "responding_count": 0
+        },
+        {
             "host": "rejax.io",
             "api_count": 1,
             "categories": [
@@ -14534,10 +14949,28 @@
             "responding_count": 1
         },
         {
+            "host": "remotedraw.com",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "remoteok.com",
             "api_count": 1,
             "categories": [
                 "Jobs"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "remove.ac",
+            "api_count": 1,
+            "categories": [
+                "Photography"
             ],
             "result": "responds",
             "responding_count": 1
@@ -14705,6 +15138,15 @@
             "responding_count": 1
         },
         {
+            "host": "revvedupcars.com",
+            "api_count": 1,
+            "categories": [
+                "Vehicle"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "rickandmortyapi.com",
             "api_count": 1,
             "categories": [
@@ -14746,8 +15188,8 @@
             "categories": [
                 "Test Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "rogue-defense.getingeniousai.com",
@@ -14840,10 +15282,28 @@
             "responding_count": 0
         },
         {
+            "host": "sabaki.dance",
+            "api_count": 1,
+            "categories": [
+                "Events"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "safereel.ai",
             "api_count": 1,
             "categories": [
                 "Machine Learning"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "sagius.app",
+            "api_count": 1,
+            "categories": [
+                "Personality"
             ],
             "result": "responds",
             "responding_count": 1
@@ -14885,6 +15345,15 @@
             "responding_count": 1
         },
         {
+            "host": "samgovapi.io",
+            "api_count": 1,
+            "categories": [
+                "Government"
+            ],
+            "result": "not_found",
+            "responding_count": 0
+        },
+        {
             "host": "sampuli.site",
             "api_count": 1,
             "categories": [
@@ -14907,6 +15376,15 @@
             "api_count": 1,
             "categories": [
                 "Health"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "sapling.ai",
+            "api_count": 1,
+            "categories": [
+                "Text Analysis"
             ],
             "result": "responds",
             "responding_count": 1
@@ -14971,8 +15449,8 @@
             "categories": [
                 "Government"
             ],
-            "result": "server_error",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "scrapeninja.net",
@@ -15218,6 +15696,15 @@
             "responding_count": 1
         },
         {
+            "host": "serverroam.com",
+            "api_count": 1,
+            "categories": [
+                "Games & Comics"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "servicodados.ibge.gov.br",
             "api_count": 1,
             "categories": [
@@ -15276,6 +15763,15 @@
             "api_count": 1,
             "categories": [
                 "Anime"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "shipmenttrackingapi.com",
+            "api_count": 1,
+            "categories": [
+                "Tracking"
             ],
             "result": "responds",
             "responding_count": 1
@@ -15376,8 +15872,8 @@
             "categories": [
                 "Video"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "site.financialmodelingprep.com",
@@ -15393,6 +15889,15 @@
             "api_count": 1,
             "categories": [
                 "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "siz.la",
+            "api_count": 1,
+            "categories": [
+                "URL Shorteners"
             ],
             "result": "responds",
             "responding_count": 1
@@ -15596,6 +16101,15 @@
             "responding_count": 0
         },
         {
+            "host": "somesystemsoperational.com",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "sonarcloud.io",
             "api_count": 1,
             "categories": [
@@ -15700,8 +16214,8 @@
             "categories": [
                 "Environment"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "spyse-dev.readme.io",
@@ -16069,8 +16583,8 @@
             "categories": [
                 "Calendar"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "client_error",
+            "responding_count": 0
         },
         {
             "host": "swanum.com",
@@ -16730,6 +17244,15 @@
             "responding_count": 1
         },
         {
+            "host": "totality360.com.au",
+            "api_count": 1,
+            "categories": [
+                "Sports & Fitness"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "touchlinewire.com",
             "api_count": 1,
             "categories": [
@@ -16780,8 +17303,8 @@
             "categories": [
                 "Video"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "tranco-list.eu",
@@ -16816,6 +17339,15 @@
             "categories": [
                 "Text Analysis"
             ],
+            "result": "access_denied",
+            "responding_count": 0
+        },
+        {
+            "host": "transmitly.io",
+            "api_count": 1,
+            "categories": [
+                "Email"
+            ],
             "result": "responds",
             "responding_count": 1
         },
@@ -16839,6 +17371,15 @@
         },
         {
             "host": "transport.rest",
+            "api_count": 1,
+            "categories": [
+                "Transportation"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "transportli.com",
             "api_count": 1,
             "categories": [
                 "Transportation"
@@ -16910,6 +17451,15 @@
             "responding_count": 1
         },
         {
+            "host": "trustedrouter.com",
+            "api_count": 1,
+            "categories": [
+                "Machine Learning"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "trustgate.getingeniousai.com",
             "api_count": 1,
             "categories": [
@@ -16969,8 +17519,8 @@
             "categories": [
                 "Open Data"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "tweetapi.com",
@@ -16987,8 +17537,8 @@
             "categories": [
                 "Finance"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "tyk.io",
@@ -17041,8 +17591,8 @@
             "categories": [
                 "Science & Math"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "uk-legal-changes.pages.dev",
@@ -17185,8 +17735,8 @@
             "categories": [
                 "URL Shorteners"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "urlchart.com",
@@ -17495,6 +18045,15 @@
             "responding_count": 1
         },
         {
+            "host": "vertov.app",
+            "api_count": 1,
+            "categories": [
+                "Video"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "vesselapi.com",
             "api_count": 1,
             "categories": [
@@ -17594,6 +18153,15 @@
             "responding_count": 1
         },
         {
+            "host": "voicedex.dev",
+            "api_count": 1,
+            "categories": [
+                "Machine Learning"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "voidly.ai",
             "api_count": 1,
             "categories": [
@@ -17607,6 +18175,15 @@
             "api_count": 1,
             "categories": [
                 "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "vorodev.com",
+            "api_count": 1,
+            "categories": [
+                "Test Data"
             ],
             "result": "responds",
             "responding_count": 1
@@ -17743,8 +18320,8 @@
             "categories": [
                 "Science & Math"
             ],
-            "result": "unreachable",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "weatherstack.com",
@@ -17819,6 +18396,15 @@
             "responding_count": 0
         },
         {
+            "host": "whatismyiper.com",
+            "api_count": 1,
+            "categories": [
+                "Geocoding"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "whatsdownnow.com",
             "api_count": 1,
             "categories": [
@@ -17882,6 +18468,15 @@
             "responding_count": 1
         },
         {
+            "host": "whogothacked.com",
+            "api_count": 1,
+            "categories": [
+                "Security"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "why21million.com",
             "api_count": 1,
             "categories": [
@@ -17905,8 +18500,8 @@
             "categories": [
                 "URL Shorteners"
             ],
-            "result": "access_denied",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "wiki.guildwars2.com",
@@ -17940,6 +18535,15 @@
             "api_count": 1,
             "categories": [
                 "Government"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "wimsta.com",
+            "api_count": 1,
+            "categories": [
+                "Health"
             ],
             "result": "responds",
             "responding_count": 1
@@ -18395,6 +18999,15 @@
             "responding_count": 0
         },
         {
+            "host": "www.byenah.com",
+            "api_count": 1,
+            "categories": [
+                "Books"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.calendrier-tempo.fr",
             "api_count": 1,
             "categories": [
@@ -18800,6 +19413,15 @@
             "responding_count": 1
         },
         {
+            "host": "www.devseedapi.com",
+            "api_count": 1,
+            "categories": [
+                "Test Data"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.digikey.com",
             "api_count": 1,
             "categories": [
@@ -19156,8 +19778,8 @@
             "categories": [
                 "Vehicle"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "server_error",
+            "responding_count": 0
         },
         {
             "host": "www.gamerpower.com",
@@ -19284,6 +19906,15 @@
             ],
             "result": "access_denied",
             "responding_count": 0
+        },
+        {
+            "host": "www.giggletime.app",
+            "api_count": 1,
+            "categories": [
+                "Entertainment"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "www.globalentityapi.com",
@@ -19516,8 +20147,8 @@
             "categories": [
                 "Geocoding"
             ],
-            "result": "responds",
-            "responding_count": 1
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "www.iqair.com",
@@ -19599,6 +20230,15 @@
             ],
             "result": "unreachable",
             "responding_count": 0
+        },
+        {
+            "host": "www.kontoros.lt",
+            "api_count": 1,
+            "categories": [
+                "Business"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "www.last.fm",
@@ -19731,6 +20371,15 @@
             "api_count": 1,
             "categories": [
                 "Transportation"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "www.mc-status.com",
+            "api_count": 1,
+            "categories": [
+                "Games & Comics"
             ],
             "result": "responds",
             "responding_count": 1
@@ -19988,6 +20637,15 @@
             "responding_count": 1
         },
         {
+            "host": "www.onepieceapi.com",
+            "api_count": 1,
+            "categories": [
+                "Anime"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.openbrewerydb.org",
             "api_count": 1,
             "categories": [
@@ -20091,6 +20749,15 @@
             "api_count": 1,
             "categories": [
                 "Art & Design"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "www.palimpsest.info",
+            "api_count": 1,
+            "categories": [
+                "Open Data"
             ],
             "result": "responds",
             "responding_count": 1
@@ -20231,6 +20898,15 @@
             "responding_count": 1
         },
         {
+            "host": "www.publicholidayseu.com",
+            "api_count": 1,
+            "categories": [
+                "Calendar"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.purgomalum.com",
             "api_count": 1,
             "categories": [
@@ -20283,6 +20959,15 @@
             ],
             "result": "responds",
             "responding_count": 1
+        },
+        {
+            "host": "www.ratedeed.com",
+            "api_count": 1,
+            "categories": [
+                "Open Data"
+            ],
+            "result": "access_denied",
+            "responding_count": 0
         },
         {
             "host": "www.realtimesportsapi.com",
@@ -20447,6 +21132,15 @@
             "responding_count": 1
         },
         {
+            "host": "www.searchapi.io",
+            "api_count": 1,
+            "categories": [
+                "Development"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.sec.gov",
             "api_count": 1,
             "categories": [
@@ -20475,6 +21169,15 @@
         },
         {
             "host": "www.shortsintel.com",
+            "api_count": 1,
+            "categories": [
+                "Social"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "www.shortsync.app",
             "api_count": 1,
             "categories": [
                 "Social"
@@ -20614,8 +21317,8 @@
             "categories": [
                 "Music"
             ],
-            "result": "server_error",
-            "responding_count": 0
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "www.thecocktaildb.com",
@@ -20915,6 +21618,15 @@
             "responding_count": 1
         },
         {
+            "host": "www.upscale-media.ai",
+            "api_count": 1,
+            "categories": [
+                "Photography"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
             "host": "www.usmortgagecalc.com",
             "api_count": 1,
             "categories": [
@@ -21084,6 +21796,15 @@
             ],
             "result": "access_denied",
             "responding_count": 0
+        },
+        {
+            "host": "www.zahabtoday.com",
+            "api_count": 1,
+            "categories": [
+                "Finance"
+            ],
+            "result": "responds",
+            "responding_count": 1
         },
         {
             "host": "www.zenrows.com",
@@ -21315,6 +22036,15 @@
             "api_count": 1,
             "categories": [
                 "Finance"
+            ],
+            "result": "responds",
+            "responding_count": 1
+        },
+        {
+            "host": "zenlesscodes.com",
+            "api_count": 1,
+            "categories": [
+                "Games & Comics"
             ],
             "result": "responds",
             "responding_count": 1

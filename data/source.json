@@ -1,128 +1,128 @@
 {
     "source": "public-apis/public-apis",
     "source_page": "https://github.com/public-apis/public-apis",
-    "lu_le": "2026-12-10T06:48:51+01:00",
-    "source_date": "2026-12-10",
+    "lu_le": "2026-12-17T06:49:55+01:00",
+    "source_date": "2026-12-17",
     "fichiers": [
         {
             "cle": "list",
             "url": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-            "sha256": "ff75574b179482fe2733d4d2f43eb5fd2d1bc8295e116ea3efc62e9d8b6648aa",
-            "size": 1151064,
-            "source_sha256": "2392da37755a90f791a5ab1d1b96105794824eb5c0fa37fbf966d067dd0c035a",
-            "source_size": 412504,
+            "sha256": "94e28001d12c5fd4400473b7e49a9911654277f03dec88fe6dc4a3cd82c7ec18",
+            "size": 1191053,
+            "source_sha256": "b42d6b46a093b251fbbc1f49a1b2f3f5f97b3457080d27e318931bb6660dc00c",
+            "source_size": 429062,
             "categories_read": 51,
-            "lines_read": 2615,
+            "lines_read": 2701,
             "lines_set_aside": 6,
             "duplicate_links": 9,
-            "apis_read": 2600,
+            "apis_read": 2686,
             "apis_discarded": 1,
-            "urls_tested": 2600,
-            "requests": 3136,
-            "test_duration_s": 522,
+            "urls_tested": 2686,
+            "requests": 3229,
+            "test_duration_s": 593,
             "set_aside": [
                 {
                     "kind": "duplicate",
-                    "line": 907,
-                    "reason": "same link as \"DownStatus\" (line 850)",
+                    "line": 935,
+                    "reason": "same link as \"DownStatus\" (line 877)",
                     "name": "isitdownstatus",
                     "url": "https://isitdownstatus.com/"
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1030,
+                    "line": 1064,
                     "reason": "6 cells where 5 are expected",
                     "name": "Tool Chest Co",
                     "url": null
                 },
                 {
                     "kind": "duplicate",
-                    "line": 1148,
-                    "reason": "same link as \"Checkiday - National Holiday\" (line 520)",
+                    "line": 1184,
+                    "reason": "same link as \"Checkiday - National Holiday\" (line 538)",
                     "name": "Smart Image Enhancement",
                     "url": "https://apilayer.com/developers/suite"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 1319,
-                    "reason": "same link as \"Checkiday - National Holiday\" (line 520)",
+                    "line": 1360,
+                    "reason": "same link as \"Checkiday - National Holiday\" (line 538)",
                     "name": "Bank Data",
                     "url": "https://apilayer.com/developers/suite"
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1343,
+                    "line": 1384,
                     "reason": "6 cells where 5 are expected",
                     "name": "EU ETF Check",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1382,
+                    "line": 1423,
                     "reason": "6 cells where 5 are expected",
                     "name": "Metal Sentinel",
                     "url": null
                 },
                 {
                     "kind": "duplicate",
-                    "line": 1416,
-                    "reason": "same link as \"Checkiday - National Holiday\" (line 520)",
+                    "line": 1459,
+                    "reason": "same link as \"Checkiday - National Holiday\" (line 538)",
                     "name": "Tax Data",
                     "url": "https://apilayer.com/developers/suite"
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1419,
+                    "line": 1462,
                     "reason": "6 cells where 5 are expected",
                     "name": "TILLA",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1702,
+                    "line": 1757,
                     "reason": "6 cells where 5 are expected",
                     "name": "MapQuest",
                     "url": null
                 },
                 {
                     "kind": "unreadable",
-                    "line": 1964,
+                    "line": 2024,
                     "reason": "6 cells where 5 are expected",
                     "name": "THC Open Mindfulness Resources",
                     "url": null
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2146,
-                    "reason": "same link as \"TasteDive\" (line 1242)",
+                    "line": 2211,
+                    "reason": "same link as \"TasteDive\" (line 1282)",
                     "name": "TasteDive",
                     "url": "https://tastedive.com/read/api"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2351,
-                    "reason": "same link as \"Quotable\" (line 974)",
+                    "line": 2421,
+                    "reason": "same link as \"Quotable\" (line 1004)",
                     "name": "Quotable Quotes",
                     "url": "https://github.com/lukePeavey/quotable"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2403,
-                    "reason": "same link as \"Checkiday - National Holiday\" (line 520)",
+                    "line": 2475,
+                    "reason": "same link as \"Checkiday - National Holiday\" (line 538)",
                     "name": "Image Upload",
                     "url": "https://apilayer.com/developers/suite"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 2478,
-                    "reason": "same link as \"NASA\" (line 2477)",
+                    "line": 2553,
+                    "reason": "same link as \"NASA\" (line 2552)",
                     "name": "NASA InSight",
                     "url": "https://api.nasa.gov/"
                 },
                 {
                     "kind": "duplicate",
-                    "line": 3180,
-                    "reason": "same link as \"Open-Meteo\" (line 1271)",
+                    "line": 3276,
+                    "reason": "same link as \"Open-Meteo\" (line 1311)",
                     "name": "Open-Meteo",
                     "url": "https://open-meteo.com/"
                 }

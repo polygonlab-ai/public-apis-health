@@ -6,6 +6,169 @@ All notable changes to this repository are documented here: after the first publ
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.5] - 2026-12-17 - List of 2026-12-17: 86 added, 55 test results changed
+
+### Added
+
+- Dog Image (https://dogimage.dev/docs): Animals, test responds
+- AniBG (https://anibg.com/developers/): Anime, test responds
+- One Piece (https://www.onepieceapi.com/documentation): Anime, test responds
+- favicons (https://github.com/peleda-app/favicons/blob/main/docs/API.md): Art & Design, test responds
+- Al Montaka (https://content.mofeed.org/Api/api-documentation): Books, test responds
+- Bayan Al-Islam (https://www.byenah.com/swagger/index.html): Books, test responds
+- IslamHouse (https://developers.islamhouse.com/): Books, test responds
+- QuranEnc (https://quranenc.com/en/home/api): Books, test responds
+- Govseer (https://govseer.com/docs/api): Business, test responds
+- Kontoros (https://www.kontoros.lt/api): Business, test responds
+- Markets Open (https://marketsopen.today/datasets): Calendar, test responds
+- PublicHolidaysEU (https://www.publicholidayseu.com/sources#api): Calendar, test responds
+- US Holiday Reference (https://api.usefulgoodsco.com/): Calendar, test responds
+- ChainK9 (https://api.chaink9.com/): Cryptocurrency, test responds
+- Crypto Cycle Index (https://cryptocycleindex.com/data/): Cryptocurrency, test responds
+- PerpGuard (https://perpguard.com/partners#free-feed): Cryptocurrency, test responds
+- TronEnergyFrog (https://api.tronenergyfrog.com/v1/docs): Cryptocurrency, test responds
+- base64hub (https://base64hub.com/docs/api/): Development, test responds
+- Common Crawl (https://index.commoncrawl.org/): Development, test responds
+- Horizon Pulse (https://horizonpulse.dev/docs): Development, test responds
+- JSON Diff (https://jsondiff.tools/json-diff/#json-diff-api): Development, test responds
+- Project Noosphere (https://projectnoosphere.org/api-docs): Development, test responds
+- RemoteDraw (https://remotedraw.com/docs/api): Development, test responds
+- SearchApi (https://www.searchapi.io/docs/google): Development, test responds
+- Serpent (https://apiserpent.com/docs): Development, test responds
+- Some Systems Operational (https://somesystemsoperational.com/api): Development, test responds
+- Open Dictionary (https://opendictionary.dev/docs/): Dictionaries, test responds
+- DocMint (https://docmint.app.mintapis.com/docs): Documents & Productivity, test responds
+- BounceLayer (https://bouncelayer.com/docs): Email, test responds
+- Fake Email (https://fake-email.pro/api/docs): Email, test responds
+- Transmitly (https://transmitly.io/docs/api-reference): Email, test responds
+- GiggleTime (https://www.giggletime.app/en/widget): Entertainment, test responds
+- Sabaki Dance (https://sabaki.dance/developers): Events, test responds
+- Narwhal (https://narwhalapi.com/docs): Finance, test responds
+- PipAtlas (https://pipatlas.com/api-docs): Finance, test responds
+- Zahab Today (https://www.zahabtoday.com/api-docs): Finance, test responds
+- Medhya Recipes (https://nourish.getmedhya.com/developers): Food & Drink, test responds
+- Vietnamese Food (https://github.com/dangduycuong/vietnamese-food-api): Food & Drink, test responds
+- WhatMoved (https://api.whatmoved.co.uk/docs): Food & Drink, test responds
+- HytaleONE (https://hytale.one/developers): Games & Comics, test responds
+- MC-Status (https://www.mc-status.com/en/api-docs): Games & Comics, test responds
+- NewMinecraftServers (https://newminecraftservers.net/minecraft-api): Games & Comics, test responds
+- ServerRoam (https://serverroam.com/developers/api): Games & Comics, test responds
+- Zenless Zone Zero Codes (https://zenlesscodes.com/about/#api): Games & Comics, test responds
+- Geocoding Info (https://geocoding.info/geocoding-api.aspx): Geocoding, test responds
+- WhatIsMyIPer (https://whatismyiper.com/api): Geocoding, test responds
+- FreeTender (https://freetender.net/developers): Government, test responds
+- Registry Pages (https://registrypages.com/developers): Government, test unreachable
+- SAM Gov (https://samgovapi.io/docs): Government, test not_found
+- Reachout (https://reachout.kurtrasmussen.com/api/v1/docs): Health, test responds
+- WIMSTA Formula Registry (https://wimsta.com/registry/): Health, test responds
+- SkillzDunya (https://github.com/Skillzdunya/jobs-api): Jobs, test responds
+- ParalonCloud GPU Prices (https://paraloncloud.com/resources/free-gpu-price-api): Machine Learning, test responds
+- TrustedRouter (https://trustedrouter.com/docs): Machine Learning, test responds
+- Voicedex (https://voicedex.dev/docs): Machine Learning, test responds
+- Daily Digest (https://dailydigest.com/developers/): News, test responds
+- Monitor the Situation (https://monitor-the-situation.com/developers): News, test responds
+- BatchData (https://developer.batchdata.com/): Open Data, test access_denied
+- Palimpsest (https://www.palimpsest.info/): Open Data, test responds
+- RateDeed City Home Facts (https://www.ratedeed.com/developers/city-data): Open Data, test access_denied
+- Sagius Philosophy Quotes (https://sagius.app/developers): Personality, test responds
+- prefixkit Phone Lookup (https://prefixkit.com/api-docs/): Phone, test responds
+- Profile Photo Specs (https://narkis.ai/developers): Photography, test responds
+- remove.ac (https://remove.ac/api-info): Photography, test responds
+- Upscale Media (https://www.upscale-media.ai/api-docs): Photography, test responds
+- Fencer Intel (https://intel.fencer.dev/docs): Security, test responds
+- Who Got Hacked (https://whogothacked.com/developers): Security, test responds
+- Glowjakt (https://glowjakt.se/openapi.json): Shopping, test responds
+- ShortSync (https://www.shortsync.app/docs/api): Social, test responds
+- AsianScore (https://github.com/AIYIXIU/asianscore-xg-ledger-dataset): Sports & Fitness, test responds
+- Basketlog (https://basketlog-app.com/en/app/donnees): Sports & Fitness, test responds
+- Totality Exercise (https://totality360.com.au/api.html): Sports & Fitness, test responds
+- DevSeed (https://www.devseedapi.com/): Test Data, test responds
+- Hello World (https://vorodev.com/api/helloworld): Test Data, test responds
+- Narkis Avatars (https://narkis.ai/developers/avatars): Test Data, test responds
+- Sapling (https://sapling.ai/docs/): Text Analysis, test responds
+- ShipmentTracking (https://shipmenttrackingapi.com/docs): Tracking, test responds
+- SSCC Pro Vision (https://pormenores.net/sscc/sscc-api-guide.html): Transportation, test access_denied
+- Transportli (https://transportli.com/auto-transport/car-shipping-api/): Transportation, test responds
+- siz.la (https://siz.la/docs): URL Shorteners, test responds
+- Brazilian License Plate Reader (https://placas.caldeiralab.dev.br/docs): Vehicle, test responds
+- GetFreeCarCheck (https://getfreecarcheck.co.uk/developers/docs): Vehicle, test responds
+- RevvedUpCars (https://revvedupcars.com/developers): Vehicle, test responds
+- Vertov (https://vertov.app/docs/api): Video, test responds
+- KWeather (https://api.kweather.co.kr/docs/kw-current): Weather, test responds
+- Nimbo Weather (https://nimboweather.com/api): Weather, test responds
+
+### Test result changes
+
+- Catboy (https://catboys.com/api): responds -> unreachable
+- Kitsu (https://kitsu.docs.apiary.io/): responds -> access_denied
+- markerapi (https://markerapi.com/): responds -> server_error
+- Czech Namedays Calendar (https://svatky.adresa.info/): responds -> client_error
+- BitcoinYield (https://bitcoinyield.co/docs): not_found -> server_error
+- Coinigy (https://coinigy.docs.apiary.io/): responds -> access_denied
+- Crypto Vision (https://cryptocurrency.cv/developers): not_found -> server_error
+- Nexchange (https://nexchange2.docs.apiary.io/): responds -> access_denied
+- Blynk-Cloud (https://blynkapi.docs.apiary.io/#): responds -> access_denied
+- oyyi (https://oyyi.xyz/docs/1.0): access_denied -> not_found
+- ProxyKingdom (https://proxykingdom.com/): unreachable -> responds
+- SolidPing (https://docs.solidping.io/docs/api): responds -> not_found
+- Fun Fact (https://api.aakhilv.me/): responds -> access_denied
+- SpotWave (https://spotwave.eu/api-docs): responds -> access_denied
+- Twelve Data (https://twelvedata.com/): unreachable -> responds
+- AmiiboAPI (https://amiiboapi.com/): responds -> unreachable
+- GDBrowser (https://gdbrowser.com/api): responds -> server_error
+- IP Vigilante (https://www.ipvigilante.com/): responds -> access_denied
+- Locio (https://locio.com.au/docs/): server_error -> responds
+- AI Law Tracker (https://ai-law-tracker.com/developers): responds -> not_found
+- Bank Negara Malaysia Open Data (https://apikijangportal.bnm.gov.my/): responds -> access_denied
+- Deutscher Bundestag DIP (https://dip.bundestag.de/documents/informationsblatt_zur_dip_api_v01.pdf): client_error -> responds
+- GovContractScout (https://scout.govbidportals.com/): server_error -> responds
+- Open Government, Argentina (https://datos.gob.ar/): unreachable -> access_denied
+- Open Government, Czech Republic (https://data.gov.cz/english/): responds -> unreachable
+- Open Government, India (https://data.gov.in/): unreachable -> access_denied
+- Open Government, Romania (http://data.gov.ro/): responds -> server_error
+- onomeo (https://onomeo.com/docs): responds -> not_found
+- Lyrics.ovh (https://lyricsovh.docs.apiary.io/): responds -> access_denied
+- TheAudioDB (https://www.theaudiodb.com/): server_error -> responds
+- Close Knit (https://getcloseknit.com/openapi.json): responds -> unreachable
+- ConsumerSun Recalls (https://consumersun.com/data/recalls.json): responds -> access_denied
+- ProductGuru (https://myproduct.guru/lookup/): responds -> access_denied
+- Turkpidya (https://turkpidya.com/developers/): responds -> access_denied
+- Neuronto ARD Registry (https://neuronto.com/api-docs): unreachable -> responds
+- NameCheck (https://getnamecheck.xyz/api/): responds -> client_error
+- NexWall (https://nexwall.kodnextech.com/wallpaper-api/docs): access_denied -> responds
+- Botlero (https://botlero.com/api/robots): responds -> server_error
+- iNaturalist (https://api.inaturalist.org/v1/docs/): server_error -> responds
+- NASA ADS (https://ui.adsabs.harvard.edu/help/api/api-docs.html): unreachable -> responds
+- USGS Water Services (https://waterservices.usgs.gov/): unreachable -> responds
+- Octopart (https://octopart.com/api/v4/reference): access_denied -> responds
+- Pangolinfo Amazon Data (https://docs.pangolinfo.com/): responds -> access_denied
+- Metaphorsum (http://metaphorpsum.com/): responds -> server_error
+- RoboHash (https://robohash.org/): responds -> access_denied
+- Hirak OCR (https://ocr.hirak.site/): responds -> access_denied
+- Hirak Translation (https://translate.hirak.site/): responds -> access_denied
+- Transport for Budapest, Hungary (https://bkkfutar.docs.apiary.io/): responds -> access_denied
+- Transport for Hessen, Germany (https://opendata.rmv.de/site/start.html): responds -> unreachable
+- Transport for Toronto, Canada (https://myttc.ca/developers): responds -> server_error
+- Drivet URL Shortener (https://wiki.drivet.xyz/en/url-shortener/add-links): access_denied -> responds
+- UrlBae (https://urlbae.com/developers): unreachable -> responds
+- FuelEconomy (https://www.fueleconomy.gov/feg/ws/index.shtml): responds -> server_error
+- Simkl (https://simkl.docs.apiary.io/): responds -> access_denied
+- Trakt (https://trakt.docs.apiary.io/): responds -> access_denied
+
+### Lists
+
+- APIs: 2685
+- Hosts: 2443
+- Categories: 51
+- Test responds: 2266
+- Test access_denied: 178
+- Test not_found: 67
+- Test client_error: 17
+- Test server_error: 26
+- Test unreachable: 131
+- Unreadable lines set aside: 6
+- Duplicate links set aside: 9
+
 ## [0.1.4] - 2026-12-10 - List of 2026-12-10: 27 added, 5 removed, 50 test results changed
 
 ### Added
@@ -555,6 +718,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Safeguards: nothing is written when the list is empty or has changed shape, when fewer than 30 categories are read, when more than 20 % of the entries disappear, when more than 30 % of the addresses are unreachable or when more than 25 % of the test results change.
 - `THIRD-PARTY-NOTICES.md`: copyright notice and MIT licence of the public-apis list.
 
+[0.1.5]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.5
 [0.1.4]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.2
