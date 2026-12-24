@@ -67,70 +67,70 @@ nothing more.
 Figures generated at each version, from `data/apis.json`. The entries by category are in [`LIST.md`](LIST.md).
 
 <!-- list:start -->
-List read and tested on 2026-12-17: 2685 APIs on 2443 hosts, in 51 categories. Full files: [`data/apis.json`](data/apis.json) and [`data/apis.csv`](data/apis.csv). List by category: [`LIST.md`](LIST.md).
+List read and tested on 2026-12-24: 2786 APIs on 2536 hosts, in 51 categories. Full files: [`data/apis.json`](data/apis.json) and [`data/apis.csv`](data/apis.csv). List by category: [`LIST.md`](LIST.md).
 
 | Test result | Value | APIs |
 |---|---|---:|
-| Responds | `responds` | 2266 |
-| Access denied | `access_denied` | 178 |
-| Not found | `not_found` | 67 |
-| Client error | `client_error` | 17 |
-| Server error | `server_error` | 26 |
-| Unreachable | `unreachable` | 131 |
+| Responds | `responds` | 2358 |
+| Access denied | `access_denied` | 184 |
+| Not found | `not_found` | 69 |
+| Client error | `client_error` | 16 |
+| Server error | `server_error` | 24 |
+| Unreachable | `unreachable` | 135 |
 | Not tested | `not_tested` | 0 |
 
 | Category | APIs | Responding |
 |---|---:|---:|
-| Animals | 25 | 24 |
-| Anime | 23 | 18 |
-| Anti-Malware | 18 | 15 |
-| Art &amp; Design | 39 | 32 |
+| Animals | 26 | 25 |
+| Anime | 23 | 19 |
+| Anti-Malware | 19 | 16 |
+| Art &amp; Design | 40 | 33 |
 | Authentication &amp; Authorization | 8 | 8 |
-| Blockchain | 22 | 20 |
-| Books | 37 | 32 |
-| Business | 64 | 53 |
-| Calendar | 32 | 28 |
-| Cloud Storage &amp; File Sharing | 20 | 17 |
+| Blockchain | 23 | 21 |
+| Books | 45 | 39 |
+| Business | 69 | 59 |
+| Calendar | 37 | 33 |
+| Cloud Storage &amp; File Sharing | 21 | 19 |
 | Continuous Integration | 6 | 6 |
-| Cryptocurrency | 122 | 90 |
+| Cryptocurrency | 127 | 97 |
 | Currency Exchange | 36 | 32 |
-| Data Validation | 20 | 20 |
-| Development | 272 | 239 |
-| Dictionaries | 18 | 14 |
-| Documents &amp; Productivity | 72 | 62 |
-| Email | 57 | 52 |
+| Data Validation | 21 | 21 |
+| Development | 279 | 245 |
+| Dictionaries | 19 | 15 |
+| Documents &amp; Productivity | 80 | 68 |
+| Email | 57 | 51 |
 | Entertainment | 22 | 19 |
 | Environment | 36 | 27 |
 | Events | 9 | 7 |
-| Finance | 127 | 114 |
-| Food &amp; Drink | 42 | 33 |
-| Games &amp; Comics | 129 | 106 |
-| Geocoding | 128 | 116 |
-| Government | 149 | 119 |
-| Health | 56 | 48 |
-| Jobs | 50 | 36 |
-| Machine Learning | 73 | 62 |
-| Music | 42 | 33 |
+| Finance | 134 | 119 |
+| Food &amp; Drink | 44 | 35 |
+| Games &amp; Comics | 132 | 108 |
+| Geocoding | 130 | 117 |
+| Government | 152 | 119 |
+| Health | 59 | 51 |
+| Jobs | 52 | 38 |
+| Machine Learning | 76 | 63 |
+| Music | 43 | 34 |
 | News | 28 | 25 |
-| Open Data | 109 | 95 |
+| Open Data | 120 | 104 |
 | Open Source Projects | 11 | 10 |
-| Patent | 6 | 4 |
-| Personality | 28 | 20 |
+| Patent | 6 | 5 |
+| Personality | 29 | 21 |
 | Phone | 13 | 13 |
-| Photography | 43 | 34 |
+| Photography | 44 | 35 |
 | Programming | 7 | 6 |
-| Science &amp; Math | 63 | 56 |
-| Security | 77 | 65 |
-| Shopping | 42 | 36 |
-| Social | 71 | 66 |
-| Sports &amp; Fitness | 85 | 74 |
-| Test Data | 40 | 29 |
-| Text Analysis | 22 | 16 |
-| Tracking | 13 | 12 |
-| Transportation | 109 | 86 |
+| Science &amp; Math | 64 | 56 |
+| Security | 79 | 67 |
+| Shopping | 46 | 40 |
+| Social | 74 | 69 |
+| Sports &amp; Fitness | 87 | 76 |
+| Test Data | 40 | 30 |
+| Text Analysis | 22 | 18 |
+| Tracking | 13 | 11 |
+| Transportation | 112 | 89 |
 | URL Shorteners | 22 | 15 |
-| Vehicle | 25 | 22 |
-| Video | 67 | 53 |
+| Vehicle | 26 | 23 |
+| Video | 68 | 54 |
 | Weather | 50 | 47 |
 
 <!-- list:end -->

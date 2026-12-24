@@ -2927,3 +2927,156 @@ date,event,url,name,detail
 2026-12-17,added,https://vertov.app/docs/api,Vertov,"Video, test responds"
 2026-12-17,added,https://api.kweather.co.kr/docs/kw-current,KWeather,"Weather, test responds"
 2026-12-17,added,https://nimboweather.com/api,Nimbo Weather,"Weather, test responds"
+2026-12-24,added,https://petimportguide.com/api/,Pet Import Guide,"Animals, test responds"
+2026-12-24,test_result_changed,https://catboys.com/api,Catboy,unreachable -> responds
+2026-12-24,added,https://scanify.to/developers,Scanify,"Anti-Malware, test responds"
+2026-12-24,added,https://internetaesthetics.com/agents/#files,Internet Aesthetics,"Art & Design, test responds"
+2026-12-24,added,https://api.ergoscan.me/docs,ErgoScan,"Blockchain, test responds"
+2026-12-24,added,https://vedicscriptures.github.io/docs/atharvaveda/,Atharvaveda,"Books, test responds"
+2026-12-24,test_result_changed,https://openbookrank.com/en/open-data,BookRank,responds -> unreachable
+2026-12-24,added,https://docs.globalquran.com/,Global Quran,"Books, test responds"
+2026-12-24,added,https://gurbanisoul.com/en/developers,Gurbani Soul Hukamnama,"Books, test responds"
+2026-12-24,added,https://bitwisebro.github.io/ramayana-api/,Ramayana,"Books, test responds"
+2026-12-24,added,https://vedicscriptures.github.io/docs/rigveda/,Rigveda,"Books, test responds"
+2026-12-24,added,https://vedicscriptures.github.io/docs/samaveda/,Samaveda,"Books, test responds"
+2026-12-24,added,https://vedicscriptures.github.io/docs/upanishads/,Upanishads,"Books, test responds"
+2026-12-24,added,https://vedicscriptures.github.io/docs/yajurveda/,Yajurveda,"Books, test responds"
+2026-12-24,added,https://annuaire.acquy.fr/api,Acquy annuaire,"Business, test responds"
+2026-12-24,added,https://www.balticfirms.eu/en/developers,Baltic Firms,"Business, test responds"
+2026-12-24,added,https://einvoicelint.com/#api,EInvoiceLint,"Business, test responds"
+2026-12-24,test_result_changed,https://fundingsignals.net/docs,Funding Signals,server_error -> responds
+2026-12-24,added,https://lansary.com/agents/,Lansary,"Business, test responds"
+2026-12-24,test_result_changed,https://leadgen.adrianhomelab.com/docs,Leadgen Romania,responds -> server_error
+2026-12-24,test_result_changed,https://markerapi.com/,markerapi,server_error -> responds
+2026-12-24,added,https://ukrainebuilders.com/developers,Ukraine Builders,"Business, test responds"
+2026-12-24,added,https://docs.chronary.ai/,Chronary,"Calendar, test responds"
+2026-12-24,added,https://dateclear.nuttakul-sv.workers.dev/,DateClear,"Calendar, test responds"
+2026-12-24,added,https://habil-api.mute-bush-e248.workers.dev/docs,Hàbil,"Calendar, test responds"
+2026-12-24,added,https://muslimsalat.com/api/,MuslimSalat,"Calendar, test responds"
+2026-12-24,added,https://todaytally.com/api,TodayTally,"Calendar, test responds"
+2026-12-24,added,https://imagg.cc/api/,imagg.cc,"Cloud Storage & File Sharing, test responds"
+2026-12-24,test_result_changed,https://getpantry.cloud/,Pantry,server_error -> responds
+2026-12-24,test_result_changed,https://cryptocurrency.cv/developers,Crypto Vision,server_error -> responds
+2026-12-24,added,https://memecoin-launch-production.up.railway.app/api,CurveCheck,"Cryptocurrency, test responds"
+2026-12-24,added,https://ismarketup.com/climate,IsMarketUp Climate,"Cryptocurrency, test responds"
+2026-12-24,added,https://www.mintme.com/dev/documentation/v2,MintMe,"Cryptocurrency, test responds"
+2026-12-24,added,https://www.slay.money/api,Slay Money,"Cryptocurrency, test responds"
+2026-12-24,added,https://strataagent.pythonanywhere.com/tools/token-check,Strata Solana Token Safety,"Cryptocurrency, test responds"
+2026-12-24,test_result_changed,https://zennet.cloud/,Zennet,unreachable -> responds
+2026-12-24,added,https://compliance.bltech.tech/,EU B2B Compliance,"Data Validation, test responds"
+2026-12-24,added,https://agenfora.com/llms.txt,Agenfora,"Development, test responds"
+2026-12-24,test_result_changed,https://changelogs.md/,Changelogs.md,unreachable -> responds
+2026-12-24,added,https://cueston.com/docs/api,Cueston,"Development, test responds"
+2026-12-24,added,https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2,GP Digital Web Data,"Development, test responds"
+2026-12-24,test_result_changed,https://keyvalue.immanuel.co/,Keyvalue,responds -> server_error
+2026-12-24,added,https://getlinkbunny.com/docs/placement-checker.md,LinkBunny Placement Checker,"Development, test responds"
+2026-12-24,test_result_changed,https://nerdulator.com/api,Nerdulator,responds -> not_found
+2026-12-24,added,https://quantumrand.org/docs,QuantumRand,"Development, test responds"
+2026-12-24,added,https://serpwiz.com/docs,SerpWiz,"Development, test responds"
+2026-12-24,added,https://shotfly.dev/docs,Shotfly,"Development, test responds"
+2026-12-24,added,https://bitwisebro.github.io/Marathi-Shabdakosh/,Marathi Shabdakosh,"Dictionaries, test responds"
+2026-12-24,test_result_changed,https://aiformapi.com/docs/quickstart,AI Form,responds -> client_error
+2026-12-24,test_result_changed,https://doc.cheap/docs,DocCheap,responds -> server_error
+2026-12-24,added,https://formatjet.com/docs,FormatJet,"Documents & Productivity, test responds"
+2026-12-24,added,https://lightningpdf.dev/docs,LightningPDF,"Documents & Productivity, test responds"
+2026-12-24,added,https://rentleyai.com/pdf-to-text-api.html,Rentley PDF,"Documents & Productivity, test responds"
+2026-12-24,added,https://docs.revecto.dev/docs,Revecto,"Documents & Productivity, test responds"
+2026-12-24,added,https://agents.samedaydesk.com/md/,SameDayDesk,"Documents & Productivity, test responds"
+2026-12-24,added,https://slashforms.ai/docs/quickstart,SlashForms,"Documents & Productivity, test responds"
+2026-12-24,added,https://www.taskade.com/docs/rest,Taskade,"Documents & Productivity, test responds"
+2026-12-24,added,https://yople.org/agents,Yople,"Documents & Productivity, test responds"
+2026-12-24,test_result_changed,https://mailfornet.com/api,Mailfornet,responds -> access_denied
+2026-12-24,test_result_changed,https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag,Bucketlist Dream of the Day,responds -> access_denied
+2026-12-24,test_result_changed,https://api.aakhilv.me/,Fun Fact,access_denied -> responds
+2026-12-24,added,https://github.com/rahiakil/agents-unite,Agents Unite,"Finance, test responds"
+2026-12-24,added,https://www.awardclaw.com/mcp,AwardClaw,"Finance, test responds"
+2026-12-24,added,https://binapi24.com/,BinAPI24,"Finance, test responds"
+2026-12-24,test_result_changed,https://calcbloc.com/developers,CalcBloc,responds -> access_denied
+2026-12-24,added,https://contasdalia.com.br/api/,Contas da Lia,"Finance, test responds"
+2026-12-24,added,https://fairbill.nuttakul-sv.workers.dev/,FairBill,"Finance, test responds"
+2026-12-24,test_result_changed,https://www.kmalservico.com/data,KmalServico Gold Price Dataset,unreachable -> access_denied
+2026-12-24,added,https://polycoolapp.com/polymarket-api,Polycool Polymarket,"Finance, test responds"
+2026-12-24,added,https://tick-stream.xyz/docs,tickstream,"Finance, test responds"
+2026-12-24,test_result_changed,https://app.wealthnow.io/docs/introduction,Wealthnow,responds -> unreachable
+2026-12-24,added,https://espressomap.app/agents,Espresso Map,"Food & Drink, test responds"
+2026-12-24,added,https://shelfdays.nuttakul-sv.workers.dev/,ShelfDays,"Food & Drink, test responds"
+2026-12-24,test_result_changed,https://amiiboapi.com/,AmiiboAPI,unreachable -> responds
+2026-12-24,added,https://apiskins.com/api-docs,API Skins,"Games & Comics, test responds"
+2026-12-24,added,https://cagepixel.com/api/,CagePixel,"Games & Comics, test responds"
+2026-12-24,test_result_changed,https://cardzmarketcap.com/data,CardZ Marketcap,responds -> access_denied
+2026-12-24,test_result_changed,https://gdbrowser.com/api,GDBrowser,server_error -> access_denied
+2026-12-24,added,https://palbreeder.org/developers,PalBreeder,"Games & Comics, test responds"
+2026-12-24,test_result_changed,https://serverroam.com/developers/api,ServerRoam,responds -> access_denied
+2026-12-24,test_result_changed,http://cep.la/,Cep.la,unreachable -> responds
+2026-12-24,test_result_changed,https://iplocation.hirak.site/,Hirak IP to Country,responds -> access_denied
+2026-12-24,test_result_changed,https://ipgeolocationapi.io/docs,ipgeolocationapi,server_error -> unreachable
+2026-12-24,added,https://mapmira.com/docs/,Mapmira,"Geocoding, test responds"
+2026-12-24,added,https://mapricot.com/docs/,Mapricot,"Geocoding, test responds"
+2026-12-24,test_result_changed,https://pandlens.nl/docs,Pandlens,responds -> unreachable
+2026-12-24,test_result_changed,https://ayesandnoes.co.uk/developers,Ayes and Noes,responds -> access_denied
+2026-12-24,added,https://bidauthor.com/agents,BidAuthor,"Government, test responds"
+2026-12-24,added,https://github.com/onyx-digital-holdings/us-payroll-compliance-data,Hiring Cost Atlas,"Government, test responds"
+2026-12-24,test_result_changed,https://datos.gob.ar/,"Open Government, Argentina",access_denied -> server_error
+2026-12-24,test_result_changed,https://www.data.gov.au/,"Open Government, Australia",responds -> server_error
+2026-12-24,test_result_changed,https://data.gov.cz/english/,"Open Government, Czech Republic",unreachable -> responds
+2026-12-24,test_result_changed,https://avaandmed.eesti.ee/instructions/opendata-dataset-api,"Open Government, Estonia",responds -> unreachable
+2026-12-24,test_result_changed,https://dane.gov.pl/en,"Open Government, Poland",responds -> unreachable
+2026-12-24,test_result_changed,http://data.gov.ro/,"Open Government, Romania",server_error -> responds
+2026-12-24,added,https://plainlimits.com/developers/,PlainLimits,"Government, test responds"
+2026-12-24,test_result_changed,https://yiminshuju.com/cite/,YiminShuju Visa Bulletin,responds -> access_denied
+2026-12-24,added,https://edmedprices.com/assistants,EDmedPrices,"Health, test responds"
+2026-12-24,added,https://oushodh.dev/docs,Oushodh,"Health, test responds"
+2026-12-24,added,https://thenursingdirectory.com/api,The Nursing Directory,"Health, test responds"
+2026-12-24,added,https://data.cs-recruiters.com/api/,Careerscape,"Jobs, test responds"
+2026-12-24,added,https://everynursejob.com/api-docs/,EveryNurseJob,"Jobs, test responds"
+2026-12-24,added,https://deadlinefix.com/ai-model-retirement#registry-json,AI Model Retirement Registry,"Machine Learning, test responds"
+2026-12-24,test_result_changed,https://www.deepcode.ai/,Deepcode,responds -> unreachable
+2026-12-24,test_result_changed,https://irisnet.de/api/,Irisnet,responds -> not_found
+2026-12-24,added,https://llmlatency.dev/data,LLM Latency Tracker,"Machine Learning, test responds"
+2026-12-24,added,https://wantprompt.com/,WantPrompt,"Machine Learning, test responds"
+2026-12-24,added,https://bmiapi.com/docs?ref=public-apis,bmiapi,"Music, test responds"
+2026-12-24,added,https://aitokenprice.com/data,AI Token Price,"Open Data, test responds"
+2026-12-24,added,https://askdatacenter.com/hub/openapi.json,askdatacenter,"Open Data, test not_found"
+2026-12-24,added,https://austinsdomain.com/api/v1/,AustinsDomain,"Open Data, test responds"
+2026-12-24,test_result_changed,https://developer.batchdata.com/,BatchData,access_denied -> responds
+2026-12-24,test_result_changed,https://cityalert.live/developers,CityAlert,responds -> unreachable
+2026-12-24,test_result_changed,https://getcloseknit.com/openapi.json,Close Knit,unreachable -> responds
+2026-12-24,added,https://meridian.mountainwave.ai/docs,Meridian by Mountain Wave,"Open Data, test responds"
+2026-12-24,test_result_changed,https://modelpartfinder.com/docs/api,ModelPartFinder Error Codes,responds -> server_error
+2026-12-24,added,https://nomadswipe.com/data/city-places.html,NomadSwipe City Places,"Open Data, test responds"
+2026-12-24,added,https://tools.prostoi.net/en/api,Prosto Tools,"Open Data, test responds"
+2026-12-24,added,https://referencesource.org/api/,Reference Source,"Open Data, test responds"
+2026-12-24,added,https://www.repairinfo.app/en/data-and-api/,repairinfo,"Open Data, test responds"
+2026-12-24,test_result_changed,https://stackrates.ai/ask/,StackRates,responds -> access_denied
+2026-12-24,added,https://www.technize.com/api/v1/openapi.json,Technize,"Open Data, test responds"
+2026-12-24,added,https://truvace.com/developers/api,Truvace,"Open Data, test responds"
+2026-12-24,added,https://vpsgrade.com/openapi.json,VPSGrade,"Open Data, test responds"
+2026-12-24,test_result_changed,https://getnamecheck.xyz/api/,NameCheck,client_error -> responds
+2026-12-24,added,https://game.dientuductho.com/api,DEEPER Questions,"Personality, test responds"
+2026-12-24,added,https://removezero.com/api-docs,RemoveZero,"Photography, test responds"
+2026-12-24,added,https://cosmodex.nuttakul-sv.workers.dev/,CosmoDex,"Science & Math, test responds"
+2026-12-24,test_result_changed,https://waterservices.usgs.gov/,USGS Water Services,responds -> unreachable
+2026-12-24,added,https://certifieddata.io/docs/api,CertifiedData,"Security, test responds"
+2026-12-24,added,https://securexcel.com/api,SecureXcel,"Security, test responds"
+2026-12-24,added,https://checkedpromo.com/feed/,CheckedPromo,"Shopping, test responds"
+2026-12-24,added,https://www.pricebell.dev/docs,PriceBell,"Shopping, test responds"
+2026-12-24,added,https://global.si5.com.br/documentacao,SI5 Global,"Shopping, test responds"
+2026-12-24,added,https://unitprice.nuttakul-sv.workers.dev/,UnitPrice,"Shopping, test responds"
+2026-12-24,added,https://www.eulerstream.com/docs,Euler Stream,"Social, test responds"
+2026-12-24,added,https://usenadia.com/docs/public-api/introduction,UseNadia,"Social, test responds"
+2026-12-24,added,https://docs.zernio.com/,Zernio,"Social, test responds"
+2026-12-24,test_result_changed,https://lucasfox.dev/odds/docs/,AU Odds,responds -> not_found
+2026-12-24,test_result_changed,https://boxerbook.com/developers,Boxerbook,client_error -> responds
+2026-12-24,added,https://crossfitos.com/developers,CrossFitOS Exercises,"Sports & Fitness, test responds"
+2026-12-24,added,https://footballoddsapi.com/#docs,Football Odds,"Sports & Fitness, test responds"
+2026-12-24,test_result_changed,http://metaphorpsum.com/,Metaphorsum,server_error -> responds
+2026-12-24,test_result_changed,https://ocr.hirak.site/,Hirak OCR,access_denied -> responds
+2026-12-24,test_result_changed,https://translate.hirak.site/,Hirak Translation,access_denied -> responds
+2026-12-24,test_result_changed,http://postmon.com.br/,Postmon,responds -> unreachable
+2026-12-24,added,https://routeanyday.com/v1/openapi.json,RouteAnyDay,"Transportation, test responds"
+2026-12-24,added,https://the-dwell.com/api,The Dwell,"Transportation, test responds"
+2026-12-24,added,https://docs.waymatrix.io/api,WayMatrix,"Transportation, test responds"
+2026-12-24,test_result_changed,https://cleanuri.com/docs,CleanURI,not_found -> unreachable
+2026-12-24,added,https://motoryearbook.com/developers,Motor Yearbook,"Vehicle, test responds"
+2026-12-24,added,https://transcriptmagic.com/api/,TranscriptMagic,"Video, test responds"
+2026-12-24,test_result_changed,http://api.oceandrivers.com/static/docs.html,ODWeather,not_found -> unreachable

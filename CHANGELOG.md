@@ -6,6 +6,181 @@ All notable changes to this repository are documented here: after the first publ
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-12-24 - List of 2026-12-24: 101 added, 52 test results changed
+
+### Added (101)
+
+- Pet Import Guide (https://petimportguide.com/api/): Animals, test responds
+- Scanify (https://scanify.to/developers): Anti-Malware, test responds
+- Internet Aesthetics (https://internetaesthetics.com/agents/#files): Art & Design, test responds
+- ErgoScan (https://api.ergoscan.me/docs): Blockchain, test responds
+- Atharvaveda (https://vedicscriptures.github.io/docs/atharvaveda/): Books, test responds
+- Global Quran (https://docs.globalquran.com/): Books, test responds
+- Gurbani Soul Hukamnama (https://gurbanisoul.com/en/developers): Books, test responds
+- Ramayana (https://bitwisebro.github.io/ramayana-api/): Books, test responds
+- Rigveda (https://vedicscriptures.github.io/docs/rigveda/): Books, test responds
+- Samaveda (https://vedicscriptures.github.io/docs/samaveda/): Books, test responds
+- Upanishads (https://vedicscriptures.github.io/docs/upanishads/): Books, test responds
+- Yajurveda (https://vedicscriptures.github.io/docs/yajurveda/): Books, test responds
+- Acquy annuaire (https://annuaire.acquy.fr/api): Business, test responds
+- Baltic Firms (https://www.balticfirms.eu/en/developers): Business, test responds
+- EInvoiceLint (https://einvoicelint.com/#api): Business, test responds
+- Lansary (https://lansary.com/agents/): Business, test responds
+- Ukraine Builders (https://ukrainebuilders.com/developers): Business, test responds
+- Chronary (https://docs.chronary.ai/): Calendar, test responds
+- DateClear (https://dateclear.nuttakul-sv.workers.dev/): Calendar, test responds
+- Hàbil (https://habil-api.mute-bush-e248.workers.dev/docs): Calendar, test responds
+- MuslimSalat (https://muslimsalat.com/api/): Calendar, test responds
+- TodayTally (https://todaytally.com/api): Calendar, test responds
+- imagg.cc (https://imagg.cc/api/): Cloud Storage & File Sharing, test responds
+- CurveCheck (https://memecoin-launch-production.up.railway.app/api): Cryptocurrency, test responds
+- IsMarketUp Climate (https://ismarketup.com/climate): Cryptocurrency, test responds
+- MintMe (https://www.mintme.com/dev/documentation/v2): Cryptocurrency, test responds
+- Slay Money (https://www.slay.money/api): Cryptocurrency, test responds
+- Strata Solana Token Safety (https://strataagent.pythonanywhere.com/tools/token-check): Cryptocurrency, test responds
+- EU B2B Compliance (https://compliance.bltech.tech/): Data Validation, test responds
+- Agenfora (https://agenfora.com/llms.txt): Development, test responds
+- Cueston (https://cueston.com/docs/api): Development, test responds
+- GP Digital Web Data (https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2): Development, test responds
+- LinkBunny Placement Checker (https://getlinkbunny.com/docs/placement-checker.md): Development, test responds
+- QuantumRand (https://quantumrand.org/docs): Development, test responds
+- SerpWiz (https://serpwiz.com/docs): Development, test responds
+- Shotfly (https://shotfly.dev/docs): Development, test responds
+- Marathi Shabdakosh (https://bitwisebro.github.io/Marathi-Shabdakosh/): Dictionaries, test responds
+- FormatJet (https://formatjet.com/docs): Documents & Productivity, test responds
+- LightningPDF (https://lightningpdf.dev/docs): Documents & Productivity, test responds
+- Rentley PDF (https://rentleyai.com/pdf-to-text-api.html): Documents & Productivity, test responds
+- Revecto (https://docs.revecto.dev/docs): Documents & Productivity, test responds
+- SameDayDesk (https://agents.samedaydesk.com/md/): Documents & Productivity, test responds
+- SlashForms (https://slashforms.ai/docs/quickstart): Documents & Productivity, test responds
+- Taskade (https://www.taskade.com/docs/rest): Documents & Productivity, test responds
+- Yople (https://yople.org/agents): Documents & Productivity, test responds
+- Agents Unite (https://github.com/rahiakil/agents-unite): Finance, test responds
+- AwardClaw (https://www.awardclaw.com/mcp): Finance, test responds
+- BinAPI24 (https://binapi24.com/): Finance, test responds
+- Contas da Lia (https://contasdalia.com.br/api/): Finance, test responds
+- FairBill (https://fairbill.nuttakul-sv.workers.dev/): Finance, test responds
+- Polycool Polymarket (https://polycoolapp.com/polymarket-api): Finance, test responds
+- tickstream (https://tick-stream.xyz/docs): Finance, test responds
+- Espresso Map (https://espressomap.app/agents): Food & Drink, test responds
+- ShelfDays (https://shelfdays.nuttakul-sv.workers.dev/): Food & Drink, test responds
+- API Skins (https://apiskins.com/api-docs): Games & Comics, test responds
+- CagePixel (https://cagepixel.com/api/): Games & Comics, test responds
+- PalBreeder (https://palbreeder.org/developers): Games & Comics, test responds
+- Mapmira (https://mapmira.com/docs/): Geocoding, test responds
+- Mapricot (https://mapricot.com/docs/): Geocoding, test responds
+- BidAuthor (https://bidauthor.com/agents): Government, test responds
+- Hiring Cost Atlas (https://github.com/onyx-digital-holdings/us-payroll-compliance-data): Government, test responds
+- PlainLimits (https://plainlimits.com/developers/): Government, test responds
+- EDmedPrices (https://edmedprices.com/assistants): Health, test responds
+- Oushodh (https://oushodh.dev/docs): Health, test responds
+- The Nursing Directory (https://thenursingdirectory.com/api): Health, test responds
+- Careerscape (https://data.cs-recruiters.com/api/): Jobs, test responds
+- EveryNurseJob (https://everynursejob.com/api-docs/): Jobs, test responds
+- AI Model Retirement Registry (https://deadlinefix.com/ai-model-retirement#registry-json): Machine Learning, test responds
+- LLM Latency Tracker (https://llmlatency.dev/data): Machine Learning, test responds
+- WantPrompt (https://wantprompt.com/): Machine Learning, test responds
+- bmiapi (https://bmiapi.com/docs?ref=public-apis): Music, test responds
+- AI Token Price (https://aitokenprice.com/data): Open Data, test responds
+- askdatacenter (https://askdatacenter.com/hub/openapi.json): Open Data, test not_found
+- AustinsDomain (https://austinsdomain.com/api/v1/): Open Data, test responds
+- Meridian by Mountain Wave (https://meridian.mountainwave.ai/docs): Open Data, test responds
+- NomadSwipe City Places (https://nomadswipe.com/data/city-places.html): Open Data, test responds
+- Prosto Tools (https://tools.prostoi.net/en/api): Open Data, test responds
+- Reference Source (https://referencesource.org/api/): Open Data, test responds
+- repairinfo (https://www.repairinfo.app/en/data-and-api/): Open Data, test responds
+- Technize (https://www.technize.com/api/v1/openapi.json): Open Data, test responds
+- Truvace (https://truvace.com/developers/api): Open Data, test responds
+- VPSGrade (https://vpsgrade.com/openapi.json): Open Data, test responds
+- DEEPER Questions (https://game.dientuductho.com/api): Personality, test responds
+- RemoveZero (https://removezero.com/api-docs): Photography, test responds
+- CosmoDex (https://cosmodex.nuttakul-sv.workers.dev/): Science & Math, test responds
+- CertifiedData (https://certifieddata.io/docs/api): Security, test responds
+- SecureXcel (https://securexcel.com/api): Security, test responds
+- CheckedPromo (https://checkedpromo.com/feed/): Shopping, test responds
+- PriceBell (https://www.pricebell.dev/docs): Shopping, test responds
+- SI5 Global (https://global.si5.com.br/documentacao): Shopping, test responds
+- UnitPrice (https://unitprice.nuttakul-sv.workers.dev/): Shopping, test responds
+- Euler Stream (https://www.eulerstream.com/docs): Social, test responds
+- UseNadia (https://usenadia.com/docs/public-api/introduction): Social, test responds
+- Zernio (https://docs.zernio.com/): Social, test responds
+- CrossFitOS Exercises (https://crossfitos.com/developers): Sports & Fitness, test responds
+- Football Odds (https://footballoddsapi.com/#docs): Sports & Fitness, test responds
+- RouteAnyDay (https://routeanyday.com/v1/openapi.json): Transportation, test responds
+- The Dwell (https://the-dwell.com/api): Transportation, test responds
+- WayMatrix (https://docs.waymatrix.io/api): Transportation, test responds
+- Motor Yearbook (https://motoryearbook.com/developers): Vehicle, test responds
+- … and 1 more: see data/history.csv
+
+### Test result changes
+
+- Catboy (https://catboys.com/api): unreachable -> responds
+- BookRank (https://openbookrank.com/en/open-data): responds -> unreachable
+- Funding Signals (https://fundingsignals.net/docs): server_error -> responds
+- Leadgen Romania (https://leadgen.adrianhomelab.com/docs): responds -> server_error
+- markerapi (https://markerapi.com/): server_error -> responds
+- Pantry (https://getpantry.cloud/): server_error -> responds
+- Crypto Vision (https://cryptocurrency.cv/developers): server_error -> responds
+- Zennet (https://zennet.cloud/): unreachable -> responds
+- Changelogs.md (https://changelogs.md/): unreachable -> responds
+- Keyvalue (https://keyvalue.immanuel.co/): responds -> server_error
+- Nerdulator (https://nerdulator.com/api): responds -> not_found
+- AI Form (https://aiformapi.com/docs/quickstart): responds -> client_error
+- DocCheap (https://doc.cheap/docs): responds -> server_error
+- Mailfornet (https://mailfornet.com/api): responds -> access_denied
+- Bucketlist Dream of the Day (https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag): responds -> access_denied
+- Fun Fact (https://api.aakhilv.me/): access_denied -> responds
+- CalcBloc (https://calcbloc.com/developers): responds -> access_denied
+- KmalServico Gold Price Dataset (https://www.kmalservico.com/data): unreachable -> access_denied
+- Wealthnow (https://app.wealthnow.io/docs/introduction): responds -> unreachable
+- AmiiboAPI (https://amiiboapi.com/): unreachable -> responds
+- CardZ Marketcap (https://cardzmarketcap.com/data): responds -> access_denied
+- GDBrowser (https://gdbrowser.com/api): server_error -> access_denied
+- ServerRoam (https://serverroam.com/developers/api): responds -> access_denied
+- Cep.la (http://cep.la/): unreachable -> responds
+- Hirak IP to Country (https://iplocation.hirak.site/): responds -> access_denied
+- ipgeolocationapi (https://ipgeolocationapi.io/docs): server_error -> unreachable
+- Pandlens (https://pandlens.nl/docs): responds -> unreachable
+- Ayes and Noes (https://ayesandnoes.co.uk/developers): responds -> access_denied
+- Open Government, Argentina (https://datos.gob.ar/): access_denied -> server_error
+- Open Government, Australia (https://www.data.gov.au/): responds -> server_error
+- Open Government, Czech Republic (https://data.gov.cz/english/): unreachable -> responds
+- Open Government, Estonia (https://avaandmed.eesti.ee/instructions/opendata-dataset-api): responds -> unreachable
+- Open Government, Poland (https://dane.gov.pl/en): responds -> unreachable
+- Open Government, Romania (http://data.gov.ro/): server_error -> responds
+- YiminShuju Visa Bulletin (https://yiminshuju.com/cite/): responds -> access_denied
+- Deepcode (https://www.deepcode.ai/): responds -> unreachable
+- Irisnet (https://irisnet.de/api/): responds -> not_found
+- BatchData (https://developer.batchdata.com/): access_denied -> responds
+- CityAlert (https://cityalert.live/developers): responds -> unreachable
+- Close Knit (https://getcloseknit.com/openapi.json): unreachable -> responds
+- ModelPartFinder Error Codes (https://modelpartfinder.com/docs/api): responds -> server_error
+- StackRates (https://stackrates.ai/ask/): responds -> access_denied
+- NameCheck (https://getnamecheck.xyz/api/): client_error -> responds
+- USGS Water Services (https://waterservices.usgs.gov/): responds -> unreachable
+- AU Odds (https://lucasfox.dev/odds/docs/): responds -> not_found
+- Boxerbook (https://boxerbook.com/developers): client_error -> responds
+- Metaphorsum (http://metaphorpsum.com/): server_error -> responds
+- Hirak OCR (https://ocr.hirak.site/): access_denied -> responds
+- Hirak Translation (https://translate.hirak.site/): access_denied -> responds
+- Postmon (http://postmon.com.br/): responds -> unreachable
+- CleanURI (https://cleanuri.com/docs): not_found -> unreachable
+- ODWeather (http://api.oceandrivers.com/static/docs.html): not_found -> unreachable
+
+### Lists
+
+- APIs: 2786
+- Hosts: 2536
+- Categories: 51
+- Test responds: 2358
+- Test access_denied: 184
+- Test not_found: 69
+- Test client_error: 16
+- Test server_error: 24
+- Test unreachable: 135
+- Unreadable lines set aside: 6
+- Duplicate links set aside: 9
+
 ## [0.1.5] - 2026-12-17 - List of 2026-12-17: 86 added, 55 test results changed
 
 ### Added
@@ -718,6 +893,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Safeguards: nothing is written when the list is empty or has changed shape, when fewer than 30 categories are read, when more than 20 % of the entries disappear, when more than 30 % of the addresses are unreachable or when more than 25 % of the test results change.
 - `THIRD-PARTY-NOTICES.md`: copyright notice and MIT licence of the public-apis list.
 
+[0.1.6]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.6
 [0.1.5]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.5
 [0.1.4]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/public-apis-health/releases/tag/v0.1.3
